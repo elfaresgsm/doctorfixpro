@@ -1,0 +1,10 @@
+Doctor Fix Pro, 28 December 2026.
+
+69 new Android builds today across 4 families: LineageOS 42, Xiaomi firmware 19, crDroid 7 and Evolution X 1. LineageOS leads with Amazon Fire 7 (2022), AYN Thor and DroidLogic Developer Kit (S905Y4).
+
+Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
+
+The index is checked every morning, so this list is new each day, and every day keeps its own page so you can look back at what landed earlier in the week.
+
+Today's list: https://elfaresgsm.github.io/doctorfixpro/new.html
+All 8015 builds in the index: https://elfaresgsm.github.io/doctorfixpro/

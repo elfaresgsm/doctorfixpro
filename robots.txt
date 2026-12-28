@@ -1,0 +1,5 @@
+# Doctor Fix Pro - https://elfaresgsm.github.io/doctorfixpro/
+User-agent: *
+Allow: /
+
+Sitemap: https://elfaresgsm.github.io/doctorfixpro/sitemap.xml
