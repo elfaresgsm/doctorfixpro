@@ -10,9 +10,9 @@ Live site: **https://elfaresgsm.github.io/doctorfixpro/**
 
 Doctor Fix Pro collects nightly ROM, recovery and stock firmware builds for Android devices and puts them in one searchable index, grouped by family. Search a device or codename, narrow by build date, then download straight from the mirror that hosts the file.
 
-Today the index holds **8,016 builds across 18 families and 6,693 devices**, with build dates from March 2013 to today. Stock firmware adds **5,650 models across 48 brands**, one row per model.
+Today the index holds **8,017 builds across 18 families and 6,774 devices**, with build dates from March 2013 to today. Stock firmware adds **5,650 models across 48 brands**, one row per model.
 
-Families in the index: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, Motorola firmware, Google factory images, Nothing archive, Recovery, GApps, Magisk, Android dumps and Stock firmware.
+Families in the index: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, GApps, Magisk, Android Dumps, Recovery, Google factory images, Nothing archive, Motorola firmware and Stock firmware.
 
 ## What makes it different
 
