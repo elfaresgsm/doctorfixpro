@@ -1,6 +1,6 @@
 Doctor Fix Pro, 29 December 2026.
 
-26 new Android builds today across 2 families: LineageOS 21 and Xiaomi firmware 5. LineageOS leads with ASUS ZenFone 8, Google ADT-3 and Google Pixel 10 Pro.
+45 new Android builds today across 3 families: LineageOS 36, Xiaomi firmware 8 and Evolution X 1. LineageOS leads with ASUS ZenFone 8, Fairphone Fairphone 5 and Freebox Pop / TV (Broadcom Wi-Fi/Bluetooth).
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
