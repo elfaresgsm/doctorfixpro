@@ -51,6 +51,10 @@ Every project and every vendor publishes its builds in its own way. A scheduled 
 
 The files themselves are never copied or re-hosted here. Every download link points at the original server, and the site only indexes what those servers publish.
 
+## About this repository
+
+This repository holds the generated site only. The build code is not public, and issues and pull requests are not used here: everything in it is written by the build and replaced on the next run. If a row, a link or a device is wrong, the quickest way to reach me is the [Telegram group](https://t.me/doctorfixpro_group).
+
 ## License and disclaimer
 
 The site and the data in this repository are released under [CC0 1.0](LICENSE): copy them, mirror them, reuse them, no attribution needed. The builds and the firmware are not ours and keep the license of the project or the vendor that published them.
@@ -102,6 +106,10 @@ Doctor Fix Pro is not affiliated with Google, LineageOS, crDroid or any device v
 لكل مشروع ولكل شركة طريقة خاصة في نشر بناءاته. مهمة مجدولة تسأل تلك المصادر عما نشرته، وتوحّد الإجابات في مجموعة سجلات واحدة، ثم تعيد توليد الصفحات الثابتة منها: الفهرس، وصفحة الجديد اليوم، وصفحة لكل جهاز، وصفحة لكل علامة تجارية. النتيجة صفحات HTML ثابتة يستضيفها GitHub Pages، فتفتح بسرعة وتعمل بلا حساب.
 
 الملفات نفسها لا تُنسخ ولا تُستضاف هنا. كل رابط تحميل يقود إلى السيرفر الأصلي، والموقع يفهرس ما تنشره تلك السيرفرات فقط.
+
+### عن هذا المستودع
+
+هذا المستودع يحمل الموقع المولَّد فقط. كود البناء غير منشور، ولا تُستخدم هنا المشكلات (Issues) ولا طلبات الدمج (Pull requests): كل ما فيه يكتبه البناء ويُستبدل في التشغيل التالي. وإذا كان هناك سطر أو رابط أو جهاز خطأ، فأسرع طريقة للوصول إليّ هي [مجموعة تيليجرام](https://t.me/doctorfixpro_group).
 
 ### الترخيص وإخلاء المسؤولية
 
