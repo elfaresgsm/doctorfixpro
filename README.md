@@ -17,7 +17,7 @@
 
 Doctor Fix Pro collects what the ROM projects and the manufacturers publish for Android devices and puts it in one searchable index. Search a device name or a codename, narrow the list by build date, then download the file from the source that hosts it. No account, no ad page, no shortener.
 
-Today the index holds **8,017 builds across 18 families and 6,774 devices**, with build dates from March 2013 to today. Stock firmware adds **5,650 models across 48 brands**, one row per model.
+Today the index holds **8,017 builds across 18 families and 6,694 devices**, with build dates from March 2013 to today. Stock firmware adds **5,650 models across 48 brands**, one row per model.
 
 Families in the index: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, GApps, Magisk, Android Dumps, Recovery, Google factory images, Nothing archive, Motorola firmware and Stock firmware.
 
@@ -73,7 +73,7 @@ Doctor Fix Pro is not affiliated with Google, LineageOS, crDroid or any device v
 
 يجمع المشروع ما تنشره فرق الرومات والمصنّعون من بناءات لأجهزة أندرويد، ويضعها في فهرس واحد قابل للبحث. تبحث باسم الجهاز أو بالكودنيم، وتضيّق القائمة بتاريخ البناء، ثم تحمّل الملف من المصدر الذي يستضيفه. بلا حساب، وبلا صفحة إعلانات، وبلا مختصرات روابط.
 
-يضم الفهرس اليوم **8,017 بناءً ضمن 18 عائلة و6,774 جهازًا**، وتواريخ البناء تمتد من مارس 2013 حتى اليوم. ويضيف قسم فيرموير الشركات **5,650 طرازًا ضمن 48 علامة تجارية**، سطر واحد لكل طراز.
+يضم الفهرس اليوم **8,017 بناءً ضمن 18 عائلة و6,694 جهازًا**، وتواريخ البناء تمتد من مارس 2013 حتى اليوم. ويضيف قسم فيرموير الشركات **5,650 طرازًا ضمن 48 علامة تجارية**، سطر واحد لكل طراز.
 
 العائلات في الفهرس: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, GApps, Magisk, Android Dumps, Recovery, Google factory images, Nothing archive, Motorola firmware and Stock firmware.
 
