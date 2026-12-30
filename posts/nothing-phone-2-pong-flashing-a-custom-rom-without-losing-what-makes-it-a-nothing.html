@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nothing Phone (2) (Pong): flashing a custom ROM without losing what makes it a Nothing | Doctor Fix Pro</title>
+<meta name="description" content="How to flash a custom ROM on the Nothing Phone (2) and keep the parts of Nothing OS you would miss.">
+<link rel="canonical" href="https://elfaresgsm.github.io/doctorfixpro/posts/nothing-phone-2-pong-flashing-a-custom-rom-without-losing-what-makes-it-a-nothing.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Doctor Fix Pro">
+<meta property="og:title" content="Nothing Phone (2) (Pong): flashing a custom ROM without losing what makes it a Nothing">
+<meta property="og:description" content="How to flash a custom ROM on the Nothing Phone (2) and keep the parts of Nothing OS you would miss.">
+<meta property="og:url" content="https://elfaresgsm.github.io/doctorfixpro/posts/nothing-phone-2-pong-flashing-a-custom-rom-without-losing-what-makes-it-a-nothing.html">
+<meta name="theme-color" content="#0f1317">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1317'/%3E%3Cpath d='M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z' fill='%232fb6cc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../device/device.css">
+<style>
+body{margin:0;background:#0f1317;color:#e6edf3;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#6bd6e7;text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid #243039;background:#151b21}
+.h-in{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap}
+.brand{margin-inline-end:auto;font-weight:700}
+.btn{border:1px solid #243039;border-radius:8px;padding:6px 11px;font-size:13px;color:#e6edf3;background:#0f1317}
+h1{font-size:26px;line-height:1.25;margin:26px 0 8px}
+.meta{color:#93a4b1;font-size:13px;margin:0 0 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{border:1px solid #243039;border-radius:999px;padding:2px 9px;font-size:12px;color:#93a4b1}
+article h2{font-size:20px;margin:28px 0 10px} article h3{font-size:17px;margin:22px 0 8px}
+article table{border-collapse:collapse;width:100%;margin:16px 0}
+article th,article td{border:1px solid #243039!important;padding:6px 8px!important;text-align:start;background:transparent!important;color:#d4dce5}
+article th{background:#151b21!important;color:#e6edf3!important;font-weight:700}
+article figcaption{color:#93a4b1!important;font-size:13px}
+article blockquote{margin:16px 0;padding:2px 14px;border-inline-start:3px solid #27596a;color:#aab5c1}
+article p,article li{color:#d4dce5} article img{max-width:100%;height:auto;border-radius:10px;border:1px solid #243039}
+article pre{overflow:auto;background:#151b21;border:1px solid #243039;border-radius:10px;padding:12px}
+article code{font-size:13px}
+.dev{margin:26px 0 0}
+footer{border-top:1px solid #243039;margin-top:36px;padding:18px 0 40px;color:#93a4b1;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap h-in">
+  <div class="brand">Doctor Fix Pro</div>
+  <a class="btn" href="../index.html">Index</a>
+  <a class="btn" href="../devices.html">All devices</a>
+  <a class="btn" href="../posts.html">Guides</a>
+</div></header>
+<main class="wrap">
+  <h1>Nothing Phone (2) (Pong): flashing a custom ROM without losing what makes it a Nothing</h1>
+  <p class="meta"><span>Published 2026-12-31</span><span class="tag">android</span><span class="tag">rom</span><span class="tag">nothing</span><span class="tag">guide</span></p>
+  <article><figure style="margin:0 0 20px"><img src="../posts/img/pong.png" alt="The Doctor Fix Pro page for pong, showing every build with its family, version, build date, size and download link" style="max-width:100%;height:auto;border-radius:10px"><figcaption style="font-size:13px;color:#57606a">The live page for pong on doctorfixpro, with every build and its direct download link.</figcaption></figure>
+<p>The Nothing Phone (2) carries the codename <code>Pong</code> with a capital P, but its page on the site is <code>device/pong.html</code>, in lowercase, because the build lowercases the codename when it names the file. So the page is reachable at a lowercase URL while every build row still reads <code>Pong</code>. The index holds 10 builds for the phone, and they split into two very different groups: Nothing&#x27;s own images and the community ROMs.</p>
+<h2>What exists for Pong</h2>
+<table style="border-collapse:collapse;width:100%;margin:16px 0"><thead><tr><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Source</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Version</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Build date</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Size</th></tr></thead><tbody><tr><td style="border:1px solid #d0d7de;padding:6px 8px">LineageOS</td><td style="border:1px solid #d0d7de;padding:6px 8px">23.2</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-30</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.58 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Nothing archive</td><td style="border:1px solid #d0d7de;padding:6px 8px">B4.1-261214-1237</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-14</td><td style="border:1px solid #d0d7de;padding:6px 8px">107.4 MB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Stock firmware</td><td style="border:1px solid #d0d7de;padding:6px 8px">Pong-B4.1-261014-1615</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-07</td><td style="border:1px solid #d0d7de;padding:6px 8px">-</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Evolution X</td><td style="border:1px solid #d0d7de;padding:6px 8px">12.4</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-11-17</td><td style="border:1px solid #d0d7de;padding:6px 8px">3.52 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">AxionOS</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.9</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-10-30</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.21 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">crDroid</td><td style="border:1px solid #d0d7de;padding:6px 8px">12.12</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-09-20</td><td style="border:1px solid #d0d7de;padding:6px 8px">1.90 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">DerpFest</td><td style="border:1px solid #d0d7de;padding:6px 8px">v16.2</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-07-11</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.93 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Recovery</td><td style="border:1px solid #d0d7de;padding:6px 8px">R12.0_1</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-07-07</td><td style="border:1px solid #d0d7de;padding:6px 8px">60.5 MB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Matrixx</td><td style="border:1px solid #d0d7de;padding:6px 8px">12.3</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-06-02</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.90 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">RisingOS Revived</td><td style="border:1px solid #d0d7de;padding:6px 8px">8.0-Zorya</td><td style="border:1px solid #d0d7de;padding:6px 8px">2025-07-09</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.77 GB</td></tr></tbody></table>
+<p>The Nothing archive row is small, 107.4 MB, and that is the clue: it is not a full ROM. It is Nothing&#x27;s own build payload used by people who restore or repair, and it belongs with the stock firmware row, not with the custom ROMs.</p>
+<h2>The honest trade</h2>
+<p>Nothing&#x27;s software is the product. The Glyph lights, the monochrome interface, the particular feel of the launcher: none of that exists in a LineageOS build. A custom ROM gives you a newer Android, longer updates than the vendor promises, and none of Nothing&#x27;s extras.</p>
+<p>So the question is not &quot;which ROM is best&quot;. It is whether you bought this phone for the software or for the hardware. If it was the software, flash Nothing&#x27;s own newer build and stay there. If it was the hardware and you want a leaner system, LineageOS 23.2 from 30 December is the current choice.</p>
+<h2>How to choose</h2>
+<ul><li><strong>Newest community build:</strong> LineageOS 23.2, 30 December, 2.58 GB. It also carries a recovery image on its page, which makes it the easiest path to start with.</li><li><strong>Most features:</strong> Evolution X 12.4 at 3.52 GB, the largest file on the list, or Matrixx 12.3.</li><li><strong>Leanest custom build:</strong> crDroid 12.12 at 1.90 GB, though it has not moved since 20 September.</li><li><strong>Back to factory:</strong> the stock firmware row, Pong-B4.1-261014-1615 from 7 December.</li></ul>
+<h2>Before you flash</h2>
+<p>Check the codename first. On the Nothing Phone (2) you can read it in fastboot, where the product line should say <code>Pong</code>. The site&#x27;s page for it is <code>pong.html</code>, but the ROM files themselves are named for the device, so match what the ROM&#x27;s own instructions say. Getting the codename wrong is the one mistake that cannot be undone with a reboot.</p>
+<p>Then back up. Unlocking the bootloader wipes the phone, including the internal storage, and Nothing&#x27;s own restore does not put your photos back.</p>
+<h2>The steps, in general terms</h2>
+<ol><li>Enable developer options and OEM unlocking, then unlock with fastboot. The phone wipes itself at this point.</li><li>Flash the recovery image for <code>Pong</code> from the index.</li><li>Boot to recovery and format data.</li><li>Install the ROM.</li><li>Flash Google apps in the same session if the ROM needs them.</li><li>Reboot and wait out the first boot.</li></ol>
+<h2>If it goes wrong</h2>
+<p>Two failures cover most cases. A bootloop right after the ROM flash usually means data was not formatted. A phone that boots but has no mobile data or no camera usually means the vendor partition does not match what the ROM expects; flashing the stock firmware first and then the ROM again is the fix.</p>
+<p>The stock firmware row is the way back. It is Nothing&#x27;s own build, dated 7 December, and flashing it returns the phone to a state where you can decide again with a clear head.</p>
+<h2>Bottom line</h2>
+<p>For <code>Pong</code>: LineageOS 23.2 if you want current and lean, Evolution X 12.4 if you want features, Nothing&#x27;s own build if you want the Glyph and the monochrome look you paid for.</p>
+<p>Full list with direct links: <a href="https://elfaresgsm.github.io/doctorfixpro/device/pong.html">https://elfaresgsm.github.io/doctorfixpro/device/pong.html</a></p>
+<p>Flashing is at your own risk. Back up your data first.</p></article>
+  <p class="dev"><a href="../device/pong.html">Builds and downloads for this device</a></p>
+  <p class="dev"><a href="../posts.html">Back to all guides</a></p>
+</main>
+<footer><div class="wrap">Flashing is at your own risk. Back up your data first.</div></footer>
+</body>
+</html>
