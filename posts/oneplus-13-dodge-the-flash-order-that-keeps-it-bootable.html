@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OnePlus 13 (dodge): the flash order that keeps it bootable | Doctor Fix Pro</title>
+<meta name="description" content="The order to flash boot, dtbo and the rest on a OnePlus 13, and why getting it wrong leaves a phone that will not boot.">
+<link rel="canonical" href="https://elfaresgsm.github.io/doctorfixpro/posts/oneplus-13-dodge-the-flash-order-that-keeps-it-bootable.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Doctor Fix Pro">
+<meta property="og:title" content="OnePlus 13 (dodge): the flash order that keeps it bootable">
+<meta property="og:description" content="The order to flash boot, dtbo and the rest on a OnePlus 13, and why getting it wrong leaves a phone that will not boot.">
+<meta property="og:url" content="https://elfaresgsm.github.io/doctorfixpro/posts/oneplus-13-dodge-the-flash-order-that-keeps-it-bootable.html">
+<meta name="theme-color" content="#0f1317">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1317'/%3E%3Cpath d='M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z' fill='%232fb6cc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../device/device.css">
+<style>
+body{margin:0;background:#0f1317;color:#e6edf3;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:#6bd6e7;text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid #243039;background:#151b21}
+.h-in{display:flex;gap:10px;align-items:center;padding:12px 0;flex-wrap:wrap}
+.brand{margin-inline-end:auto;font-weight:700}
+.btn{border:1px solid #243039;border-radius:8px;padding:6px 11px;font-size:13px;color:#e6edf3;background:#0f1317}
+h1{font-size:26px;line-height:1.25;margin:26px 0 8px}
+.meta{color:#93a4b1;font-size:13px;margin:0 0 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{border:1px solid #243039;border-radius:999px;padding:2px 9px;font-size:12px;color:#93a4b1}
+article h2{font-size:20px;margin:28px 0 10px} article h3{font-size:17px;margin:22px 0 8px}
+article table{border-collapse:collapse;width:100%;margin:16px 0}
+article th,article td{border:1px solid #243039!important;padding:6px 8px!important;text-align:start;background:transparent!important;color:#d4dce5}
+article th{background:#151b21!important;color:#e6edf3!important;font-weight:700}
+article figcaption{color:#93a4b1!important;font-size:13px}
+article blockquote{margin:16px 0;padding:2px 14px;border-inline-start:3px solid #27596a;color:#aab5c1}
+article p,article li{color:#d4dce5} article img{max-width:100%;height:auto;border-radius:10px;border:1px solid #243039}
+article pre{overflow:auto;background:#151b21;border:1px solid #243039;border-radius:10px;padding:12px}
+article code{font-size:13px}
+.dev{margin:26px 0 0}
+footer{border-top:1px solid #243039;margin-top:36px;padding:18px 0 40px;color:#93a4b1;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap h-in">
+  <div class="brand">Doctor Fix Pro</div>
+  <a class="btn" href="../index.html">Index</a>
+  <a class="btn" href="../devices.html">All devices</a>
+  <a class="btn" href="../posts.html">Guides</a>
+</div></header>
+<main class="wrap">
+  <h1>OnePlus 13 (dodge): the flash order that keeps it bootable</h1>
+  <p class="meta"><span>Published 2026-12-31</span><span class="tag">android</span><span class="tag">rom</span><span class="tag">oneplus</span><span class="tag">guide</span></p>
+  <article><figure style="margin:0 0 20px"><img src="../posts/img/dodge.png" alt="The Doctor Fix Pro page for dodge, showing every build with its family, version, build date, size and download link" style="max-width:100%;height:auto;border-radius:10px"><figcaption style="font-size:13px;color:#57606a">The live page for dodge on doctorfixpro, with every build and its direct download link.</figcaption></figure>
+<p>The OnePlus 13 is <code>dodge</code> in every build name, and it is the device in this index where the order of operations matters most. The index holds 8 builds for it, from 2.97 GB to 4.99 GB, and the gap between a clean flash and a dead phone is almost always a step taken out of order rather than a bad file.</p>
+<h2>What exists for dodge</h2>
+<table style="border-collapse:collapse;width:100%;margin:16px 0"><thead><tr><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Source</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Version</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Build date</th><th style="border:1px solid #d0d7de;padding:6px 8px;text-align:left;background:#f6f8fa">Size</th></tr></thead><tbody><tr><td style="border:1px solid #d0d7de;padding:6px 8px">LineageOS</td><td style="border:1px solid #d0d7de;padding:6px 8px">24.0</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-29</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.97 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">crDroid</td><td style="border:1px solid #d0d7de;padding:6px 8px">13.2</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-22</td><td style="border:1px solid #d0d7de;padding:6px 8px">3.09 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Evolution X</td><td style="border:1px solid #d0d7de;padding:6px 8px">12.5</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-12-09</td><td style="border:1px solid #d0d7de;padding:6px 8px">4.99 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">AxionOS</td><td style="border:1px solid #d0d7de;padding:6px 8px">2.9</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-11-27</td><td style="border:1px solid #d0d7de;padding:6px 8px">4.29 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Matrixx</td><td style="border:1px solid #d0d7de;padding:6px 8px">12.4</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-06-17</td><td style="border:1px solid #d0d7de;padding:6px 8px">4.11 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">Recovery</td><td style="border:1px solid #d0d7de;padding:6px 8px">R12.0_2</td><td style="border:1px solid #d0d7de;padding:6px 8px">2026-05-03</td><td style="border:1px solid #d0d7de;padding:6px 8px">55.4 MB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">DerpFest</td><td style="border:1px solid #d0d7de;padding:6px 8px">v16.0</td><td style="border:1px solid #d0d7de;padding:6px 8px">2025-11-14</td><td style="border:1px solid #d0d7de;padding:6px 8px">3.67 GB</td></tr><tr><td style="border:1px solid #d0d7de;padding:6px 8px">RisingOS Revived</td><td style="border:1px solid #d0d7de;padding:6px 8px">8.1.1-Arete</td><td style="border:1px solid #d0d7de;padding:6px 8px">2025-11-08</td><td style="border:1px solid #d0d7de;padding:6px 8px">4.12 GB</td></tr></tbody></table>
+<p>Notice the shape of that list. Six ROMs, one recovery, and every ROM is large because modern flagship images are large: a 4.99 GB ROM is not a mistake, it is what a full system plus vendor plus firmware looks like on this class of phone.</p>
+<p>Notice also what is missing: there is no stock firmware row for <code>dodge</code> in the index. That is a real constraint. On a Xiaomi or a Pixel you can always go back to the vendor&#x27;s own image. On this device, if you wipe it and the ROM does not boot, your recovery path is the recovery image and a ROM you know works, not a factory image from the index. Confirm you have that before you start.</p>
+<h2>The order that matters</h2>
+<p>Modern phones, this one included, keep two copies of the system in slots A and B. A flash writes to the inactive slot and switches to it on reboot. That design is what makes a failed update recoverable, and it is also what makes a careless flash confusing: you can flash a ROM, reboot, and find yourself on the old system because the slot did not switch.</p>
+<p>The practical order:</p>
+<ol><li><strong>Unlock the bootloader first, and confirm the method for this exact model.</strong> OnePlus has changed its unlock route several times, region by region, and the current route for the 13 goes through their own tooling. Do that before you download anything, because the unlock wipes the phone and there is no point staging files you will lose.</li><li><strong>Back up.</strong> Unlock wipes internal storage. Photos, chat backups, authenticator seeds: all of it.</li><li><strong>Flash the recovery for <code>dodge</code></strong>, the 55.4 MB image dated 3 May 2026, and boot into it to confirm it works. If recovery does not boot, stop. Do not continue to the ROM.</li><li><strong>Format data in recovery.</strong> Not wipe cache. A ROM installed over data from a different ROM bootloops, every time.</li><li><strong>Install the ROM</strong>, and if it needs Google apps, flash them in the same session, before the first boot.</li><li><strong>Let the first boot finish.</strong> Several minutes on a phone this size is normal.</li></ol>
+<h2>How to choose</h2>
+<ul><li><strong>Leanest and newest:</strong> LineageOS 24.0, 29 December, 2.97 GB. The smallest file on the list and the most recent build.</li><li><strong>Features with a recent build:</strong> crDroid 13.2, 22 December, 3.09 GB.</li><li><strong>Everything included, largest:</strong> Evolution X 12.5 at 4.99 GB, or AxionOS 2.9 at 4.29 GB.</li><li><strong>Stale:</strong> DerpFest has not published for <code>dodge</code> since November 2025 and RisingOS since November 2025 as well. They will flash, but you are running a build from a year ago.</li></ul>
+<h2>If it goes wrong</h2>
+<p>A bootloop after a clean flash on this device usually means data was not formatted, or the ROM was installed to a slot that did not become active. Reboot into recovery and check which slot is active before you flash anything again; flashing the same file twice in a row rarely fixes a slot problem and can make the state harder to read.</p>
+<p>A phone that boots but has no radio, no camera or no fingerprint is a vendor mismatch: the ROM expects firmware your phone does not have. With no factory image in the index for <code>dodge</code>, the way out is to flash a ROM you know booted, then read that ROM&#x27;s own instructions about the firmware it requires before trying again.</p>
+<h2>Bottom line</h2>
+<p>For <code>dodge</code>: LineageOS 24.0 for lean and current, crDroid 13.2 for features, and a confirmed unlock and a working recovery before anything else. On a phone with no factory image in the index, preparation is not caution, it is the method.</p>
+<p>Full list with direct links and hashes: <a href="https://elfaresgsm.github.io/doctorfixpro/device/dodge.html">https://elfaresgsm.github.io/doctorfixpro/device/dodge.html</a></p>
+<p>Flashing is at your own risk. Back up your data first.</p></article>
+  <p class="dev"><a href="../device/dodge.html">Builds and downloads for this device</a></p>
+  <p class="dev"><a href="../posts.html">Back to all guides</a></p>
+</main>
+<footer><div class="wrap">Flashing is at your own risk. Back up your data first.</div></footer>
+</body>
+</html>
