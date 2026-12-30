@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "slug": "pipeline-test",
+    "title": "Pipeline test",
+    "summary": "Temporary post used to check the publishing path.",
+    "date": "2026-12-30",
+    "tags": [],
+    "lang": "en",
+    "link": "posts/pipeline-test.html"
+  }
+]
