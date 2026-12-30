@@ -138,14 +138,5 @@
     ],
     "lang": "ru",
     "link": "posts/mi-9t-pro-redmi-k20-pro-raphael-proshivka-i-vosstanovlenie.html"
-  },
-  {
-    "slug": "pipeline-test",
-    "title": "Pipeline test",
-    "summary": "Temporary post used to check the publishing path.",
-    "date": "2026-12-30",
-    "tags": [],
-    "lang": "en",
-    "link": "posts/pipeline-test.html"
   }
 ]
