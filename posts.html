@@ -107,7 +107,7 @@
       var tags = (post.tags || []).map(function (tag) {
         return '<span class="post-tag">' + esc(tag) + '</span>';
       }).join('');
-      return '<a class="post-card" href="posts.html?p=' + slugOf(post) + '">' +
+      return '<a class="post-card" href="' + esc(post.link || ('posts.html?p=' + slugOf(post))) + '">' +
         '<h2 dir="auto">' + esc(post.title) + '</h2>' +
         (post.summary ? '<p dir="auto">' + esc(post.summary) + '</p>' : '') +
         '<div class="post-meta"><span>' + esc(day(post.date)) + '</span>' + tags + '</div>' +
