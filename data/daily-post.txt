@@ -1,6 +1,6 @@
 Doctor Fix Pro, 30 December 2026.
 
-27 new Android builds today across 3 families: LineageOS 23, crDroid 3 and Xiaomi firmware 1. LineageOS leads with Fairphone Fairphone 4, Google Pixel Tablet and HardKernel ODROID-C4 (S905X3, eMMC Only) [Android TV].
+42 new Android builds today across 3 families: LineageOS 34, Xiaomi firmware 5 and crDroid 3. LineageOS leads with Fairphone Fairphone 4, Google Pixel 8a and Google Pixel Tablet.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
