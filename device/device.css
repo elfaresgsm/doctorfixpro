@@ -134,4 +134,6 @@ h1 .code{display:inline-block; margin-inline-start:var(--s2); padding:2px 8px; b
   .tbl td[data-l]::before{content:attr(data-l) " "; color:var(--muted-2); font-size:var(--t-11);
     font-weight:700; letter-spacing:.06em; text-transform:uppercase}
   .foot-links a{height:44px}
+  .guide-row{margin:0 0 var(--s5)}
+  .guide-link{display:inline-block;border:1px solid var(--accent-line);border-radius:999px;padding:6px 14px;font-size:var(--t-13);background:var(--accent-tint)}
 }
