@@ -1,0 +1,110 @@
+name: Build and publish
+
+# The build code lives in the private repository elfaresgsm/doctorfixpro-src and
+# stays private: this workflow only checks it out, runs it, and copies the
+# generated files into this public repository.
+#
+# It runs here, in the public repository, because Actions minutes are free here.
+# The private repository cannot run it any more: GitHub refuses to start jobs
+# there with a billing / spending-limit error.
+#
+# If the build cannot fetch a source, or the result looks wrong, build.mjs exits
+# non-zero and nothing is published: the last good site stays live.
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every day at 03:17 UTC
+    - cron: "17 6 * * *" # retry: a dropped or delayed scheduled run still publishes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the public site
+        uses: actions/checkout@v4
+
+      - name: Set up the deploy key for the private repository
+        env:
+          SRC_DEPLOY_KEY: ${{ secrets.SRC_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SRC_DEPLOY_KEY" > ~/.ssh/src_key
+          chmod 600 ~/.ssh/src_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Check out the private build repository
+        run: |
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
+          git clone --depth 1 git@github.com:elfaresgsm/doctorfixpro-src.git "$RUNNER_TEMP/src"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Rebuild the index data
+        working-directory: ${{ runner.temp }}/src
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node build/build.mjs
+
+      - name: Keep the caches and the generated pages in the private repository
+        working-directory: ${{ runner.temp }}/src
+        run: |
+          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml robots.txt README.public.md ar/ ru/ devices.html
+          if git diff --cached --quiet; then
+            echo "nothing changed in the private repository"
+            exit 0
+          fi
+          git config user.name "doctorfixpro-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build $(date -u +%Y-%m-%d)"
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
+          git push
+
+      - name: Publish the generated site here
+        run: |
+          set -euo pipefail
+          SITE="$RUNNER_TEMP/src"
+          # device/, stock/ and new/ are wholly generated: replace them, so a
+          # page the build stopped writing does not linger on the site.
+          rm -rf device stock new data ar ru
+          mkdir -p device stock new data ar ru
+          cp -a "$SITE/device/." device/
+          cp -a "$SITE/stock/." stock/
+          cp -a "$SITE/new/." new/
+          cp -a "$SITE/ar/." ar/
+          cp -a "$SITE/ru/." ru/
+          cp -a "$SITE/data/build-data.b64" "$SITE/data/daily-post.txt" data/
+          cp -a "$SITE/index.html" "$SITE/new.html" "$SITE/new.css" "$SITE/sitemap.xml" "$SITE/robots.txt" .
+          cp -a "$SITE/flash.html" "$SITE/devices.html" .
+          if [ -f "$SITE/README.public.md" ]; then cp -a "$SITE/README.public.md" README.md; fi
+          if [ -f "$SITE/stock.html" ]; then cp -a "$SITE/stock.html" .; fi
+          # readme-index.png, the share image and the Google verification file
+          # are hand-made and live only here: they are never replaced or deleted.
+          git add -A
+          if git diff --cached --quiet; then
+            echo "the public site is already up to date"
+            exit 0
+          fi
+          git config user.name "doctorfixpro-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish the site ($(date -u +%Y-%m-%d))"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "published on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected, rebasing and retrying (attempt $attempt)"
+            git pull --rebase origin main
+          done
+          echo "could not publish after 3 attempts"
+          exit 1
