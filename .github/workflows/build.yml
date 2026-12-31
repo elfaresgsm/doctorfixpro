@@ -65,7 +65,7 @@ jobs:
         run: |
           set -uo pipefail
           export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
-          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml robots.txt README.public.md ar/ ru/ devices.html
+          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ devices.html
           if git diff --cached --quiet; then
             echo "nothing changed in the private repository"
             exit 0
@@ -106,6 +106,10 @@ jobs:
           cp -a "$SITE/ru/." ru/
           cp -a "$SITE/data/build-data.b64" "$SITE/data/daily-post.txt" data/
           cp -a "$SITE/index.html" "$SITE/new.html" "$SITE/new.css" "$SITE/sitemap.xml" "$SITE/robots.txt" .
+          # A sitemap index that points at sitemap.xml: Search Console can get stuck
+          # on a sitemap URL it has never read, and a second URL for the same file
+          # gives it a fresh entry. Optional, so a build without it still publishes.
+          if [ -f "$SITE/sitemap-index.xml" ]; then cp -a "$SITE/sitemap-index.xml" .; fi
           cp -a "$SITE/flash.html" "$SITE/devices.html" .
           if [ -f "$SITE/README.public.md" ]; then cp -a "$SITE/README.public.md" README.md; fi
           if [ -f "$SITE/stock.html" ]; then cp -a "$SITE/stock.html" .; fi
