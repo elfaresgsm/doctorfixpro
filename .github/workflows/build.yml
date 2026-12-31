@@ -65,7 +65,7 @@ jobs:
         run: |
           set -uo pipefail
           export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
-          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ devices.html
+          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ devices.html roms/ firmware/ tools/ check/ compare.html errors.html vercel.json
           if git diff --cached --quiet; then
             echo "nothing changed in the private repository"
             exit 0
@@ -97,20 +97,32 @@ jobs:
           SITE="$RUNNER_TEMP/src"
           # device/, stock/ and new/ are wholly generated: replace them, so a
           # page the build stopped writing does not linger on the site.
-          rm -rf device stock new data ar ru
-          mkdir -p device stock new data ar ru
+          rm -rf device stock new data ar ru roms firmware tools check
+          mkdir -p device stock new data ar ru roms firmware tools check
           cp -a "$SITE/device/." device/
           cp -a "$SITE/stock/." stock/
           cp -a "$SITE/new/." new/
           cp -a "$SITE/ar/." ar/
           cp -a "$SITE/ru/." ru/
+          # the reference sections: ROM families, the firmware archive, the tools
+          # page, the update check and compare pages, and the error codes
+          cp -a "$SITE/roms/." roms/
+          cp -a "$SITE/firmware/." firmware/
+          cp -a "$SITE/tools/." tools/
+          cp -a "$SITE/check/." check/
           cp -a "$SITE/data/build-data.b64" "$SITE/data/daily-post.txt" data/
+          if [ -f "$SITE/data/devices.json" ]; then cp -a "$SITE/data/devices.json" data/; fi
+          if [ -f "$SITE/data/tools.json" ]; then cp -a "$SITE/data/tools.json" data/; fi
           cp -a "$SITE/index.html" "$SITE/new.html" "$SITE/new.css" "$SITE/sitemap.xml" "$SITE/robots.txt" .
           # A sitemap index that points at sitemap.xml: Search Console can get stuck
           # on a sitemap URL it has never read, and a second URL for the same file
           # gives it a fresh entry. Optional, so a build without it still publishes.
           if [ -f "$SITE/sitemap-index.xml" ]; then cp -a "$SITE/sitemap-index.xml" .; fi
           cp -a "$SITE/flash.html" "$SITE/devices.html" .
+          if [ -f "$SITE/compare.html" ]; then cp -a "$SITE/compare.html" .; fi
+          if [ -f "$SITE/errors.html" ]; then cp -a "$SITE/errors.html" .; fi
+          # vercel.json carries the host's own rules; it is copied, never generated
+          if [ -f "$SITE/vercel.json" ]; then cp -a "$SITE/vercel.json" .; fi
           if [ -f "$SITE/README.public.md" ]; then cp -a "$SITE/README.public.md" README.md; fi
           if [ -f "$SITE/stock.html" ]; then cp -a "$SITE/stock.html" .; fi
           # readme-index.png, the share image and the Google verification file
