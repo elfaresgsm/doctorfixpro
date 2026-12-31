@@ -56,9 +56,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node build/build.mjs
 
+      # Housekeeping only: the caches and the generated pages are a convenience for
+      # the next build. If this step cannot push, the site must still publish, so it
+      # is continue-on-error and it says loudly in the log when it skipped.
       - name: Keep the caches and the generated pages in the private repository
+        continue-on-error: true
         working-directory: ${{ runner.temp }}/src
         run: |
+          set -uo pipefail
+          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
           git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml robots.txt README.public.md ar/ ru/ devices.html
           if git diff --cached --quiet; then
             echo "nothing changed in the private repository"
@@ -67,8 +73,23 @@ jobs:
           git config user.name "doctorfixpro-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Build $(date -u +%Y-%m-%d)"
-          export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
-          git push
+          # The private branch can move ahead of this runner while the build runs:
+          # fetch and rebase before every attempt instead of pushing blindly.
+          for attempt in 1 2 3; do
+            if git fetch --depth 50 origin main && git rebase origin/main; then
+              if git push origin HEAD:main; then
+                echo "caches pushed to the private repository on attempt $attempt"
+                exit 0
+              fi
+            else
+              git rebase --abort || true
+            fi
+            echo "cache push attempt $attempt did not land; retrying"
+            sleep 5
+          done
+          echo "::warning title=Cache push skipped::CACHE PUSH SKIPPED - the build succeeded and the site is published, but this run's caches did not reach the private repository. The next build starts from the last cache that did land."
+          echo "CACHE PUSH SKIPPED: caches did not reach the private repository; the site publish is unaffected."
+          exit 1
 
       - name: Publish the generated site here
         run: |
