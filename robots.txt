@@ -1,5 +1,5 @@
-# Doctor Fix Pro - https://elfaresgsm.github.io/doctorfixpro/
+# Doctor Fix Pro - https://doctorfixpro.vercel.app/
 User-agent: *
 Allow: /
 
-Sitemap: https://elfaresgsm.github.io/doctorfixpro/sitemap.xml
+Sitemap: https://doctorfixpro.vercel.app/sitemap.xml

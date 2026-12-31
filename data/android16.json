@@ -1,0 +1,54 @@
+{
+  "checked": "2026-12-31",
+  "note": "A family is listed only when its own release notes state which Android version its builds are based on. A family whose version-to-Android mapping cannot be sourced from the family itself stays in excluded, with the reason.",
+  "families": [
+    {
+      "family": "LineageOS",
+      "versions": ["23."],
+      "android": "Android 16",
+      "label": "LineageOS 23.x",
+      "source": "https://www.lineageos.org/Changelog-30/",
+      "sourceLabel": "LineageOS Changelog 30, 11 October 2025",
+      "quote": "an updated LineageOS based on Android 16"
+    },
+    {
+      "family": "crDroid",
+      "versions": ["12."],
+      "android": "Android 16",
+      "label": "crDroid 12.x",
+      "source": "https://crdroid.net/blog/2025-08-31-crDroid-12-is-now-prime-time-ready",
+      "sourceLabel": "crDroid blog, 31 August 2025",
+      "quote": "crDroid 12 - Bringing Android 16 to the Spotlight"
+    }
+  ],
+  "excluded": [
+    {
+      "family": "PixelOS",
+      "reason": "Version 16.x looks like Android 16, but the project's own release post was not reachable when this was written, so the mapping is not quoted from PixelOS itself."
+    },
+    {
+      "family": "Evolution X",
+      "reason": "Version 12.x is Android 16 by third-party reporting only; no statement from the Evolution X project was found."
+    },
+    {
+      "family": "DerpFest",
+      "reason": "The v16 builds are tagged Android 16 only in a third-party GSI builder's release titles, not in DerpFest's own notes."
+    },
+    {
+      "family": "Matrixx",
+      "reason": "12.x is tagged A16 only in a third-party GSI builder's release titles."
+    },
+    {
+      "family": "AxionOS",
+      "reason": "2.x is tagged A16 only in a third-party GSI builder's release titles."
+    },
+    {
+      "family": "RisingOS Revived",
+      "reason": "The project's own builds for version 9 are Android 17, so its Android 16 releases would be the 8.x line, which this index does not hold."
+    },
+    {
+      "family": "Infinity X",
+      "reason": "Version 4.x is Android 17 per the project's own announcements, so it has no Android 16 builds in this index."
+    }
+  ]
+}

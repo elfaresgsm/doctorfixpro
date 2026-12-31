@@ -1,0 +1,178 @@
+{
+  "checked": "2026-12-31",
+  "note": "Written by hand, one entry per message. Neither Samsung nor MediaTek publishes a reference for these messages, so each entry says what the message means in practice and what to do about it. `certain` is false where the cause depends on the device and the entry says so instead of guessing.",
+  "groups": [
+    {
+      "id": "odin",
+      "title": "Odin",
+      "intro": "Odin prints its own message in the log box and a one-line summary at the end. The summary is almost never the real error: read the last red line above it.",
+      "entries": [
+        {
+          "message": "FAIL! SHA256 is invalid",
+          "means": "The package's own .tar.md5 hash does not match the file. That is either a download that stopped early, a package someone rebuilt, or a file that was modified after it was published.",
+          "fix": "Delete the file and download it again from the vendor's own source. Do not flash it: the hash is the only check you have that the package is the one the vendor published.",
+          "certain": true
+        },
+        {
+          "message": "Complete(Write) operation failed.",
+          "means": "The write stopped part way. The usual causes are the cable, the USB port, a hub in between, or a package that does not belong to this model.",
+          "fix": "Use a rear USB port on a desktop, the cable that came with the phone, no hub, and close every other tool that might hold the port. Then confirm the package is for this exact model before trying again.",
+          "certain": true
+        },
+        {
+          "message": "There is no PIT partition.",
+          "means": "Odin could not read the partition table from the package. Usually the package is a partial one (a single file where a full firmware was expected) or it is for a different model.",
+          "fix": "Use the full firmware for this model. If you are flashing a single file on purpose, tick the box that matches it and leave Re-Partition alone.",
+          "certain": true
+        },
+        {
+          "message": "Re-Partition operation failed.",
+          "means": "The partition table in the package does not match the phone. This is the message that bricks phones when someone flashes another model's firmware with Re-Partition ticked.",
+          "fix": "Do not tick Re-Partition unless you are certain the .pit belongs to this model. Get the firmware for the exact model and CSC and flash it with Re-Partition off.",
+          "certain": true
+        },
+        {
+          "message": "Can't open the serial(COM) port.",
+          "means": "Windows handed the port to something else, or the Samsung driver is not the one Odin expects.",
+          "fix": "Close Odin and every other flashing tool, unplug, reinstall the Samsung USB driver, plug into a different port, then start Odin again.",
+          "certain": true
+        },
+        {
+          "message": "SetupConnection fails, or the log stops after Initialzation.",
+          "means": "The phone is not in download mode, or the port dropped before the handshake.",
+          "fix": "Power the phone off completely, then hold Volume Down + Home (or Bixby) + Power until the warning screen appears, and confirm with Volume Up. Then connect and start Odin.",
+          "certain": true
+        },
+        {
+          "message": "FAIL! (Auth)",
+          "means": "The bootloader refused the image. The package is older than what the phone already runs, or it is not the vendor's signed build for this model. This is the check that stops a downgrade.",
+          "fix": "Flash the newest build for this exact model instead of an older one. There is no legitimate way around the check, and the tools that claim to bypass it are the ones that leave a phone unusable.",
+          "certain": true
+        },
+        {
+          "message": "All threads completed. (succeed 0 / failed 1)",
+          "means": "This is the summary line, not the error. It means one of the lines above it failed.",
+          "fix": "Scroll up in the log box and read the last red line. That line is the actual failure.",
+          "certain": true
+        },
+        {
+          "message": "KNOX WARRANTY VOID: 1 (in download mode)",
+          "means": "Not an error Odin prints: it is the phone's own counter, and it changes to 1 the moment an unofficial image is flashed. It stays at 1.",
+          "fix": "Nothing to fix, and nothing to flash that resets it. It is worth knowing before you start, because some warranty and some banking apps read it.",
+          "certain": true
+        }
+      ]
+    },
+    {
+      "id": "sp-flash-tool",
+      "title": "SP Flash Tool",
+      "intro": "SP Flash Tool talks to the MediaTek bootrom before Android exists, so most of its errors are about the driver, the download agent, or the scatter file, not about the phone's software.",
+      "entries": [
+        {
+          "message": "BROM ERROR : S_BROM_CMD_STARTCMD_FAIL (or STATUS_BROM_CMD_FAIL)",
+          "means": "The tool could not start the bootrom handshake. The usual causes are the preloader/VCOM driver not installed, the cable, or the phone not being fully off.",
+          "fix": "Install the MediaTek VCOM driver, use a USB 2 port, take the battery out if the phone allows it, and connect with the phone off. On phones with a sealed battery, hold Volume Up while connecting.",
+          "certain": true
+        },
+        {
+          "message": "ERROR : S_DL_GET_DRAM_SETTING_FAIL",
+          "means": "The download agent does not match the chip. The DA file in the tool's folder is for a different MediaTek generation.",
+          "fix": "Use the DA that ships with the firmware for this device, or a newer SP Flash Tool that carries a matching DA. Do not mix a DA from another model.",
+          "certain": true
+        },
+        {
+          "message": "ERROR : S_FT_ENABLE_DRAM_FAIL",
+          "means": "The preloader and the download agent disagree, so DRAM could not be brought up. Usually a preloader from a different firmware version than the scatter file.",
+          "fix": "Use the preloader, scatter and images from one single firmware package. Do not mix files between two builds of the same phone.",
+          "certain": true
+        },
+        {
+          "message": "ERROR : S_STORAGE_NOT_MATCH",
+          "means": "The scatter file describes a different storage layout from the phone's. Same family, different variant.",
+          "fix": "Get the firmware for this exact variant. The model name printed under the battery or in Settings is not always the variant the scatter file was made for.",
+          "certain": true
+        },
+        {
+          "message": "STATUS_DAEMON_ERROR",
+          "means": "The tool lost the phone in the middle of an operation. It can be the cable, a USB power saving setting, or the phone rebooting itself.",
+          "fix": "Reconnect, disable USB selective suspend, and run the flash again from the start. If it fails at the same percentage twice, treat it as a driver problem rather than a phone problem.",
+          "certain": true
+        },
+        {
+          "message": "ERROR : S_BROM_DOWNLOAD_DA_FAIL",
+          "means": "The download agent could not be pushed to the phone. Almost always the driver or permissions, not the firmware.",
+          "fix": "On Windows, reinstall the VCOM driver and run the tool as administrator. On Linux, check the udev rules and that you are in the right group.",
+          "certain": true
+        }
+      ]
+    },
+    {
+      "id": "fastboot",
+      "title": "fastboot",
+      "intro": "fastboot failures are short and literal. Most of them are the bootloader saying no, and the message says which no.",
+      "entries": [
+        {
+          "message": "FAILED (remote: 'Flashing is not allowed')",
+          "means": "The bootloader is locked. It will not accept any image that is not the vendor's own signed one.",
+          "fix": "Unlock the bootloader first, which wipes the phone, or flash the vendor's own package through the vendor's tool instead.",
+          "certain": true
+        },
+        {
+          "message": "< waiting for any device >",
+          "means": "fastboot cannot see the phone. Either the phone is not in bootloader mode, the cable is data-only-charging, or the driver is missing.",
+          "fix": "Check with fastboot devices. Use a known data cable, a rear USB port, and install the vendor's USB driver. On Windows the device usually appears as an unknown device until the driver is installed.",
+          "certain": true
+        },
+        {
+          "message": "FAILED (remote: 'Not enough space to resize partition')",
+          "means": "The image is larger than the partition and the phone's dynamic partitions cannot grow. Common when flashing a GSI or a ROM built for a different variant.",
+          "fix": "Flash in fastbootd (fastboot reboot fastboot) so the logical partitions can be resized, and use the image built for this device.",
+          "certain": true
+        },
+        {
+          "message": "fastboot: error: cannot load 'file.img'",
+          "means": "The file is not where you think it is, or the shell is in a different folder.",
+          "fix": "Run the command from the folder that holds the image, or pass the full path. Check the file name has no spaces.",
+          "certain": true
+        },
+        {
+          "message": "error: device unauthorized",
+          "means": "adb has not been allowed on the phone. The RSA prompt was never accepted, or the key changed.",
+          "fix": "Unlock the phone, accept the prompt, and if it does not appear, revoke USB debugging authorisations in developer options and reconnect.",
+          "certain": true
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "title": "The phone itself",
+      "intro": "The messages that are not from a tool: the phone looping, the screen stuck, or nothing on the screen at all.",
+      "entries": [
+        {
+          "message": "Bootloop after flashing",
+          "means": "The image and the phone disagree: a ROM for another variant, a missing vendor partition, or a wipe that did not happen. Occasionally it is a build that is simply broken.",
+          "fix": "Boot to recovery and wipe data, then reflash. If it still loops, flash the stock firmware for this exact model and start again. A bootloop is rarely permanent damage.",
+          "certain": false
+        },
+        {
+          "message": "Stuck on \"Downloading... Do not turn off target\"",
+          "means": "The phone is sitting in download mode waiting for a tool that never sent anything.",
+          "fix": "Hold Power + Volume Down for about ten seconds to leave download mode. Nothing was written, so nothing is lost.",
+          "certain": true
+        },
+        {
+          "message": "Nothing on the screen, no download mode, no recovery",
+          "means": "Either the battery is flat, or the bootloader is damaged. A flat battery looks exactly like a dead phone in download mode.",
+          "fix": "Charge it for an hour on a wall charger before anything else, then try download mode again. If it is still dead, this is a service-centre job, not a flashing job.",
+          "certain": false
+        },
+        {
+          "message": "Flashed, boots, but no network or no IMEI",
+          "means": "The wrong CSC or region package was flashed, or a partition that holds the radio configuration was overwritten.",
+          "fix": "Flash the firmware for the phone's own region and CSC, not just the model. If the IMEI is still missing after that, stop flashing and get it looked at.",
+          "certain": false
+        }
+      ]
+    }
+  ]
+}
