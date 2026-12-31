@@ -1,6 +1,6 @@
 Doctor Fix Pro, 31 December 2026.
 
-16 new Android builds today across 2 families: LineageOS 14 and Android Dumps 2. LineageOS leads with Google Pixel 4a, Google Pixel Fold and LG G6 (Canada - ENG BL).
+25 new Android builds today across 3 families: LineageOS 22, Android Dumps 2 and RisingOS Revived 1. LineageOS leads with AYN Odin (M2), Google Pixel 4a and Google Pixel Fold.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
