@@ -1,6 +1,6 @@
 Doctor Fix Pro, 31 December 2026.
 
-25 new Android builds today across 3 families: LineageOS 22, Android Dumps 2 and RisingOS Revived 1. LineageOS leads with AYN Odin (M2), Google Pixel 4a and Google Pixel Fold.
+41 new Android builds today across 4 families: LineageOS 37, Android Dumps 2, RisingOS Revived 1 and Xiaomi firmware 1. LineageOS leads with AYN Odin (M2), AYN Odin 2 and Dynalink TV Box 4K (2021).
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
