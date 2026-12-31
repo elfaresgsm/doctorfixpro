@@ -69,6 +69,7 @@ import { errorsSitemapEntries, writeErrorsPage } from "./errors-page.mjs";
 import { lookupSitemapEntries, writeLookupPages } from "./lookup-pages.mjs";
 import { android16SitemapEntries, writeAndroid16Pages } from "./android16-pages.mjs";
 import { guidesSitemapEntries, writeGuidesPages } from "./guides-pages.mjs";
+import { brandSitemapEntries, writeBrandPages } from "./brand-pages.mjs";
 import { stampTree } from "./schema.mjs";
 import { newSitemapEntries, writeNewPages } from "./new-pages.mjs";
 import { hubSitemapEntries, writeHubPage } from "./hub-page.mjs";
@@ -2096,6 +2097,7 @@ async function main() {
       ...lookupSitemapEntries(generated),
       ...android16SitemapEntries(ROOT, generated),
       ...guidesSitemapEntries(ROOT, generated),
+      ...brandSitemapEntries(ROOT, generated),
       ...hubSitemapEntries(generated),
       ...localeSitemapEntries(generated),
       ...postSitemap,
@@ -2136,6 +2138,8 @@ async function main() {
   const a16 = await writeAndroid16Pages({ root: ROOT, rows, generated });
   // How to flash, by tool: steps are vendor-documented or marked as practice.
   const guides = await writeGuidesPages({ root: ROOT, generated });
+  // Brand hubs: Samsung, Xiaomi, Redmi, Realme, Oppo, in every ready language.
+  const brands = await writeBrandPages({ root: ROOT, rows, generated });
   console.log(`errors: ${errorPages.entries} entries in ${errorPages.groups} groups, ${errorPages.written} file(s) written`);
   // One page that gathers every ROM and every stock flash file, with the
   // search and the filters done in the browser on top of the static rows.

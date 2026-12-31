@@ -16,6 +16,7 @@
  */
 
 import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { esc, presentSections, renderSectionPage, sectionSitemapEntries, writeSectionPage } from "./section-chrome.mjs";
 import { KEY_TWIN_LANGS } from "./locales.mjs";
@@ -160,7 +161,7 @@ export async function writeGuidesPages({ root, generated = "" }) {
 export function guidesSitemapEntries(root, generated = "") {
   let lastmod = generated;
   try {
-    lastmod = JSON.parse(require("node:fs").readFileSync(DATA(root), "utf8")).checked || generated;
+    lastmod = JSON.parse(readFileSync(DATA(root), "utf8")).checked || generated;
   } catch {
     /* no data file: no page either */
   }

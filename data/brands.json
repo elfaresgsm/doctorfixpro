@@ -1,0 +1,11 @@
+{
+  "checked": "2026-12-31",
+  "note": "A hub lists the devices whose own name starts with the brand. Nothing is inferred from a codename pattern: a device that the index does not name under the brand is not in that hub.",
+  "brands": [
+    { "slug": "samsung", "name": "Samsung", "match": "^samsung\\b" },
+    { "slug": "xiaomi", "name": "Xiaomi", "match": "^xiaomi\\b" },
+    { "slug": "redmi", "name": "Redmi", "match": "^redmi\\b" },
+    { "slug": "realme", "name": "Realme", "match": "^realme\\b" },
+    { "slug": "oppo", "name": "Oppo", "match": "^oppo\\b" }
+  ]
+}

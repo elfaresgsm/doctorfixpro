@@ -21,6 +21,7 @@
  */
 
 import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { SITE_URL, slugify } from "./device-pages.mjs";
 import {
@@ -234,7 +235,7 @@ export async function writeAndroid16Pages({ root, rows, generated = "" }) {
 export function android16SitemapEntries(root, generated = "") {
   let lastmod = generated;
   try {
-    lastmod = JSON.parse(require("node:fs").readFileSync(DATA(root), "utf8")).checked || generated;
+    lastmod = JSON.parse(readFileSync(DATA(root), "utf8")).checked || generated;
   } catch {
     /* no data file: no page either */
   }
