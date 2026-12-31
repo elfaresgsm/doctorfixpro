@@ -32,9 +32,9 @@ export const LANGS = [
   { code: "en", dir: "ltr", label: "English", short: "EN", ready: true },
   { code: "ar", dir: "rtl", label: "العربية", short: "AR", ready: true },
   { code: "ru", dir: "ltr", label: "Русский", short: "RU", ready: true },
-  { code: "es", dir: "ltr", label: "Español", short: "ES", ready: false },
-  { code: "pt", dir: "ltr", label: "Português", short: "PT", ready: false },
-  { code: "id", dir: "ltr", label: "Bahasa Indonesia", short: "ID", ready: false },
+  { code: "es", dir: "ltr", label: "Español", short: "ES", ready: true, twins: false },
+  { code: "pt", dir: "ltr", label: "Português", short: "PT", ready: true, twins: false },
+  { code: "id", dir: "ltr", label: "Bahasa Indonesia", short: "ID", ready: true, twins: false },
 ];
 
 /** The languages the build writes today. */
@@ -42,6 +42,15 @@ export const LOCALES = LANGS.filter((l) => l.ready);
 
 /** The non-English ones: what every page module loops over. */
 export const TWIN_LANGS = LOCALES.filter((l) => l.code !== "en");
+
+/**
+ * The languages that also get a twin of the five legacy key pages (index,
+ * flash, stock, new, devices). Those pages carry their own hand-written string
+ * tables, so a language joins them only once its table is written: es, pt and
+ * id are built for the generated section pages first, which is where their
+ * strings already exist.
+ */
+export const KEY_TWIN_LANGS = LOCALES.filter((l) => l.code !== "en" && l.twins !== false);
 
 /** Writing direction for a language code, whether or not it is ready yet. */
 export const dirFor = (lang) => (LANGS.find((l) => l.code === lang) || {}).dir || "ltr";
@@ -293,9 +302,9 @@ export function pageUrl(page, lang) {
 }
 
 /** The hreflang block: the same four lines on every version of a page. */
-export function hreflangBlock(page) {
+export function hreflangBlock(page, langs = LOCALES) {
   return [
-    ...LOCALES.map(
+    ...langs.map(
       (l) => `<link rel="alternate" hreflang="${l.code}" href="${pageUrl(page, l.code)}">`
     ),
     `<link rel="alternate" hreflang="x-default" href="${pageUrl(page, "en")}">`,
@@ -362,7 +371,7 @@ function translateHead(html, page, lang) {
       .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(head.desc)}$2`);
   }
   const url = pageUrl(page, lang);
-  const alternates = out.includes('hreflang="x-default"') ? "" : `\n${hreflangBlock(page)}`;
+  const alternates = out.includes('hreflang="x-default"') ? "" : `\n${hreflangBlock(page, KEY_TWIN_LANGS)}`;
   out = out
     .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}">${alternates}`)
     .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`);
@@ -401,7 +410,7 @@ function annotateEnglish(html, page) {
     );
   }
   if (!out.includes('hreflang="x-default"')) {
-    out = out.replace(/(<link rel="canonical" href="[^"]*">)/, `$1\n${hreflangBlock(page)}`);
+    out = out.replace(/(<link rel="canonical" href="[^"]*">)/, `$1\n${hreflangBlock(page, KEY_TWIN_LANGS)}`);
   }
   if (!out.includes('class="lang-switch"')) {
     out = out.replace("</head>", `${SWITCH_CSS}\n</head>`);
@@ -499,8 +508,7 @@ export async function writeLocalePages({ root, crawlBlockFor = null, generated =
     const annotated = annotateEnglish(english, page);
     if (await put(join(root, page), annotated)) stats.written += 1;
 
-    for (const { code } of LOCALES) {
-      if (code === "en") continue;
+    for (const { code } of KEY_TWIN_LANGS) {
       const dir = join(root, code);
       await mkdir(dir, { recursive: true });
       let twin = translateHead(annotated, page, code);
@@ -523,8 +531,7 @@ export async function writeLocalePages({ root, crawlBlockFor = null, generated =
 /** Sitemap entries for the twins, with their alternates. */
 export function localeSitemapEntries(generated) {
   const out = [];
-  for (const { code } of LOCALES) {
-    if (code === "en") continue;
+  for (const { code } of KEY_TWIN_LANGS) {
     for (const page of KEY_PAGES) {
       out.push({ loc: pageUrl(page, code), lastmod: generated });
     }

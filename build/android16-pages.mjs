@@ -30,6 +30,7 @@ import {
   sectionSitemapEntries,
   writeSectionPage,
 } from "./section-chrome.mjs";
+import { KEY_TWIN_LANGS } from "./locales.mjs";
 
 export const PAGE = "android16/index.html";
 const DATA = (root) => join(root, "data", "android16.json");
@@ -174,7 +175,7 @@ ${(data.excluded || []).map((x) => `      <li><b>${esc(x.family)}</b> ${esc(x.re
     lang,
     page: PAGE,
     up,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     title: s(lang, "title"),
     desc: s(lang, "desc"),
     h1: esc(s(lang, "h1")),
@@ -214,7 +215,7 @@ export async function writeAndroid16Pages({ root, rows, generated = "" }) {
   const written = await writeSectionPage({
     root,
     page: PAGE,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     generated,
     render: (ctx) => pageHtml({ data, groups, totals, ...ctx }),
   });
@@ -226,7 +227,7 @@ export async function writeAndroid16Pages({ root, rows, generated = "" }) {
     written,
     families: groups.length,
     devices: totals.devices,
-    entries: sectionSitemapEntries(PAGE, data.checked || generated, { changefreq: "weekly", priority: "0.7" }),
+    entries: sectionSitemapEntries(PAGE, data.checked || generated, { changefreq: "weekly", priority: "0.7", langs: KEY_TWIN_LANGS }),
   };
 }
 
@@ -237,5 +238,5 @@ export function android16SitemapEntries(root, generated = "") {
   } catch {
     /* no data file: no page either */
   }
-  return sectionSitemapEntries(PAGE, lastmod, { changefreq: "weekly", priority: "0.7" });
+  return sectionSitemapEntries(PAGE, lastmod, { changefreq: "weekly", priority: "0.7", langs: KEY_TWIN_LANGS });
 }

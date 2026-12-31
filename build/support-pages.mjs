@@ -28,6 +28,7 @@ import { gzipSync } from "node:zlib";
 import { join } from "node:path";
 import { slugify } from "./device-pages.mjs";
 import { esc, presentSections, renderSectionPage, sectionSitemapEntries, upFor, writeSectionPage } from "./section-chrome.mjs";
+import { KEY_TWIN_LANGS } from "./locales.mjs";
 
 const STOCK = "Stock firmware";
 const PACKAGES = new Set(["GApps", "Magisk"]);
@@ -488,7 +489,7 @@ ${PAGE_CSS}`;
     lang,
     page: "check/index.html",
     up,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     title: t(lang, "check_title"),
     desc: t(lang, "check_desc"),
     h1: t(lang, "check_h1"),
@@ -530,7 +531,7 @@ ${PAGE_CSS}`;
     lang,
     page: "compare.html",
     up,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     title: t(lang, "compare_title"),
     desc: t(lang, "compare_desc"),
     h1: t(lang, "compare_h1"),
@@ -552,14 +553,14 @@ export async function writeSupportPages({ root, rows, sections = [], generated =
   written += await writeSectionPage({
     root,
     page: "check/index.html",
-    present,
+    present, langs: KEY_TWIN_LANGS,
     generated,
     render: (ctx) => checkPage({ ...ctx, data: index.data }),
   });
   written += await writeSectionPage({
     root,
     page: "compare.html",
-    present,
+    present, langs: KEY_TWIN_LANGS,
     generated,
     render: (ctx) => comparePage({ ...ctx, data: index.data }),
   });
@@ -576,7 +577,7 @@ export async function writeSupportPages({ root, rows, sections = [], generated =
 /** Sitemap rows for /check/ and /compare and their twins. */
 export function supportSitemapEntries(generated = "") {
   return [
-    ...sectionSitemapEntries("check/index.html", generated, { changefreq: "weekly", priority: "0.8" }),
-    ...sectionSitemapEntries("compare.html", generated, { changefreq: "weekly", priority: "0.7" }),
+    ...sectionSitemapEntries("check/index.html", generated, { changefreq: "weekly", priority: "0.8", langs: KEY_TWIN_LANGS }),
+    ...sectionSitemapEntries("compare.html", generated, { changefreq: "weekly", priority: "0.7", langs: KEY_TWIN_LANGS }),
   ];
 }

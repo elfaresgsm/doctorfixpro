@@ -24,6 +24,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { presentSections, renderSectionPage, sectionSitemapEntries, writeSectionPage } from "./section-chrome.mjs";
+import { KEY_TWIN_LANGS } from "./locales.mjs";
 import { esc } from "./section-chrome.mjs";
 
 const MANIFEST = "https://dl.google.com/android/repository/repository2-3.xml";
@@ -263,7 +264,7 @@ export async function writeToolsPages({ root, generated = "" }) {
   const written = await writeSectionPage({
     root,
     page: "tools/index.html",
-    present,
+    present, langs: KEY_TWIN_LANGS,
     generated,
     render: (ctx) => pageHtml({ data, ...ctx }),
   });
@@ -275,6 +276,7 @@ export async function writeToolsPages({ root, generated = "" }) {
     entries: sectionSitemapEntries("tools/index.html", data.checked || generated, {
       changefreq: "monthly",
       priority: "0.7",
+      langs: KEY_TWIN_LANGS,
     }),
   };
 }
@@ -291,5 +293,5 @@ export function toolsSitemapEntries(root, generated = "") {
   } catch {
     /* no data file: the page is not written either */
   }
-  return sectionSitemapEntries("tools/index.html", lastmod, { changefreq: "monthly", priority: "0.7" });
+  return sectionSitemapEntries("tools/index.html", lastmod, { changefreq: "monthly", priority: "0.7", langs: KEY_TWIN_LANGS });
 }

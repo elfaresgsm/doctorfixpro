@@ -26,6 +26,7 @@ import { access, mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { FOOTER_LINKS_HTML, SITE_URL } from "./device-pages.mjs";
 import { LOCALES, TWIN_LANGS, dirFor, pageUrl, hreflangBlock, languageSwitch } from "./locales.mjs";
+import * as EXTRA from "./i18n-extra.mjs";
 import { THEME_CSS, THEME_HEAD, THEME_SCRIPT, renderHeader } from "./chrome.mjs";
 
 export const esc = (value) =>
@@ -414,10 +415,11 @@ const STR = {
     model_note_mirror: "Файл лежит на стороннем мирроре, а не на сервере производителя.",
     roms_note_window: "«Собираются сейчас» значит сборку за последние {days} дней, считая от дня написания этой страницы.",
   },
-  /* es, pt, id: strings go here when the translation pass starts. */
-  es: {},
-  pt: {},
-  id: {},
+  /* es, pt, id live in build/i18n-extra.mjs: one file per translation pass,
+     keyed the same way, so a language can be finished without touching this. */
+  es: EXTRA.ES,
+  pt: EXTRA.PT,
+  id: EXTRA.ID,
 };
 
 /** Look a label up, falling back to English. */
@@ -618,10 +620,10 @@ ${THEME_SCRIPT}
 }
 
 /** Write one page in English, Arabic and Russian. Returns the file count. */
-export async function writeSectionPage({ root, page, render, present, generated }) {
+export async function writeSectionPage({ root, page, render, present, generated, langs = TWIN_LANGS }) {
   const targets = [
     { lang: "en", file: join(root, page), up: upFor(page) },
-    ...TWIN_LANGS.map((l) => ({
+    ...langs.map((l) => ({
       lang: l.code,
       file: join(root, l.code, page),
       up: upFor(`${l.code}/${page}`),
@@ -641,8 +643,8 @@ export async function writeSectionPage({ root, page, render, present, generated 
 export const upFor = (page) => "../".repeat(String(page).split("/").length - 1);
 
 /** Sitemap entries for a page and its two twins, with the page's real date. */
-export function sectionSitemapEntries(page, lastmod, { changefreq = "weekly", priority = "0.7" } = {}) {
-  return LOCALES.map((l) => ({
+export function sectionSitemapEntries(page, lastmod, { changefreq = "weekly", priority = "0.7", langs = LOCALES } = {}) {
+  return langs.map((l) => ({
     loc: pageUrl(page, l.code),
     lastmod,
     changefreq,

@@ -18,6 +18,7 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { esc, presentSections, renderSectionPage, sectionSitemapEntries, writeSectionPage } from "./section-chrome.mjs";
+import { KEY_TWIN_LANGS } from "./locales.mjs";
 
 export const PAGE = "guides/index.html";
 const DATA = (root) => join(root, "data", "guides.json");
@@ -97,7 +98,7 @@ ${list}
     lang,
     page: PAGE,
     up,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     title: s(lang, "title"),
     desc: s(lang, "desc"),
     h1: esc(s(lang, "h1")),
@@ -140,7 +141,7 @@ export async function writeGuidesPages({ root, generated = "" }) {
   const written = await writeSectionPage({
     root,
     page: PAGE,
-    present,
+    present, langs: KEY_TWIN_LANGS,
     generated,
     render: (ctx) => pageHtml({ data, ...ctx }),
   });
@@ -152,7 +153,7 @@ export async function writeGuidesPages({ root, generated = "" }) {
     written,
     guides,
     steps,
-    entries: sectionSitemapEntries(PAGE, data.checked || generated, { changefreq: "monthly", priority: "0.8" }),
+    entries: sectionSitemapEntries(PAGE, data.checked || generated, { changefreq: "monthly", priority: "0.8", langs: KEY_TWIN_LANGS }),
   };
 }
 
@@ -163,5 +164,5 @@ export function guidesSitemapEntries(root, generated = "") {
   } catch {
     /* no data file: no page either */
   }
-  return sectionSitemapEntries(PAGE, lastmod, { changefreq: "monthly", priority: "0.8" });
+  return sectionSitemapEntries(PAGE, lastmod, { changefreq: "monthly", priority: "0.8", langs: KEY_TWIN_LANGS });
 }

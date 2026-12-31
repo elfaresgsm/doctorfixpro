@@ -16,7 +16,7 @@
 import { readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { esc, presentSections, renderSectionPage, sectionSitemapEntries, writeSectionPage } from "./section-chrome.mjs";
-import { TWIN_LANGS } from "./locales.mjs";
+import { KEY_TWIN_LANGS } from "./locales.mjs";
 
 export const PAGE = "lookup/index.html";
 export const DATA_FILE = "data/devices.json";
@@ -261,7 +261,7 @@ export async function writeLookupPages({ root, generated = "", devices = 0 }) {
     slugs = [];
   }
   let written = 0;
-  for (const lang of ["en", ...TWIN_LANGS.map((l) => l.code)]) {
+  for (const lang of ["en", ...KEY_TWIN_LANGS.map((l) => l.code)]) {
     const up = lang === "en" ? "../" : "../../";
     const html = lookupPage({ lang, up, present, generated, slugs, devices });
     const { mkdir, writeFile } = await import("node:fs/promises");
@@ -274,5 +274,5 @@ export async function writeLookupPages({ root, generated = "", devices = 0 }) {
 }
 
 export function lookupSitemapEntries(generated = "") {
-  return sectionSitemapEntries(PAGE, generated, { changefreq: "monthly", priority: "0.8" });
+  return sectionSitemapEntries(PAGE, generated, { changefreq: "monthly", priority: "0.8", langs: KEY_TWIN_LANGS });
 }
