@@ -2,7 +2,7 @@
 
 [![Live site](https://img.shields.io/website?url=https%3A%2F%2Felfaresgsm.github.io%2Fdoctorfixpro%2F&label=live%20site&up_message=online&down_message=offline)](https://elfaresgsm.github.io/doctorfixpro/)
 [![Last build](https://img.shields.io/github/last-commit/elfaresgsm/doctorfixpro?label=last%20build)](https://github.com/elfaresgsm/doctorfixpro/commits/main)
-[![Builds in the index](https://img.shields.io/badge/builds-8%2C046-blue)](https://elfaresgsm.github.io/doctorfixpro/)
+[![Builds in the index](https://img.shields.io/badge/builds-8%2C101-blue)](https://elfaresgsm.github.io/doctorfixpro/)
 [![License](https://img.shields.io/github/license/elfaresgsm/doctorfixpro?label=license)](LICENSE)
 
 **Every fresh Android build, in one clean index.** Nightly ROMs, recoveries and vendor firmware for Android phones and tablets, grouped by family, with the build date and the file size on every row and a download link that goes straight to the server that hosts the file.
@@ -17,7 +17,7 @@
 
 Doctor Fix Pro collects what the ROM projects and the manufacturers publish for Android devices and puts it in one searchable index. Search a device name or a codename, narrow the list by build date, then download the file from the source that hosts it. No account, no ad page, no shortener.
 
-Today the index holds **8,046 builds across 18 families and 6,697 devices**, with build dates from March 2013 to today. Stock firmware adds **5,676 models across 48 brands**, one row per model.
+Today the index holds **8,101 builds across 18 families and 6,697 devices**, with build dates from March 2013 to today. Stock firmware adds **5,731 models across 48 brands**, one row per model.
 
 Families in the index: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, GApps, Magisk, Android Dumps, Recovery, Google factory images, Nothing archive, Motorola firmware and Stock firmware.
 
@@ -73,7 +73,7 @@ Doctor Fix Pro is not affiliated with Google, LineageOS, crDroid or any device v
 
 يجمع المشروع ما تنشره فرق الرومات والمصنّعون من بناءات لأجهزة أندرويد، ويضعها في فهرس واحد قابل للبحث. تبحث باسم الجهاز أو بالكودنيم، وتضيّق القائمة بتاريخ البناء، ثم تحمّل الملف من المصدر الذي يستضيفه. بلا حساب، وبلا صفحة إعلانات، وبلا مختصرات روابط.
 
-يضم الفهرس اليوم **8,046 بناءً ضمن 18 عائلة و6,697 جهازًا**، وتواريخ البناء تمتد من مارس 2013 حتى اليوم. ويضيف قسم فيرموير الشركات **5,676 طرازًا ضمن 48 علامة تجارية**، سطر واحد لكل طراز.
+يضم الفهرس اليوم **8,101 بناءً ضمن 18 عائلة و6,697 جهازًا**، وتواريخ البناء تمتد من مارس 2013 حتى اليوم. ويضيف قسم فيرموير الشركات **5,731 طرازًا ضمن 48 علامة تجارية**، سطر واحد لكل طراز.
 
 العائلات في الفهرس: LineageOS, crDroid, Evolution X, DerpFest, PixelOS, Matrixx, AxionOS, RisingOS Revived, Infinity X, Xiaomi firmware, GApps, Magisk, Android Dumps, Recovery, Google factory images, Nothing archive, Motorola firmware and Stock firmware.
 
