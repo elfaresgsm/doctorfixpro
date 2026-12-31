@@ -140,7 +140,7 @@ const STR = {
     legend_head: "What the labels mean",
     legend_vendor: "Vendor server: the file is on the phone maker's own download server.",
     legend_drive:
-      "Google Drive: the file is an upload on Google Drive by the source this index reads, not by the vendor. It is not a vendor download, and if the upload is removed later the link stops working. The row still says Google Drive, because that is where it pointed.",
+      "Google Drive, community upload: the file is an upload on Google Drive by the source this index reads, not by the vendor. It is not a vendor download, and if the upload is removed later the link stops working. Every row in the stock archive dated before 2016 is of this kind, so those dates are when a community upload was made, not when a vendor published firmware.",
     legend_page:
       "Official page: the vendor publishes the version, not a file. The link opens the vendor's own page, and the file comes through the vendor's own tool or updater.",
     legend_mirror: "Third-party mirror: a mirror that keeps the vendor's files. Not the vendor's own server.",
@@ -257,7 +257,7 @@ const STR = {
     legend_head: "اللبلات معناها إيه",
     legend_vendor: "سيرفر الشركة: الملف على سيرفر التحميل بتاع الشركة المصنّعة نفسه.",
     legend_drive:
-      "جوجل درايف: الملف مرفوع على جوجل درايف بواسطة المصدر اللي الفهرس بيقرأ منه، مش الشركة المصنّعة. ده مش تحميل رسمي من الشركة، ولو الرفع اتشال بعدين اللينك بيقف. الصف بيفضل يقول جوجل درايف، لأنه ده اللي كان بيوصل له.",
+      "جوجل درايف، رفع مجتمعي: الملف مرفوع على جوجل درايف بواسطة المصدر اللي الفهرس بيقرأ منه، مش الشركة المصنّعة. ده مش تحميل رسمي من الشركة، ولو الرفع اتشال بعدين اللينك بيقف. كل صفوف أرشيف الفيرموير الرسمي اللي تاريخها قبل 2016 من النوع ده، فالتاريخ ده تاريخ رفع مجتمعي مش تاريخ نشر من الشركة.",
     legend_page:
       "صفحة رسمية: الشركة بتنشر الإصدار مش الملف. اللينك بيفتح صفحة الشركة نفسها، والملف بييجي من أداة الشركة أو التحديث بتاعها.",
     legend_mirror: "ميرور طرف تالت: ميرور بيحتفظ بملفات الشركة. مش سيرفر الشركة نفسه.",
@@ -373,7 +373,7 @@ const STR = {
     legend_head: "Что означают метки",
     legend_vendor: "Сервер производителя: файл лежит на собственном сервере загрузок производителя.",
     legend_drive:
-      "Google Drive: файл загружен на Google Drive источником, который читает этот каталог, а не производителем. Это не загрузка производителя, и если её уберут, ссылка перестанет работать. В строке так и останется Google Drive, потому что туда она и вела.",
+      "Google Drive, загрузка сообщества: файл загружен на Google Drive источником, который читает этот каталог, а не производителем. Это не загрузка производителя, и если её уберут, ссылка перестанет работать. Все строки архива стоковых прошивок с датой до 2016 года именно такие, поэтому эта дата — дата загрузки сообществом, а не публикации производителем.",
     legend_page:
       "Официальная страница: производитель публикует версию, а не файл. Ссылка открывает страницу производителя, а файл приходит через его программу или обновление.",
     legend_mirror: "Сторонний миррор: миррор, который хранит файлы производителя. Не собственный сервер производителя.",

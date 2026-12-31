@@ -1337,36 +1337,41 @@ async function fetchGoogle(fam, cfg, problems) {
   }
 
   const rows = [];
+  // Every build Google publishes for the device, not only the newest one. This
+  // is the only source in the index that keeps a real archive: the release
+  // candidate name carries the build date (CP4A.261205.008.B2 -> 2026-12-05),
+  // and the download link is Google's own dl.google.com host. Builds whose name
+  // carries no date are left out rather than shown with a guessed one.
   let undated = 0;
   for (const p of products) {
     const hit = cache[p.c];
     if (!hit || !Array.isArray(hit.builds) || !hit.builds.length) continue;
-    const best = hit.builds.reduce((a, b) => (Number(b.id) > Number(a.id) ? b : a));
-    // The build id carries the build date: CP4A.261205.008.B2 -> 2026-12-05.
-    const m = /(\d{2})(\d{2})(\d{2})/.exec(best.rc);
-    if (!m) {
-      undated++;
-      continue;
+    for (const build of hit.builds) {
+      const m = /(\d{2})(\d{2})(\d{2})/.exec(String(build.rc || ""));
+      if (!m) {
+        undated++;
+        continue;
+      }
+      rows.push(
+        makeRow({
+          d: p.d || p.c,
+          c: p.c,
+          f: fam.name,
+          r: fam.rom,
+          v: build.rc,
+          b: `20${m[1]}-${m[2]}-${m[3]}`,
+          u: build.u,
+        })
+      );
     }
-    rows.push(
-      makeRow({
-        d: p.d || p.c,
-        c: p.c,
-        f: fam.name,
-        r: fam.rom,
-        v: best.rc,
-        b: `20${m[1]}-${m[2]}-${m[3]}`,
-        u: best.u,
-      })
-    );
   }
-  if (undated) console.log(`  ${fam.name}: ${undated} device(s) skipped, their build id carries no date`);
+  if (undated) console.log(`  ${fam.name}: ${undated} build(s) skipped, their name carries no date`);
   try {
     await writeFile(GOOGLE_CACHE_PATH, JSON.stringify({ version: 1, generated: new Date().toISOString().slice(0, 10), key, products: cache }) + "\n");
   } catch (err) {
     problems.push(`google cache: ${err.message}`);
   }
-  console.log(`  ${fam.name}: ${rows.length} devices with a factory image`);
+  console.log(`  ${fam.name}: ${rows.length} factory images across ${products.length} device(s)`);
   return rows;
 }
 
