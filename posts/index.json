@@ -1,5 +1,33 @@
 [
   {
+    "slug": "lineageos-31-phones-started-weekly-builds-in-december-2026",
+    "title": "31 LineageOS phones started building every seven days in December",
+    "summary": "Of the 383 devices LineageOS builds for, 31 went from a gap of 14 to 49 days between builds to exactly seven, all between 16 and 23 December. The dates, the devices, and what the change does and does not prove.",
+    "date": "2026-12-31",
+    "lang": "en",
+    "tags": [
+      "android",
+      "lineageos",
+      "rom",
+      "builds"
+    ],
+    "link": "posts/lineageos-31-phones-started-weekly-builds-in-december-2026.html"
+  },
+  {
+    "slug": "lineageos-31-apparat-pereshel-na-ezhenedelnye-sborki",
+    "title": "31 аппарат LineageOS в декабре перешёл на сборки раз в семь дней",
+    "summary": "Из 383 аппаратов, для которых собирается LineageOS, 31 перешли с интервала в 14–49 дней на ровно семь дней, и все — между 16 и 23 декабря. Даты, аппараты и честная оговорка о том, что это доказывает и чего не доказывает.",
+    "date": "2026-12-31",
+    "lang": "ru",
+    "tags": [
+      "android",
+      "lineageos",
+      "прошивка",
+      "сборки"
+    ],
+    "link": "posts/lineageos-31-apparat-pereshel-na-ezhenedelnye-sborki.html"
+  },
+  {
     "slug": "seven-phones-from-2017-that-still-get-builds-in-2026",
     "title": "Seven phones from 2017 that still get builds in 2026",
     "summary": "Seven devices from 2016 and 2017 that received a build in the last week, with the dates, the sizes, and an honest account of what that does and does not mean.",
