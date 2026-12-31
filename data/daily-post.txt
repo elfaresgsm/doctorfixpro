@@ -1,10 +1,10 @@
 Doctor Fix Pro, 31 December 2026.
 
-6 new Android builds today across 2 families: LineageOS 4 and Android Dumps 2. LineageOS leads with Google Pixel 4a, Motorola moto g15 / moto g15 power / moto g05 and Nvidia Jetson (TX2 / TX2 NX) [Android TV].
+7 new Android builds today across 2 families: LineageOS 5 and Android Dumps 2. LineageOS leads with Google Pixel 4a, Google Pixel Fold and Motorola moto g15 / moto g15 power / moto g05.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
 The index is checked every morning, so this list is new each day, and every day keeps its own page so you can look back at what landed earlier in the week.
 
 Today's list: https://elfaresgsm.github.io/doctorfixpro/new.html
-All 8101 builds in the index: https://elfaresgsm.github.io/doctorfixpro/
+All 8146 builds in the index: https://elfaresgsm.github.io/doctorfixpro/
