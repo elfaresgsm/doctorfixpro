@@ -1,12 +1,10 @@
-Doctor Fix Pro, 30 December 2026.
+Doctor Fix Pro, 31 December 2026.
 
-61 new Android builds today across 4 families: LineageOS 47, Xiaomi firmware 8, crDroid 5 and Android Dumps 1. LineageOS leads with Fairphone Fairphone 3 / 3+, Fairphone Fairphone 4 and Google Pixel 7 Pro.
+4 new Android builds today across 2 families: LineageOS 2 and Android Dumps 2. LineageOS leads with Nvidia Jetson (TX2 / TX2 NX) [Android TV] and Samsung Galaxy M20.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
 The index is checked every morning, so this list is new each day, and every day keeps its own page so you can look back at what landed earlier in the week.
 
-(No build is dated 31 December 2026 yet, so this is the newest day with builds.)
-
 Today's list: https://elfaresgsm.github.io/doctorfixpro/new.html
-All 8028 builds in the index: https://elfaresgsm.github.io/doctorfixpro/
+All 8046 builds in the index: https://elfaresgsm.github.io/doctorfixpro/
