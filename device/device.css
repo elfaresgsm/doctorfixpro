@@ -91,6 +91,8 @@ h1 .code{display:inline-block; margin-inline-start:var(--s2); padding:2px 8px; b
 .tbl .dl{white-space:nowrap; font-weight:650}
 .tbl .dl a + a{margin-inline-start:10px; font-weight:500; color:var(--muted)}
 .empty{padding:var(--s5); color:var(--muted)}
+.note{margin:0 0 var(--s4); padding:10px 14px; border:1px solid var(--accent-line); border-radius:var(--r-sm);
+  background:var(--accent-tint); color:var(--ink-2); font-size:var(--t-13); max-width:78ch}
 
 /* footer */
 .footer{margin-top:var(--s7); background:linear-gradient(180deg,var(--silver-1),var(--silver-3)); border-top:1px solid var(--line-2)}
