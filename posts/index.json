@@ -1,5 +1,33 @@
 [
   {
+    "slug": "seven-phones-from-2017-that-still-get-builds-in-2026",
+    "title": "Seven phones from 2017 that still get builds in 2026",
+    "summary": "Seven devices from 2016 and 2017 that received a build in the last week, with the dates, the sizes, and an honest account of what that does and does not mean.",
+    "date": "2026-12-31",
+    "lang": "en",
+    "tags": [
+      "android",
+      "lineageos",
+      "rom",
+      "builds"
+    ],
+    "link": "posts/seven-phones-from-2017-that-still-get-builds-in-2026.html"
+  },
+  {
+    "slug": "sem-telefonov-2017-goda-kotorye-vse-eshche-poluchayut-sborki",
+    "title": "Семь телефонов 2017 года, которые всё ещё получают сборки в 2026-м",
+    "summary": "Семь аппаратов 2016–2017 годов, получивших сборку за последнюю неделю: даты, размеры и честная оговорка о том, что это значит и чего не значит.",
+    "date": "2026-12-31",
+    "lang": "ru",
+    "tags": [
+      "android",
+      "lineageos",
+      "прошивка",
+      "сборки"
+    ],
+    "link": "posts/sem-telefonov-2017-goda-kotorye-vse-eshche-poluchayut-sborki.html"
+  },
+  {
     "slug": "samsung-galaxy-a52s-5g-a52sxq-proshivka-zagruzchik-i-put-nazad",
     "title": "Samsung Galaxy A52s 5G (a52sxq): прошивка, загрузчик и путь назад",
     "summary": "Особенности Samsung: загрузчик, Knox и то, как вернуться на стоковую прошивку.",
