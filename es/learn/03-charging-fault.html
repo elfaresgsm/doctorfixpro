@@ -160,49 +160,49 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta">Vídeo: <a href="https://www.youtube.com/watch?v=0w4_Zl3ixyI" target="_blank" rel="noopener noreferrer">Hardware Solution Samsung Galaxy SM-S22 5G Plus S906U Charging Data</a> &middot; 8 min</p>
   <h2>Los pasos</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Start with the charger and cable: use a known-good 5 V charger and a cable you trust. Half of charging faults are a dead cable.</span></li>
-    <li><span class="k">2</span><span>Clean the socket: a small brush and isopropyl alcohol, then look inside for dirt or a bent pin.</span></li>
-    <li><span class="k">3</span><span>Measure the 5 V at the socket&#39;s board-side pads. If the 5 V arrives and the socket is sound, the fault is on the board, not outside it.</span></li>
-    <li><span class="k">4</span><span>Follow the charging path: fuse, then the zero-ohm resistor, then the charging IC. Test each one on continuity and diode before you think about removing it.</span></li>
-    <li><span class="k">5</span><span>Try a battery you know is good. A flat or damaged battery shows the same symptoms as a dead charging IC.</span></li>
-    <li><span class="k">6</span><span>If it charges but gets hot, measure current with an ammeter or a USB meter. Heat with a high draw means a short on the rail, not the IC.</span></li>
-    <li><span class="k">7</span><span>Record every step and its result. A fault that is not recorded comes back.</span></li>
+    <li><span class="k">1</span><span>Empieza por el cargador y el cable: usa un cargador de 5 V bueno y un cable en el que confíes. La mitad de las averías de carga son un cable muerto.</span></li>
+    <li><span class="k">2</span><span>Limpia el conector: un cepillo pequeño y alcohol isopropílico, y mira dentro por si hay suciedad o una patilla doblada.</span></li>
+    <li><span class="k">3</span><span>Mide los 5 V en las almohadillas del conector del lado de la placa. Si llegan los 5 V y el conector está bien, la avería está en la placa, no fuera.</span></li>
+    <li><span class="k">4</span><span>Sigue el camino de carga: fusible, luego la resistencia de cero ohmios, luego el IC de carga. Cada uno se prueba en continuidad y diodo antes de pensar en quitarlo.</span></li>
+    <li><span class="k">5</span><span>Prueba una batería que sepas buena. Una batería descargada o dañada da los mismos síntomas que un IC de carga muerto.</span></li>
+    <li><span class="k">6</span><span>Si carga pero se calienta, mide la corriente con un amperímetro o un medidor USB. Calor con consumo alto significa un corto en la línea, no el IC.</span></li>
+    <li><span class="k">7</span><span>Apunta cada paso y su resultado. La avería que no se registra vuelve.</span></li>
   </ol>
   <h2>Cinco preguntas</h2>
   <form class="quiz" data-lesson="03-charging-fault">
     <fieldset data-a="1">
-      <legend>1. Where do you start on a charging fault?</legend>
-        <label><input type="radio" name="q1" value="0"> Remove the charging IC</label>
-        <label><input type="radio" name="q1" value="1"> A charger and cable you know are good</label>
-        <label><input type="radio" name="q1" value="2"> Replace the battery</label>
+      <legend>1. ¿Por dónde empiezas en una avería de carga?</legend>
+        <label><input type="radio" name="q1" value="0"> Quitar el IC de carga</label>
+        <label><input type="radio" name="q1" value="1"> Por un cargador y un cable que sepas buenos</label>
+        <label><input type="radio" name="q1" value="2"> Cambiar la batería</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>2. If 5 V reaches the socket, where is the fault?</legend>
-        <label><input type="radio" name="q2" value="0"> On the board</label>
-        <label><input type="radio" name="q2" value="1"> In the charger</label>
-        <label><input type="radio" name="q2" value="2"> In the cable</label>
+      <legend>2. Si los 5 V llegan al conector, ¿dónde está la avería?</legend>
+        <label><input type="radio" name="q2" value="0"> En la placa</label>
+        <label><input type="radio" name="q2" value="1"> En el cargador</label>
+        <label><input type="radio" name="q2" value="2"> En el cable</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>3. The right order along the charging path?</legend>
-        <label><input type="radio" name="q3" value="0"> Charging IC then fuse</label>
-        <label><input type="radio" name="q3" value="1"> Fuse, then zero-ohm resistor, then the charging IC</label>
-        <label><input type="radio" name="q3" value="2"> Battery then screen</label>
+      <legend>3. ¿El orden correcto en el camino de carga?</legend>
+        <label><input type="radio" name="q3" value="0"> IC de carga y luego fusible</label>
+        <label><input type="radio" name="q3" value="1"> Fusible, luego resistencia de cero ohmios, luego el IC de carga</label>
+        <label><input type="radio" name="q3" value="2"> Batería y luego pantalla</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>4. It charges, heats up and draws a high current. What does that mean?</legend>
-        <label><input type="radio" name="q4" value="0"> A short on the rail</label>
-        <label><input type="radio" name="q4" value="1"> The charger is too strong</label>
-        <label><input type="radio" name="q4" value="2"> The screen is damaged</label>
+      <legend>4. Carga, se calienta y consume mucha corriente. ¿Qué significa?</legend>
+        <label><input type="radio" name="q4" value="0"> Un corto en la línea</label>
+        <label><input type="radio" name="q4" value="1"> El cargador es demasiado fuerte</label>
+        <label><input type="radio" name="q4" value="2"> La pantalla está dañada</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>5. Why try a known-good battery?</legend>
-        <label><input type="radio" name="q5" value="0"> Because a bad battery gives the same symptoms as a dead charging IC</label>
-        <label><input type="radio" name="q5" value="1"> Because it is cheaper</label>
-        <label><input type="radio" name="q5" value="2"> It is not necessary</label>
+      <legend>5. ¿Por qué probar una batería que sabes buena?</legend>
+        <label><input type="radio" name="q5" value="0"> Porque una batería mala da los mismos síntomas que un IC de carga muerto</label>
+        <label><input type="radio" name="q5" value="1"> Porque es más barato</label>
+        <label><input type="radio" name="q5" value="2"> No hace falta</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Corregir mis respuestas</button>
