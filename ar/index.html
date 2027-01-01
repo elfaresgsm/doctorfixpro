@@ -693,7 +693,29 @@ html{scroll-behavior:smooth}
 .nav{position:sticky; top:56px; z-index:55; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(6px)}
 .top-link{position:fixed; inset-block-end:14px; inset-inline-end:14px; z-index:50; display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border:1px solid var(--line-2); border-radius:999px; background:var(--card); color:var(--ink-2); font-size:var(--t-12); font-weight:650; text-decoration:none; box-shadow:var(--sh-2)}
 .top-link:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}
-@media(max-width:640px){ .header{position:static} .nav{position:sticky; top:0} .top-link{inset-block-end:10px; inset-inline-end:10px; padding:6px 10px} .sec-grid{grid-template-columns:1fr} }
+@media(max-width:640px){
+  .header{position:static}
+  .nav{position:sticky; top:0}
+  .top-link{inset-block-end:10px; inset-inline-end:10px; padding:6px 10px}
+  .sec-grid{grid-template-columns:1fr}
+  /* A phone header has to leave the screen to the page: tighter rows, the
+     language switch on one compact line, and the section row scrolls sideways
+     instead of wrapping into four lines. Every section stays on it. */
+  .header-in{padding-block:8px; gap:6px}
+  .brand span{display:none}
+  .header .header-in>a.btn{display:inline-flex; padding:0 8px; font-size:11px}
+  .lang-switch{margin:0; gap:3px; font-size:11px; overflow-x:auto; white-space:nowrap}
+  .lang-switch .lang-link{padding:2px 7px}
+  .sections{display:flex; flex-wrap:nowrap; overflow-x:auto; gap:6px; padding-block:6px;
+    scrollbar-width:none; -webkit-overflow-scrolling:touch}
+  .sections::-webkit-scrollbar{display:none}
+  .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:11px; padding:0 9px}
+  .nav-in:empty{display:none}
+  .hero h1{font-size:26px}
+  .hero{padding-block:14px 6px}
+}
+.nav-in:empty{display:none}
+#statRange{unicode-bidi:isolate}
 @media print{ .top-link{display:none} }
 </style>
 </head>
@@ -757,11 +779,12 @@ html{scroll-behavior:smooth}
       <div class="l" data-i18n="stat_devs">جهاز</div>
     </div>
     <div class="stat wide">
-      <div class="n" id="statRange">12 Mar 2013 – 31 Dec 2026</div>
+      <div class="n" id="statRange"><bdi>12 مارس 2013</bdi> – <bdi>31 ديسمبر 2026</bdi></div>
       <div class="l" data-i18n="stat_dates">تواريخ البناء، كل المصادر</div>
     </div>
   </section>
 
+    
     
     <section class="sec-layer" aria-labelledby="sec-layer-h">
     <h2 id="sec-layer-h" class="sec-h">كل البيلدات</h2>
