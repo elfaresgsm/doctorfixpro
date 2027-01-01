@@ -65,7 +65,7 @@ jobs:
         run: |
           set -uo pipefail
           export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
-          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ es/ pt/ id/ brand/ lookup/ guides/ android16/ devices.html roms/ firmware/ tools/ check/ compare.html errors.html vercel.json devices/
+          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ es/ pt/ id/ brand/ lookup/ guides/ android16/ devices.html roms/ firmware/ tools/ check/ compare.html errors.html vercel.json devices/ learn/
           if git diff --cached --quiet; then
             echo "nothing changed in the private repository"
             exit 0
@@ -97,8 +97,8 @@ jobs:
           SITE="$RUNNER_TEMP/src"
           # device/, stock/ and new/ are wholly generated: replace them, so a
           # page the build stopped writing does not linger on the site.
-          rm -rf device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 build docs devices
-          mkdir -p device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 devices
+          rm -rf device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 build docs devices learn
+          mkdir -p device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 devices learn
           cp -a "$SITE/device/." device/
           cp -a "$SITE/devices/." devices/
           cp -a "$SITE/stock/." stock/
@@ -113,6 +113,7 @@ jobs:
           cp -a "$SITE/brand/." brand/
           cp -a "$SITE/lookup/." lookup/
           cp -a "$SITE/guides/." guides/
+          cp -a "$SITE/learn/." learn/
           cp -a "$SITE/android16/." android16/
           # the reference sections: ROM families, the firmware archive, the tools
           # page, the update check and compare pages, and the error codes
