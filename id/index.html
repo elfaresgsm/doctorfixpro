@@ -706,6 +706,10 @@ html{scroll-behavior:smooth}
   .header .header-in>a.btn{display:inline-flex; padding:0 8px; font-size:11px}
   .lang-switch{margin:0; gap:3px; font-size:11px; overflow-x:auto; white-space:nowrap}
   .lang-switch .lang-link{padding:2px 7px}
+  /* The status row already carries the language switch on a phone, so the
+     full-name language row under it is a duplicate: drop it and give the
+     space to the page. */
+  .header .lang-row{display:none}
   .header .sections{display:flex; flex-wrap:wrap; overflow:visible; gap:4px; padding-block:5px; max-height:none}
   .header .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:10px; padding:0 7px; height:24px; line-height:24px}
   .nav-in:empty{display:none}
@@ -777,11 +781,12 @@ html{scroll-behavior:smooth}
       <div class="l" data-i18n="stat_devs">Perangkat</div>
     </div>
     <div class="stat wide">
-      <div class="n" id="statRange"><bdi>12 Mar 2013</bdi> – <bdi>31 Des 2024</bdi></div>
+      <div class="n" id="statRange"><bdi>12 Mar 2013</bdi> – <bdi>31 Des 2023</bdi></div>
       <div class="l" data-i18n="stat_dates">Tanggal build, semua sumber</div>
     </div>
   </section>
 
+    
     
     
     
