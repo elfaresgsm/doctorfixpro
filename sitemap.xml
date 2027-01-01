@@ -3,6 +3,7 @@
   <url><loc>https://doctorfixpro.vercel.app/</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/devices.html</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/new.html</loc><lastmod>2027-01-01</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/new/2027-01-01.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/new/2026-12-31.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/new/2026-12-30.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/new/2026-12-29.html</loc><lastmod>2026-12-29</lastmod></url>
@@ -3989,6 +3990,30 @@
   <url><loc>https://doctorfixpro.vercel.app/es/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/learn/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/learn/01-tools-and-multimeter.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/learn/02-board-and-solutions.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/learn/03-charging-fault.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -13286,7 +13311,6 @@
   <url><loc>https://doctorfixpro.vercel.app/device/rpduoliteplus.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/rpduoliteplus.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/rpduoliteplus.html</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/new/2027-01-01.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/rpduoliteplus.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/rpduoliteplus.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>
