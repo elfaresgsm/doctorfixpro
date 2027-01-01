@@ -1,10 +1,10 @@
-Doctor Fix Pro, 31 December 2026.
+Doctor Fix Pro, 1 January 2027.
 
-41 new Android builds today across 4 families: LineageOS 37, Android Dumps 2, RisingOS Revived 1 and Xiaomi firmware 1. LineageOS leads with AYN Odin (M2), AYN Odin 2 and Dynalink TV Box 4K (2021).
+11 new Android builds today across one family: LineageOS 11. LineageOS leads with Amazon Fire HD 10 (2023), Google Pixel 5a and Google Pixel 8 Pro.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
 The index is checked every morning, so this list is new each day, and every day keeps its own page so you can look back at what landed earlier in the week.
 
 Today's list: https://doctorfixpro.vercel.app/new.html
-All 10293 builds in the index: https://doctorfixpro.vercel.app/
+All 10295 builds in the index: https://doctorfixpro.vercel.app/

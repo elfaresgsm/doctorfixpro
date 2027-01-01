@@ -9,9 +9,6 @@
 <link rel="alternate" hreflang="en" href="https://doctorfixpro.vercel.app/check/index.html">
 <link rel="alternate" hreflang="ar" href="https://doctorfixpro.vercel.app/ar/check/index.html">
 <link rel="alternate" hreflang="ru" href="https://doctorfixpro.vercel.app/ru/check/index.html">
-<link rel="alternate" hreflang="es" href="https://doctorfixpro.vercel.app/es/check/index.html">
-<link rel="alternate" hreflang="pt" href="https://doctorfixpro.vercel.app/pt/check/index.html">
-<link rel="alternate" hreflang="id" href="https://doctorfixpro.vercel.app/id/check/index.html">
 <link rel="alternate" hreflang="x-default" href="https://doctorfixpro.vercel.app/check/index.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Doctor Fix Pro">
@@ -83,6 +80,8 @@ a.pg:hover{border-color:var(--accent-line)}
   [dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
   [dir="rtl"] .sections,[dir="rtl"] .crumbs{direction:rtl}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://doctorfixpro.vercel.app/#organization","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","description":"An index of Android custom ROM builds, recoveries and stock firmware files, one page per device, linking to the file its source publishes.","sameAs":["https://t.me/doctorfixpro_group"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://doctorfixpro.vercel.app/#website","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","inLanguage":["en","ar","ru"],"publisher":{"@id":"https://doctorfixpro.vercel.app/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://doctorfixpro.vercel.app/lookup/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
 </head>
 <body>
 <header class="header">
@@ -118,7 +117,7 @@ a.pg:hover{border-color:var(--accent-line)}
   <div class="hero">
     <h1>Мой телефон ещё получает обновления?</h1>
   </div>
-  <p class="sub lead">Выберите модель или введите название либо кодовое имя. Ответ из тех же строк, что и каталог: <b>6643</b> устройств в <b>15</b> семействах, пересобирается каждый день.</p>
+  <p class="sub lead">Выберите модель или введите название либо кодовое имя. Ответ из тех же строк, что и каталог: <b>6644</b> устройств в <b>15</b> семействах, пересобирается каждый день.</p>
   <form class="dfp-form" id="dfp-form" role="search" onsubmit="return false">
     <label class="small" for="dfp-q" style="flex-basis:100%">Модель или кодовое имя</label>
     <input id="dfp-q" type="search" list="dfp-list" autocomplete="off" placeholder="Начните вводить: Pixel 9, a73xq, SM-A736B...">
@@ -127,7 +126,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </form>
   <p class="small">Ничего никуда не отправляется: список — один небольшой файл, который страница загружает один раз.</p>
   <div id="dfp-out" aria-live="polite"><p class="sub">Введите название модели, кодовое имя или код модели выше либо выберите из списка.</p></div>
-  <p class="small">В списке 6643 устройств, включая модели только со стоковой прошивкой. У такой модели нет кастомных сборок и страницы устройства, поэтому показывается только стоковая строка.</p>
+  <p class="small">В списке 6644 устройств, включая модели только со стоковой прошивкой. У такой модели нет кастомных сборок и страницы устройства, поэтому показывается только стоковая строка.</p>
   <div id="dfp-data" data-src="../../data/devices.json" hidden></div>
   <script type="application/json" id="dfp-strings">{"none":"Устройства с таким названием в каталоге нет. Попробуйте название модели, кодовое имя или код модели.","newest":"Новая сборка в каталоге","last":"Дата последней сборки","families":"Семейства, которые ещё собирают","none_still":"Ни одного. Ни одно семейство каталога не выпускало сборку для этого устройства за последние {days} дней.","all_families":"Все семейства каталога для этого устройства","stock_label":"Стоковая прошивка в архиве","stock":"Стоковая прошивка: да, у этой модели есть строка в архиве.","stock_only":"Только сток: кастомных ROM для этого устройства в каталоге нет, только стоковая прошивка.","stock_yes":"Стоковая прошивка: да, у этой модели есть строка в архиве.","roms_only":"Без стока: в каталоге есть кастомные сборки, но нет стоковой прошивки.","stock_no":"Стоковая прошивка: строки для этого устройства в каталоге нет.","device_page":"Полный список сборок на странице устройства","never":"нет сборки с датой"}</script>
 <script>
