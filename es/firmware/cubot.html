@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Firmware oficial Cubot: 95 modelos | Doctor Fix Pro</title>
+<meta name="description" content="Firmware oficial de 95 modelos Cubot: versión, fecha de compilación, tamaño, dónde está el archivo y un enlace directo. Nada realojado.">
+<link rel="canonical" href="https://doctorfixpro.vercel.app/es/firmware/cubot.html">
+<link rel="alternate" hreflang="en" href="https://doctorfixpro.vercel.app/firmware/cubot.html">
+<link rel="alternate" hreflang="ar" href="https://doctorfixpro.vercel.app/ar/firmware/cubot.html">
+<link rel="alternate" hreflang="ru" href="https://doctorfixpro.vercel.app/ru/firmware/cubot.html">
+<link rel="alternate" hreflang="es" href="https://doctorfixpro.vercel.app/es/firmware/cubot.html">
+<link rel="alternate" hreflang="pt" href="https://doctorfixpro.vercel.app/pt/firmware/cubot.html">
+<link rel="alternate" hreflang="id" href="https://doctorfixpro.vercel.app/id/firmware/cubot.html">
+<link rel="alternate" hreflang="x-default" href="https://doctorfixpro.vercel.app/firmware/cubot.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Doctor Fix Pro">
+<meta property="og:title" content="Firmware oficial Cubot: 95 modelos | Doctor Fix Pro">
+<meta property="og:description" content="Firmware oficial de 95 modelos Cubot: versión, fecha de compilación, tamaño, dónde está el archivo y un enlace directo. Nada realojado.">
+<meta property="og:url" content="https://doctorfixpro.vercel.app/es/firmware/cubot.html">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f1317">
+<meta name="color-scheme" content="dark light">
+<script>(function(){try{var t=localStorage.getItem("dfp-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<link rel="stylesheet" href="../../device/device.css">
+<style>/* light theme: the same token names, re-pointed. Dark stays the default. */
+html[data-theme="light"]{
+  color-scheme:light;
+  --silver-0:#e9eef3; --silver-1:#f3f6f9; --silver-2:#ffffff; --silver-3:#e4eaf0;
+  --line:#d3dbe3; --line-2:#b7c2cd; --hair:#e6ecf1; --card:#f7f9fb;
+  --ink:#0e1419; --ink-2:#243039; --muted:#55616e; --muted-2:#68746f;
+  --accent:#0d8ea3; --accent-d:#0a7183; --accent-fg:#0b7d90;
+  --accent-tint:#e2f4f8; --accent-line:#9fd3de;
+  --warn-bg:#fff5d6; --warn-line:#e8cf92; --warn-ink:#5a4609;
+  --glow:rgba(0,0,0,.04);
+  --sh-1:0 1px 2px rgba(16,24,32,.08);
+  --sh-2:0 1px 3px rgba(16,24,32,.10), 0 8px 22px -12px rgba(16,24,32,.22);
+  --sh-3:0 14px 36px -18px rgba(16,24,32,.24);
+}
+html[data-theme="light"]{--bg:#ffffff; --bg2:#f3f6f9; --fg:#0e1419; --dim:#55616e; --line:#d3dbe3; --acc:#0b7d90}
+.theme-toggle{border:1px solid var(--line); background:var(--card); color:var(--muted); border-radius:var(--r-sm); padding:6px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer}
+.theme-toggle:hover{color:var(--accent-fg); border-color:var(--accent-line)}
+.brand{text-decoration:none}
+a.brand:hover strong{color:var(--accent-fg)}
+.crumbs{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:var(--t-13); color:var(--muted); margin:16px 0 0}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--accent-fg)}
+.pager{display:flex; gap:var(--s3); justify-content:space-between; margin:var(--s6) 0 0}
+.pg{flex:1 1 0; display:flex; flex-direction:column; gap:2px; padding:var(--s3) var(--s4); border:1px solid var(--line); border-radius:var(--r); background:var(--card); min-width:0}
+.pg span{font-size:var(--t-11); text-transform:uppercase; letter-spacing:.06em; color:var(--muted-2)}
+.pg strong{font-size:var(--t-14); color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.pg.next{text-align:end; align-items:flex-end}
+.pg.empty{border-style:dashed; background:transparent}
+a.pg:hover{border-color:var(--accent-line)}
+</style>
+<style>
+  .lang-switch{display:inline-flex;flex-shrink:0;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
+  .theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;padding:6px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+  .theme-toggle:hover{color:var(--accent-fg)}
+  .lang-switch .lang-link{border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:inherit;text-decoration:none;line-height:1.6}
+  .lang-switch .lang-link.is-current{background:var(--accent-tint);border-color:var(--accent-line);font-weight:700}
+  .sections{display:flex;flex-wrap:wrap;gap:6px;margin:var(--s5) 0 0;padding:0;list-style:none}
+  .sections a{display:block;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:var(--t-12);background:var(--card)}
+  .tblwrap{overflow-x:auto;margin:0 0 var(--s4)}
+  .tbl.facts tbody th{width:34%; text-align:start; font-size:var(--t-12); color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em}
+  @media(max-width:620px){ .tbl.facts tbody th{width:auto; padding:0; border:0} }
+  .jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 var(--s5);padding:0;list-style:none}
+  .jump a{display:block;min-width:30px;text-align:center;border:1px solid var(--line);border-radius:7px;padding:4px 7px;font-size:var(--t-12);color:var(--muted)}
+  h2 .n{color:var(--muted);font-weight:400;font-size:var(--t-13);margin-inline-start:6px}
+  .legend{margin:0 0 var(--s5);padding:0;display:grid;gap:6px}
+  .legend dt{font-weight:650;color:var(--ink);font-size:var(--t-13)}
+  .legend dd{margin:0 0 var(--s2);color:var(--muted);font-size:var(--t-13);max-width:78ch}
+  .lead b{color:var(--ink)}
+  .note{color:var(--muted);font-size:var(--t-13);margin:0 0 var(--s4);max-width:78ch}
+  .note a{color:var(--accent-fg)}
+  .count{font-variant-numeric:tabular-nums}
+  @media(max-width:620px){
+    .header-in{flex-wrap:nowrap;height:auto;padding-block:8px}
+    .header-in .brand span{display:none}
+    .header-in a.btn{display:none}
+    .lang-switch{margin-inline-start:auto}
+  }
+  [dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+  [dir="rtl"] .sections,[dir="rtl"] .crumbs{direction:rtl}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://doctorfixpro.vercel.app/#organization","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","description":"An index of Android custom ROM builds, recoveries and stock firmware files, one page per device, linking to the file its source publishes.","sameAs":["https://t.me/doctorfixpro_group"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://doctorfixpro.vercel.app/#website","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","inLanguage":["en","ar","ru"],"publisher":{"@id":"https://doctorfixpro.vercel.app/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://doctorfixpro.vercel.app/lookup/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Firmware oficial Cubot","url":"https://doctorfixpro.vercel.app/es/firmware/cubot.html","isPartOf":{"@id":"https://doctorfixpro.vercel.app/#website"},"publisher":{"@id":"https://doctorfixpro.vercel.app/#organization"},"description":"Firmware oficial de 95 modelos Cubot: versión, fecha de compilación, tamaño, dónde está el archivo y un enlace directo. Nada realojado."}</script>
+</head>
+<body>
+<header class="header">
+  <div class="wrap header-in">
+    <a class="mark" href="../../index.html" aria-label="Doctor Fix Pro, home"><svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
+      </svg></a>
+    <a class="brand" href="../../index.html"><strong>Doctor Fix Pro</strong><span>Android flash &amp; ROMs</span></a>
+    <a class="btn" href="../../new.html">What's new</a>
+    <a class="btn" href="../../flash.html">Flash &amp; ROMs</a>
+    <a class="btn" href="../../roms/index.html">ROM families</a>
+    <a class="btn" href="../../firmware/index.html" aria-current="page">Stock firmware</a>
+    <a class="btn" href="../../devices.html">All devices</a>
+    <details class="more">
+      <summary class="btn">More</summary>
+      <div class="more-menu">
+      <a class="" href="../../tools/index.html">Tools</a>
+      <a class="" href="../../posts.html">Guides</a>
+      <a class="" href="../../lookup/index.html">Which device?</a>
+      <a class="" href="../../compare.html">Compare</a>
+      <a class="" href="../../check/index.html">Check</a>
+      <a class="" href="../../errors.html">Errors</a>
+      </div>
+    </details>
+    <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between light and dark" aria-pressed="false" title="Light or dark">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../es/index.html">Índice</a><span>/</span><a href="../../firmware/index.html">Firmware</a><span>/</span>Cubot</nav>
+  <div class="hero">
+    <h1>Firmware oficial Cubot</h1>
+  </div>
+  <p class="sub lead"><b>95</b> modelos, la compilación más reciente por modelo. La más reciente de la lista: <b>2026-10-27</b>.</p>
+  <div class="card tblwrap">
+    <table class="tbl">
+      <caption>Cubot</caption>
+      <thead>
+        <tr>
+          <th scope="col">Modelo</th>
+          <th scope="col">Nombre en clave</th>
+          <th scope="col">Versión</th>
+          <th scope="col">Última compilación</th>
+          <th scope="col">Tamaño</th>
+          <th scope="col">Dónde está el archivo</th>
+          <th scope="col">Archivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-l="Modelo">KINGKONG ACE 5</td>
+          <td class="ver" data-l="Nombre en clave">KINGKONG Ace 5</td>
+          <td class="ver" data-l="Versión">V12_20261027</td>
+          <td class="date" data-l="Última compilación">2026-10-27</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1czNRVNf_dA7gqEKyaX6dp1FndJ1T7Sxb&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong ES Pro</td>
+          <td class="ver" data-l="Nombre en clave">KingKong ES Pro</td>
+          <td class="ver" data-l="Versión">V04_20261020</td>
+          <td class="date" data-l="Última compilación">2026-10-20</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1MuGMRyf7sOoj2AOZVgPWqCGOOtjG4ZTg&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Kingkong Es Pro</td>
+          <td class="ver" data-l="Nombre en clave">Kingkong Es Pro</td>
+          <td class="ver" data-l="Versión">V04_20261020</td>
+          <td class="date" data-l="Última compilación">2026-10-20</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1MuGMRyf7sOoj2AOZVgPWqCGOOtjG4ZTg&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Dura</td>
+          <td class="ver" data-l="Nombre en clave">KingKong Dura</td>
+          <td class="ver" data-l="Versión">V9.0_20261016</td>
+          <td class="date" data-l="Última compilación">2026-10-16</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1WegD0ZiUOjBJfqcOI9wSKfcLrUtFXW0T&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Kingkong Dura</td>
+          <td class="ver" data-l="Nombre en clave">Kingkong Dura</td>
+          <td class="ver" data-l="Versión">V9.0_20261016</td>
+          <td class="date" data-l="Última compilación">2026-10-16</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1WegD0ZiUOjBJfqcOI9wSKfcLrUtFXW0T&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Kingkong ES 3</td>
+          <td class="ver" data-l="Nombre en clave">Kingkong ES3</td>
+          <td class="ver" data-l="Versión">V17_20260924</td>
+          <td class="date" data-l="Última compilación">2026-09-24</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1ruS86LvEuSqMjK6W2djT_B8_k1Ty2buy&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT KINGKONG ES</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT KINGKONG ES</td>
+          <td class="ver" data-l="Versión">V15_20260901</td>
+          <td class="date" data-l="Última compilación">2026-09-01</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1BJ5AtzIJWZCE3sj_AQkivkyquUb3Ywtm&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong ES 5</td>
+          <td class="ver" data-l="Nombre en clave">KingKong ES 5</td>
+          <td class="ver" data-l="Versión">V23_20260803</td>
+          <td class="date" data-l="Última compilación">2026-08-03</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=16DtcVvAyr91R9RezCQh_L_WCryyqrLFm&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot A50</td>
+          <td class="ver" data-l="Nombre en clave">A50</td>
+          <td class="ver" data-l="Versión">V2.0_20260725</td>
+          <td class="date" data-l="Última compilación">2026-07-25</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1NLEgCJqzpt1103e1-fVX27YCHeuG2bSO&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab KingKong S</td>
+          <td class="ver" data-l="Nombre en clave">Tab KingKong S</td>
+          <td class="ver" data-l="Versión">V08_20260723</td>
+          <td class="date" data-l="Última compilación">2026-07-23</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=15dtWv9r2wzdH1t3S67rbCDPS6E2VrPO3&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Mini 4</td>
+          <td class="ver" data-l="Nombre en clave">KingKong Mini 4</td>
+          <td class="ver" data-l="Versión">V25_20260616</td>
+          <td class="date" data-l="Última compilación">2026-06-16</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1whaWj7pJ3qiFflCINF32qkVA3ads-u8H&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab KingKong Mini</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Tab KingKong Mini</td>
+          <td class="ver" data-l="Versión">V07_20260602</td>
+          <td class="date" data-l="Última compilación">2026-06-02</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1NqTWFenV45br--l9OFjGNfCPgP8PQf4m&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 65</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Tab 65</td>
+          <td class="ver" data-l="Versión">V03_20260508</td>
+          <td class="date" data-l="Última compilación">2026-05-08</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1BC47NGYiWVwNq4MwckccSqRzz-gSwiBc&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT TAB 70</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT TAB 70</td>
+          <td class="ver" data-l="Versión">V1.0_20260506</td>
+          <td class="date" data-l="Última compilación">2026-05-06</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1mp6nNG8lS6h90-Yo2J-sYLvw060ZXYey&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 60</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 60</td>
+          <td class="ver" data-l="Versión">V1.0_20260311</td>
+          <td class="date" data-l="Última compilación">2026-03-11</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Ged-ZX-hJybtjWmU8TRnCYRJu3meltCa&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/a40.html">Cubot A40</a></td>
+          <td class="ver" data-l="Nombre en clave">A40</td>
+          <td class="ver" data-l="Versión">V13.0_20260119</td>
+          <td class="date" data-l="Última compilación">2026-01-19</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=19oFG37-N2ETRjI-TN_uvaLM0GM7jlb6z&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot A1 E041C</td>
+          <td class="ver" data-l="Nombre en clave">A1</td>
+          <td class="ver" data-l="Versión">Cubot_A1_E041C_V01_240223_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1qGBx4VW1dlejZGE5TcNqC9tpBgLSqCvQ&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/a10.html">CUBOT A10</a></td>
+          <td class="ver" data-l="Nombre en clave">A10</td>
+          <td class="ver" data-l="Versión">Cubot_A10_E045C_V01_240618_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1jp1D8LQguTQpk7VayPSUIIKRmjLQWc-D&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/a20.html">Cubot A20 E091C</a></td>
+          <td class="ver" data-l="Nombre en clave">A20</td>
+          <td class="ver" data-l="Versión">Cubot_A20_E091C_V1.0_240828_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=19obRIgF6E-X_AYRcWJrhT0UUcRvD2kg3&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/a30.html">Cubot A30</a></td>
+          <td class="ver" data-l="Nombre en clave">A30</td>
+          <td class="ver" data-l="Versión">Cubot_A30_E093_V2.0_241029_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=18nEmGvyZw3DQK7CsoIvA2lLocuZRgcUO&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot C30</td>
+          <td class="ver" data-l="Nombre en clave">C30</td>
+          <td class="ver" data-l="Versión">Cubot_C30_MT6771_V07_200915_10.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1cjNjrrMb_hVQhsW_YNh2gVX3cOjW7Goz&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J10</td>
+          <td class="ver" data-l="Nombre en clave">J10</td>
+          <td class="ver" data-l="Versión">Cubot_J10_B081C_V02_211211_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1ccEnFau9uMZK70-oXoDfoMoa5XvRZ-n1&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J7</td>
+          <td class="ver" data-l="Nombre en clave">J7</td>
+          <td class="ver" data-l="Versión">Cubot_J7_9055C_MT6580_V17_08162019.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1nA5jslVucdd21DPps2A6sJhyna46ZfjU&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J8 A043C</td>
+          <td class="ver" data-l="Nombre en clave">J8</td>
+          <td class="ver" data-l="Versión">Cubot_J8_A043C_MT6580_EEA_V04_200828.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1FjbrVLfN23_3zPoi49fQdg4Kv1RAnoPu&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot King Kong 5 Pro</td>
+          <td class="ver" data-l="Nombre en clave">Cubot King Kong 5 Pro</td>
+          <td class="ver" data-l="Versión">Cubot_King_Kong_5_Pro_MT6765_V06_210421.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1DRC5GH583liGg8yWdfEIsg0BCQZK5qTx&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot King Kong 7</td>
+          <td class="ver" data-l="Nombre en clave">Cubot King Kong 7</td>
+          <td class="ver" data-l="Versión">Cubot_King_Kong_7_MT6771_V06_210729.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1bPGUtDp2NupkNme2QB1LIRgYQ0pbYiyJ&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot King Kong Mini 2</td>
+          <td class="ver" data-l="Nombre en clave">Cubot King Kong Mini 2</td>
+          <td class="ver" data-l="Versión">Cubot_King_Kong_Mini_2_MT6761_V07_201113_10_().zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1IR1FsYygB34RTIK0fNmTb4EkJt9XB_qM&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong 6</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong 6</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_6_V02_220824_11_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1tLOPGEuoymo8alttsVPl0yVBCaeIZUkT&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Kingkong 6 B091C</td>
+          <td class="ver" data-l="Nombre en clave">B091C</td>
+          <td class="ver" data-l="Versión">Cubot_Kingkong_6_B091C_V02_220824_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1QW2xcPt9uJNQU8_6o3PyWrDPJ_TBEWNb&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT KINGKONG 8</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT KINGKONG 8</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_8_MT6771_V08_240418.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=10iRznrJgn_09R8vC4-DSzVuVyjDMH9gt&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong 9</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong 9</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_9_D071C_MT6789_V17_230620_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1xFPekR8RAYPHYK7F27BuAUkC2XPAAPus&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Ace 3</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Ace 3</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Ace_3_MT6768_V01_240611.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1CMP60wEsuJq8o8q7D3tnCwJd39u-dZ1P&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT KINGKONG AX</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT KINGKONG AX</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_AX_D073C_MT6789_V20_240315_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1S3e46oD06Y7-PtqU--ZkqKHFOmgsFiPt&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong AX D073C</td>
+          <td class="ver" data-l="Nombre en clave">D073C</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_AX_D073C_MT6789_V20_240315_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1S3e46oD06Y7-PtqU--ZkqKHFOmgsFiPt&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong ES E081C</td>
+          <td class="ver" data-l="Nombre en clave">E081C</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_ES_E081C_V02_241017_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1cWFdxo1byJfdNXBRiAMRg2zH25vSxcpt&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Mini 2 Pro</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Mini 2 Pro</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Mini_2_Pro_MT6765_V02_220718.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1hHSqan2D0envAgXcUwx8UpimnMhjPX6U&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Mini 3</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Mini 3</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Mini_3_MT6768_V07_221014.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1tf1tjC17Y8lUfoW8Lilr57-5VZSHaee0&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Power</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Power</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Power_MT6771_D011C_V01_230518.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=14Ur7hDxo-ge4vuT5syTDuCiu3P0JDY0E&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Power 3 E071C</td>
+          <td class="ver" data-l="Nombre en clave">E071C</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Power_3_E071C_MT6789_V14_241122_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1m_KpUy66nDlgBNbHFbWTZHllpGaTHirh&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Star</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Star</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Star_D031C_MT6833_V06_230727.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1d635mX8mPXG8nieeepmW5YB3Tdks0oXv&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong X</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong X</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_X_MT6877_V18_240816.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1O3wf9ky597uDbb55C11JQVCWU7VM5hHU&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong X Pro E033C</td>
+          <td class="ver" data-l="Nombre en clave">E033C</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_X_Pro_E033C_MT6895_V02_241112_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1y1b07iUvdX-yvGSX4tmASM1D5J8-73Y9&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Max 3 B011C</td>
+          <td class="ver" data-l="Nombre en clave">B011C</td>
+          <td class="ver" data-l="Versión">Cubot_Max_3_B011C_MT6765_EEA_V05_211015.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1i0MK3lFMa6SBNx1DkuQ7MDbtSe7-Cb_5&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Max 5</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Max 5</td>
+          <td class="ver" data-l="Versión">Cubot_Max_5_MT6895_V02_240725.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1UHmQUHHtk-rY31JXRIGDeYwXG0c0NJ1u&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 21</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 21</td>
+          <td class="ver" data-l="Versión">Cubot_Note_21_D043_V1.4_230812_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Zzs5eF-UfAnxAKtFoN80tc0D_ojHMWaP&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 30</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 30</td>
+          <td class="ver" data-l="Versión">Cubot_Note_30_MT6765_V02_221031.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1ShV3NwMXBwR7v6KlSCy05VbJ0g3Ikxz6&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 30 C063C</td>
+          <td class="ver" data-l="Nombre en clave">C063C</td>
+          <td class="ver" data-l="Versión">Cubot_Note_30_C063C_MT6765_V02_221031.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1wircOeVL-r9kuLTCrVNI2Ntc73eZAcbh&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 40</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 40</td>
+          <td class="ver" data-l="Versión">Cubot_Note_40_D045C_V1.1_230822_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1DNsU5e8K_PIeZF2PdAXgd7aVSxFs6wNs&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 50</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 50</td>
+          <td class="ver" data-l="Versión">Cubot_Note_50_D041C_V1.2_230726_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1s-z1q3IlkuV6pPt2EJwGO7KdQho41Kg1&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 7</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 7</td>
+          <td class="ver" data-l="Versión">Cubot_Note_7_MT6737M_V07_200707_10.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1M-mSpzSQx6WijSuN9bkcA_r5Ff4iijEi&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 7 A041C</td>
+          <td class="ver" data-l="Nombre en clave">A041C</td>
+          <td class="ver" data-l="Versión">Cubot_Note_7_A041C_MT6737M_EEA_V10_201212.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1dWYb0hPE6p6U-ih-4phiexnyXxh_ZSw1&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 8</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 8</td>
+          <td class="ver" data-l="Versión">Cubot_Note_8_MT6739_US_V03_220613.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1KKo2vLEu9LwB3toUEvhZtB35x8zJJomr&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 9</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 9</td>
+          <td class="ver" data-l="Versión">Cubot_Note_9_V02_211209_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1s8NPoH4ZzD2HfC4Jj97B5kpIv2ZHCxIP&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot P20</td>
+          <td class="ver" data-l="Nombre en clave">P20</td>
+          <td class="ver" data-l="Versión">Cubot_P20_MT6750_V16_190326.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1-bmu_5r-mIRRA5XBqtesBbHItmPlCSoB&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot P50</td>
+          <td class="ver" data-l="Nombre en clave">P50</td>
+          <td class="ver" data-l="Versión">Cubot_P50_MT6765_V05_220323_11.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1pofte9qbVWi0Mncm057sdY-Fw9gO-KDa&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/p60.html">Cubot P60</a></td>
+          <td class="ver" data-l="Nombre en clave">P60</td>
+          <td class="ver" data-l="Versión">Cubot_P60_MT6765_V1.3_220928.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Vb9QFFZCaZMxWl_VhRK1s3m1tGbEWhny&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/p80.html">CUBOT P80</a></td>
+          <td class="ver" data-l="Nombre en clave">P80</td>
+          <td class="ver" data-l="Versión">Cubot_P80_MT6771_D021_V01_230409.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1x6xO-41Fth7tMAqaBP_BHJGhJu9Znjf9&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Pocket 3 C033C</td>
+          <td class="ver" data-l="Nombre en clave">C033C</td>
+          <td class="ver" data-l="Versión">Cubot_Pocket_3_C033C_MT6768_V06_221017.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1atV2c3FHO4uEKaH7qMcgKWb3uZ73yXh9&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Pocket C011C</td>
+          <td class="ver" data-l="Nombre en clave">C011C</td>
+          <td class="ver" data-l="Versión">Cubot_Pocket_C011C_Non-US_V1.0_220611_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1bf2FSVRCBOrhXBZHqZ-r7Bi14sEciBc5&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Quest 9</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Quest 9</td>
+          <td class="ver" data-l="Versión">Cubot_Quest_9_MT6765_EEA_V09_190423.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1A9kdy-sGSGo8RCisQ8a1MFDUsoDJFHze&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 20</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Tab 20</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_20_P021C-2_V01_230421_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1fepnjpzsp65qaFVS9DWOkXWEsfeqG4wS&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 20 P021C</td>
+          <td class="ver" data-l="Nombre en clave">P021C</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_20_P021C_V05_231109_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1GQg7qgxNMXk_GDy_f4DKEsr3mw9_fi1D&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 30 P031C</td>
+          <td class="ver" data-l="Nombre en clave">P031C</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_30_P031C_V1.0_220607_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1IES_wymF2MEL6nPZtwpvB5gms_6RVxdU&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 40</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Tab 40</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_40_P061C_V01_230811_SPD.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1BVrFko2seN8fyT_D8hZfCDHOcE3MbRCT&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 50</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Tab 50</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_50_MT6789_V1.0_240110.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=15_mlgOSuFEoHj1-y1BmPPPKKfQHPb58B&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Tab 60 P081C</td>
+          <td class="ver" data-l="Nombre en clave">P081C</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_60_P081C_V01_240407_PS.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1BF9bhu-2no11Mm56Am1xMlmtHJQ46uVw&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT TAB KINGKONG 2</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT TAB KINGKONG 2</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_Kingkong_2_MT6789_V1.0_241118_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1t9wJq6fUN_48aZPyCojItLYGC5FNgtld&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X20</td>
+          <td class="ver" data-l="Nombre en clave">X20</td>
+          <td class="ver" data-l="Versión">Cubot_X20_MT6763_V09_200526_9.0.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1MrpEiyvbVrK9u8Ic9J-IDeaQgfOqtibk&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X30</td>
+          <td class="ver" data-l="Nombre en clave">X30</td>
+          <td class="ver" data-l="Versión">Cubot_X30_MT6771_A031C_V12_2020731.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1VB2qSKuAiQgpBEtFwdIa7_atcaKGbSwv&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X30P</td>
+          <td class="ver" data-l="Nombre en clave">X30P</td>
+          <td class="ver" data-l="Versión">Cubot_X30P_MT6771_V03_231117.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=15RmhD94EM9r5ivvYOloDYzsza6I8RnnS&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo"><a href="../../firmware/cubot/x50.html">Cubot X50</a></td>
+          <td class="ver" data-l="Nombre en clave">X50</td>
+          <td class="ver" data-l="Versión">Cubot_X50_MT6771_B061C_V05_210605.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1mA1d8w7c20DFxAZDVxjSg1nnt_XDL1kF&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT X70 STAR</td>
+          <td class="ver" data-l="Nombre en clave">X70</td>
+          <td class="ver" data-l="Versión">Cubot_X70_D061C_MT6789_V14_230613_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1uGHxQd4-YajtNG2nFL-pvOV6XARLtl1t&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X90</td>
+          <td class="ver" data-l="Nombre en clave">X90</td>
+          <td class="ver" data-l="Versión">Cubot_X90_MT6789_V1.0_240607_MXML.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1eLx1jR7qZMgIJmwV3G25HrTc94kr80kw&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Zorro 001</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Zorro 001</td>
+          <td class="ver" data-l="Versión">Cubot_Zorro_001_120814_QPST.zip</td>
+          <td class="date" data-l="Última compilación">2025-09-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1G7Tj7HScjD2miLa3NwUvY_nDX0KRBZEC&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">CUBOT TAB KINGKONG</td>
+          <td class="ver" data-l="Nombre en clave">CUBOT TAB KINGKONG</td>
+          <td class="ver" data-l="Versión">Cubot_Tab_Kingkong_MT6771_V13_20230911.zip</td>
+          <td class="date" data-l="Última compilación">2023-09-11</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1-NlafbYCIKdP1yLXQyBYddJMxbYnncAr&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J20</td>
+          <td class="ver" data-l="Nombre en clave">J20</td>
+          <td class="ver" data-l="Versión">Cubot_J20_MT6739_C041_V02_20230725.zip</td>
+          <td class="date" data-l="Última compilación">2023-07-25</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1aWcqhWW0BLVZIN3cU49nT-EIzrzRzFcx&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J9</td>
+          <td class="ver" data-l="Nombre en clave">J9</td>
+          <td class="ver" data-l="Versión">Cubot_J9_MT6580_V13_20200925_().zip</td>
+          <td class="date" data-l="Última compilación">2020-09-25</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1hKiEivZbJp8qMj3egmuwVUjCvEwhP3sN&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 20 Pro</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Note 20 Pro</td>
+          <td class="ver" data-l="Versión">Cubot_Note_20_Pro_MT6761_V11_20200923_10.zip</td>
+          <td class="date" data-l="Última compilación">2020-09-23</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1tN_fPsjyMsooJZlT3V4HbNqGFvAZSpI3&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot P40</td>
+          <td class="ver" data-l="Nombre en clave">P40</td>
+          <td class="ver" data-l="Versión">Cubot_P40_MT6761_V16_20200915_10_().zip</td>
+          <td class="date" data-l="Última compilación">2020-09-15</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1FGeYVq-xIwZ6kVkkyPKlU2eMzCrs7OEM&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Note 20 A011C</td>
+          <td class="ver" data-l="Nombre en clave">A011C</td>
+          <td class="ver" data-l="Versión">Cubot_Note_20_A011C_MT6761_V09_20200812_().zip</td>
+          <td class="date" data-l="Última compilación">2020-08-12</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1TO6zuyrGDrX2V-TNWkSbUuukoW2xoCg7&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot KingKong Mini</td>
+          <td class="ver" data-l="Nombre en clave">Cubot KingKong Mini</td>
+          <td class="ver" data-l="Versión">Cubot_KingKong_Mini_9101C_MT6761_V15_20200609.zip</td>
+          <td class="date" data-l="Última compilación">2020-06-09</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=14omYxmxbydN3CArUg5i3VyUlWXchqCQd&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot King Kong CS</td>
+          <td class="ver" data-l="Nombre en clave">Cubot King Kong CS</td>
+          <td class="ver" data-l="Versión">Cubot_King_Kong_CS_MT6580_V09_20200514_10_().zip</td>
+          <td class="date" data-l="Última compilación">2020-05-14</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Pg8mlICRgBLwUbC9DFusIvf7VIEEnXPU&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J5</td>
+          <td class="ver" data-l="Nombre en clave">J5</td>
+          <td class="ver" data-l="Versión">Cubot_J5_9061C_MT6580_V14_20200506_9.0.zip</td>
+          <td class="date" data-l="Última compilación">2020-05-06</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1fTV8ZqS8cmqFSiuv-WUulWt_xC9bUAtT&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X19S</td>
+          <td class="ver" data-l="Nombre en clave">X19S</td>
+          <td class="ver" data-l="Versión">Cubot_X19S_9021C-3_MT6763_V02_20191106.zip</td>
+          <td class="date" data-l="Última compilación">2019-11-06</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1FXQXNlEBThvTsvuwx3dV1DUNfjYtgzg7&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot P30</td>
+          <td class="ver" data-l="Nombre en clave">P30</td>
+          <td class="ver" data-l="Versión">Cubot_P30_9091C_MT6763_V05_20191010.zip</td>
+          <td class="date" data-l="Última compilación">2019-10-10</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Ho6xrZ2Jn7k8x3dNKVHJjF4qVH2rIMw8&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot R15 Pro</td>
+          <td class="ver" data-l="Nombre en clave">R15</td>
+          <td class="ver" data-l="Versión">Cubot_R15_Pro_MT6761_V05_20190918_().zip</td>
+          <td class="date" data-l="Última compilación">2019-09-18</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=17twIZGegWchU_XJ45vOifNYLMJ9ZQRBn&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot R19</td>
+          <td class="ver" data-l="Nombre en clave">R19</td>
+          <td class="ver" data-l="Versión">Cubot_R19_9052C_MT6761_V05_20190812.zip</td>
+          <td class="date" data-l="Última compilación">2019-08-12</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1QBpC_hbaj0rWyWUDjKkAP8pGgLBIRQbI&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot X19</td>
+          <td class="ver" data-l="Nombre en clave">X19</td>
+          <td class="ver" data-l="Versión">Cubot_X19_9021C_MT6763_V07_20190612.zip</td>
+          <td class="date" data-l="Última compilación">2019-06-12</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1sTcDOUiA-kUlbrIi1p8aNf9wOalNFwFv&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Quest</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Quest</td>
+          <td class="ver" data-l="Versión">Cubot_Quest_MT6765_V11_20190529.zip</td>
+          <td class="date" data-l="Última compilación">2019-05-29</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1JqiH74H_Yl1l3uOVnOpyQqqKDLQVyE6h&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Max 2</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Max 2</td>
+          <td class="ver" data-l="Versión">Cubot_Max_2_9011C_MT6765_V10_20190521.zip</td>
+          <td class="date" data-l="Última compilación">2019-05-21</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1N7aQ3hQwGHl-C7u6HS5hdUSjfXLtJQEm&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Quest Lite</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Quest Lite</td>
+          <td class="ver" data-l="Versión">Cubot_Quest_Lite_MT6761_V06_20190515.zip</td>
+          <td class="date" data-l="Última compilación">2019-05-15</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1DYbZmw0QS3sXLucxahrelE2s2mNFp4zS&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot J3 Pro</td>
+          <td class="ver" data-l="Nombre en clave">J3</td>
+          <td class="ver" data-l="Versión">Cubot_J3_Pro_8051C_MT6739_V14_20181025_8.1.0.zip</td>
+          <td class="date" data-l="Última compilación">2018-10-25</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1-EIfyZVzRf5mcdEaFhgRSwyPoBaZmwiJ&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot King Kong 3</td>
+          <td class="ver" data-l="Nombre en clave">Cubot King Kong 3</td>
+          <td class="ver" data-l="Versión">Cubot_King_Kong_3_MT6763_V04_20180810.zip</td>
+          <td class="date" data-l="Última compilación">2018-08-10</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1Gx7kxdmq-6cZihr8gzGYjthD5Lt5wdQA&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot Manito</td>
+          <td class="ver" data-l="Nombre en clave">Cubot Manito</td>
+          <td class="ver" data-l="Versión">Cubot_Manito_6093C_MT6737M_V22_20170601.zip</td>
+          <td class="date" data-l="Última compilación">2017-06-01</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1x4JQUeLT8KtSEvm-Xa9TWvRKWR3kj6a0&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+        <tr>
+          <td data-l="Modelo">Cubot P11</td>
+          <td class="ver" data-l="Nombre en clave">P11</td>
+          <td class="ver" data-l="Versión">Cubot_P11_MT6580_20151106_114854_5.1_().zip</td>
+          <td class="date" data-l="Última compilación">2015-11-06</td>
+          <td class="size" data-l="Tamaño">-</td>
+          <td class="size" data-l="Dónde está el archivo"><span title="drive.usercontent.google.com">Google Drive</span></td>
+          <td class="dl" data-l="Archivo"><a href="https://drive.usercontent.google.com/download?id=1orswnCgaIiacgjmZ9LfQGWGoaTmDJM-2&amp;export=download&amp;confirm=t" target="_blank" rel="noopener noreferrer">Descargar</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sub">Cada fila es la compilación más reciente que la fuente publica para ese modelo. 0 de estas filas enlazan a la página del fabricante en lugar de a un archivo.</p>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 32 32" fill="none">
+          <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
+        </svg>
+      </span>
+      <div>
+        <strong>Doctor Fix Pro</strong>
+        <span>Flasheo y ROMs para Android</span>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="https://doctorfixpro.vercel.app/flash.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+        Flash &amp; ROMs
+      </a>
+      <a href="https://doctorfixpro.vercel.app/posts.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        Guides
+      </a>
+      <a href="https://doctorfixpro.vercel.app/devices.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        All devices A-Z
+      </a>
+      <a href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.4 5.5 3.7 7.2L5 22l3.9-1.9c1 .3 2 .4 3.1.4 5.5 0 10-4.1 10-9.2S17.5 2 12 2zm-4 10.6a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm4 0a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm4 0a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z"/></svg>
+        t.me/doctorfixpro_group
+      </a>
+      <a href="https://www.facebook.com/elfaresgsm" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 8.5V7c0-.7.5-1.2 1.2-1.2h1.4V3.2c-.8-.1-1.6-.2-2.4-.2-2.4 0-4 1.5-4 4.2v1.3H7v2.9h2.7V21h3.2v-9.6h2.7l.4-2.9z"/></svg>
+        Facebook
+      </a>
+      <a href="https://youtube.com/@doctorfixpro" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+        YouTube
+      </a>
+      <a href="https://chat.whatsapp.com/BY2zWrMlq2C9rMYdRX61Zo" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8.9c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.3 0-.5.1-.6l.6-.7c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.9-.7 3 .4 1.4 1.3 2.6 2.3 3.6 1.2 1.2 2.7 2 4.3 2.2.9.1 1.9-.2 2.5-1 .2-.3.3-.6.3-.9 0-.2 0-.3-.1-.4z"/></svg>
+        WhatsApp group
+      </a>
+      <a href="https://x.com/mfarouk2308" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.2l-7 8 7.8 10h-6l-4.7-6.1L5.4 21H2.2l7.4-8.5L2.2 3h6.1l4.3 5.6zm-1.1 16h1.8L7.7 4.8H5.8z"/></svg>
+        X
+      </a>
+      <a href="https://doctorfixprosite.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 4v3.2h4.2V7H7zm6.4 0v3.2H20V7h-6.6zM7 12.6v3.4h4.2v-3.4H7zm6.4 0v3.4H20v-3.4h-6.6z"/></svg>
+        Blog
+      </a>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p><ul class="sections"><li><a href="../../es/flash.html">Flasheo y ROMs</a></li><li><a href="../../es/roms/index.html">Familias de ROM</a></li><li><a href="../../es/firmware/index.html">Firmware oficial</a></li><li><a href="../../es/tools/index.html">Herramientas</a></li><li><a href="../../es/check/index.html">Comprobar actualizaciones</a></li><li><a href="../../es/compare.html">Comparar</a></li><li><a href="../../es/errors.html">Códigos de error</a></li></ul></p>
+    <p>Generado el 2026-12-31 a partir de las propias filas del índice. <a href="../../es/index.html">Volver al índice completo</a>.</p>
+    <p class="foot-risk">Flashear es bajo tu responsabilidad. Haz una copia de seguridad primero.</p>
+    <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">¿Enlace roto? Dínoslo en el grupo</a></p>
+    <p class="copy">&copy; 2026 Doctor Fix Pro</p>
+  </div>
+</footer>
+<script>(function(){document.addEventListener("click",function(e){var b=e.target.closest("[data-theme-toggle]");if(!b)return;var root=document.documentElement;var next=root.getAttribute("data-theme")==="light"?"dark":"light";root.setAttribute("data-theme",next);try{localStorage.setItem("dfp-theme",next);}catch(err){}b.setAttribute("aria-pressed",next==="light"?"true":"false");});})();</script>
+</body>
+</html>
