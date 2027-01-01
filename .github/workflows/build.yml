@@ -65,7 +65,7 @@ jobs:
         run: |
           set -uo pipefail
           export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/src_key -o IdentitiesOnly=yes"
-          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ es/ pt/ id/ brand/ lookup/ guides/ android16/ devices.html roms/ firmware/ tools/ check/ compare.html errors.html vercel.json
+          git add -A -- index.html data/ device/ stock/ stock.html flash.html new/ new.html new.css sitemap.xml sitemap-index.xml robots.txt README.public.md ar/ ru/ es/ pt/ id/ brand/ lookup/ guides/ android16/ devices.html roms/ firmware/ tools/ check/ compare.html errors.html vercel.json devices/
           if git diff --cached --quiet; then
             echo "nothing changed in the private repository"
             exit 0
@@ -97,9 +97,10 @@ jobs:
           SITE="$RUNNER_TEMP/src"
           # device/, stock/ and new/ are wholly generated: replace them, so a
           # page the build stopped writing does not linger on the site.
-          rm -rf device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 build docs
-          mkdir -p device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16
+          rm -rf device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 build docs devices
+          mkdir -p device stock new data ar ru roms firmware tools check es pt id brand lookup guides android16 devices
           cp -a "$SITE/device/." device/
+          cp -a "$SITE/devices/." devices/
           cp -a "$SITE/stock/." stock/
           cp -a "$SITE/new/." new/
           cp -a "$SITE/ar/." ar/
@@ -136,6 +137,7 @@ jobs:
           if [ -f "$SITE/stock.html" ]; then cp -a "$SITE/stock.html" .; fi
           # readme-index.png, the share image and the Google verification file
           # are hand-made and live only here: they are never replaced or deleted.
+          node -e 'const fs = require("fs"); const xml = fs.readFileSync("sitemap.xml", "utf8"); const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]); const missing = []; for (const loc of locs) { const path = new URL(loc).pathname.replace(/^\//, "") || "index.html"; const file = path.endsWith("/") ? path + "index.html" : path; if (!fs.existsSync(file)) missing.push(file); } if (missing.length) { console.error("sitemap names " + missing.length + " page(s) this publish does not contain: " + missing.slice(0, 12).join(", ")); process.exit(1); } console.log("sitemap: " + locs.length + " URLs, every one present in this tree");'
           git add -A
           if git diff --cached --quiet; then
             echo "the public site is already up to date"
