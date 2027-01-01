@@ -43,6 +43,9 @@ html[data-theme="light"]{--bg:#ffffff; --bg2:#f3f6f9; --fg:#0e1419; --dim:#55616
 .brand{text-decoration:none}
 a.brand:hover strong{color:var(--accent-fg)}
 .crumbs{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:var(--t-13); color:var(--muted); margin:16px 0 0}
+/* A back or previous arrow points the way the reader travels: on an Arabic page
+   that is right, not left, so the glyph is mirrored rather than translated. */
+[dir="rtl"] .arw{display:inline-block; transform:scaleX(-1)}
 .crumbs a{color:var(--muted)}
 .crumbs a:hover{color:var(--accent-fg)}
 .pager{display:flex; gap:var(--s3); justify-content:space-between; margin:var(--s6) 0 0}
@@ -63,6 +66,18 @@ a.pg:hover{border-color:var(--accent-line)}
   .theme-toggle:hover{color:var(--accent-fg)}
   .lang-switch .lang-link{border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:inherit;text-decoration:none;line-height:1.6}
   .lang-switch .lang-link.is-current{background:var(--accent-tint);border-color:var(--accent-line);font-weight:700}
+  .lang-row{display:flex; justify-content:flex-end; padding:2px 0 0}
+  .lang-row .lang-switch{margin-inline-start:0}
+  @media(max-width:640px){
+    /* A phone keeps the language row on one line instead of wrapping it: the
+       strip scrolls sideways, so every language stays reachable and the row
+       costs a single line of height. */
+    .lang-row{padding:0}
+    .lang-switch{display:flex; flex-wrap:nowrap; overflow-x:auto; max-width:100%; gap:4px;
+      justify-content:flex-start; padding:4px 0 2px; -webkit-overflow-scrolling:touch; scrollbar-width:none}
+    .lang-switch::-webkit-scrollbar{display:none}
+    .lang-switch .lang-link{flex:0 0 auto; padding:2px 8px; font-size:11px; line-height:1.5}
+  }
   .sections{display:flex;flex-wrap:wrap;gap:6px;margin:var(--s5) 0 0;padding:0;list-style:none}
   .sections a{display:block;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:var(--t-12);background:var(--card)}
   .tblwrap{overflow-x:auto;margin:0 0 var(--s4)}
@@ -92,33 +107,45 @@ a.pg:hover{border-color:var(--accent-line)}
 </head>
 <body>
 <header class="header">
+  <style>
+.header .sections{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 0;
+  padding:0 0 6px;justify-content:center;max-width:100%;box-sizing:border-box}
+.header .sections a.chip{display:inline-flex;align-items:center;height:26px;padding:0 10px;
+  border:1px solid var(--line,#28313b);border-radius:999px;background:var(--card,#141a20);
+  color:var(--ink-2,#c8d2dc);font-size:10px;font-weight:600;letter-spacing:.02em;
+  text-decoration:none;white-space:nowrap;flex:0 0 auto}
+.header .sections a.chip:hover{border-color:var(--accent-line,#9fd3de);color:var(--accent-fg,#0b7d90)}
+.header .sections a.chip[aria-current="page"]{border-color:var(--accent-line,#9fd3de);color:var(--accent-fg,#0b7d90)}
+@media(max-width:900px){
+  .header .sections{gap:4px;padding:6px 8px}
+  .header .sections a.chip{font-size:9.5px;padding:0 6px;height:23px}
+}
+</style>
   <div class="wrap header-in">
     <a class="mark" href="../index.html" aria-label="Doctor Fix Pro, home"><svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
       </svg></a>
     <a class="brand" href="../index.html"><strong>Doctor Fix Pro</strong><span>Android flash &amp; ROMs</span></a>
-    <a class="btn" href="../new.html">What's new</a>
-    <a class="btn" href="../flash.html">Flash &amp; ROMs</a>
-    <a class="btn" href="../roms/index.html">ROM families</a>
-    <a class="btn" href="../firmware/index.html">Stock firmware</a>
-    <a class="btn" href="../devices.html">All devices</a>
-    <details class="more">
-      <summary class="btn is-active">More</summary>
-      <div class="more-menu">
-      <a class="" href="../tools/index.html">Tools</a>
-      <a class="" href="../guides/index.html">Guides</a>
-      <a class="" href="../learn/index.html" aria-current="page">Learn</a>
-      <a class="" href="../lookup/index.html">Which device?</a>
-      <a class="" href="../compare.html">Compare</a>
-      <a class="" href="../check/index.html">Check</a>
-      <a class="" href="../errors.html">Errors</a>
-      </div>
-    </details>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between light and dark" aria-pressed="false" title="Light or dark">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
   </div>
+  <nav class="wrap sections" aria-label="Sections">
+    <a class="chip" href="../new.html">What's new</a>
+    <a class="chip" href="../flash.html">Flash &amp; ROMs</a>
+    <a class="chip" href="../roms/index.html">ROM families</a>
+    <a class="chip" href="../firmware/index.html">Stock firmware</a>
+    <a class="chip" href="../devices.html">All devices</a>
+    <a class="chip" href="../tools/index.html">Tools</a>
+    <a class="chip" href="../guides/index.html">Guides</a>
+    <a class="chip" href="../learn/index.html" aria-current="page">Learn</a>
+    <a class="chip" href="../lookup/index.html">Which device?</a>
+    <a class="chip" href="../compare.html">Compare</a>
+    <a class="chip" href="../check/index.html">Check</a>
+    <a class="chip" href="../errors.html">Errors</a>
+  </nav>
 </header>
+<div class="wrap lang-row"><nav class="lang-switch" aria-label="Language"><a class="lang-link is-current" href="https://doctorfixpro.vercel.app/learn/06-charging-port-repair.html" hreflang="en" lang="en" aria-current="true">English</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ar/learn/06-charging-port-repair.html" hreflang="ar" lang="ar">العربية</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ru/learn/06-charging-port-repair.html" hreflang="ru" lang="ru">Русский</a><a class="lang-link" href="https://doctorfixpro.vercel.app/es/learn/06-charging-port-repair.html" hreflang="es" lang="es">Español</a><a class="lang-link" href="https://doctorfixpro.vercel.app/pt/learn/06-charging-port-repair.html" hreflang="pt" lang="pt">Português</a><a class="lang-link" href="https://doctorfixpro.vercel.app/id/learn/06-charging-port-repair.html" hreflang="id" lang="id">Bahasa Indonesia</a></nav></div>
 
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Index</a><span>/</span><a href="../learn/index.html">Phone repair from zero</a><span>/</span>The charging port itself</nav>
@@ -215,9 +242,9 @@ a.pg:hover{border-color:var(--accent-line)}
     <p class="saved"></p>
   </form>
 <nav class="pager2">
-    <a href="../learn/05-no-boot-logo.html" rel="prev">&larr; Stuck on the logo, or no boot at all</a>
+    <a href="../learn/05-no-boot-logo.html" rel="prev"><span class="arw">&larr;</span> Stuck on the logo, or no boot at all</a>
     <a href="../learn/index.html">Back to the course</a>
-    <a href="../learn/07-flashing.html" rel="next">Software: flashing the right file &rarr;</a>
+    <a href="../learn/07-flashing.html" rel="next">Software: flashing the right file <span class="arw">&rarr;</span></a>
   </nav>
 <script>
 (function () {
