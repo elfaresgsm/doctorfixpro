@@ -43,6 +43,9 @@ html[data-theme="light"]{--bg:#ffffff; --bg2:#f3f6f9; --fg:#0e1419; --dim:#55616
 .brand{text-decoration:none}
 a.brand:hover strong{color:var(--accent-fg)}
 .crumbs{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:var(--t-13); color:var(--muted); margin:16px 0 0}
+/* A back or previous arrow points the way the reader travels: on an Arabic page
+   that is right, not left, so the glyph is mirrored rather than translated. */
+[dir="rtl"] .arw{display:inline-block; transform:scaleX(-1)}
 .crumbs a{color:var(--muted)}
 .crumbs a:hover{color:var(--accent-fg)}
 .pager{display:flex; gap:var(--s3); justify-content:space-between; margin:var(--s6) 0 0}
@@ -63,6 +66,18 @@ a.pg:hover{border-color:var(--accent-line)}
   .theme-toggle:hover{color:var(--accent-fg)}
   .lang-switch .lang-link{border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:inherit;text-decoration:none;line-height:1.6}
   .lang-switch .lang-link.is-current{background:var(--accent-tint);border-color:var(--accent-line);font-weight:700}
+  .lang-row{display:flex; justify-content:flex-end; padding:2px 0 0}
+  .lang-row .lang-switch{margin-inline-start:0}
+  @media(max-width:640px){
+    /* A phone keeps the language row on one line instead of wrapping it: the
+       strip scrolls sideways, so every language stays reachable and the row
+       costs a single line of height. */
+    .lang-row{padding:0}
+    .lang-switch{display:flex; flex-wrap:nowrap; overflow-x:auto; max-width:100%; gap:4px;
+      justify-content:flex-start; padding:4px 0 2px; -webkit-overflow-scrolling:touch; scrollbar-width:none}
+    .lang-switch::-webkit-scrollbar{display:none}
+    .lang-switch .lang-link{flex:0 0 auto; padding:2px 8px; font-size:11px; line-height:1.5}
+  }
   .sections{display:flex;flex-wrap:wrap;gap:6px;margin:var(--s5) 0 0;padding:0;list-style:none}
   .sections a{display:block;border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:var(--t-12);background:var(--card)}
   .tblwrap{overflow-x:auto;margin:0 0 var(--s4)}
@@ -131,6 +146,7 @@ a.pg:hover{border-color:var(--accent-line)}
     <a class="chip" href="../../ar/errors.html">أكواد الأخطاء</a>
   </nav>
 </header>
+<div class="wrap lang-row"><nav class="lang-switch" aria-label="Language"><a class="lang-link" href="https://doctorfixpro.vercel.app/roms/lineageos.html" hreflang="en" lang="en">English</a><a class="lang-link is-current" href="https://doctorfixpro.vercel.app/ar/roms/lineageos.html" hreflang="ar" lang="ar" aria-current="true">العربية</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ru/roms/lineageos.html" hreflang="ru" lang="ru">Русский</a><a class="lang-link" href="https://doctorfixpro.vercel.app/es/roms/lineageos.html" hreflang="es" lang="es">Español</a><a class="lang-link" href="https://doctorfixpro.vercel.app/pt/roms/lineageos.html" hreflang="pt" lang="pt">Português</a><a class="lang-link" href="https://doctorfixpro.vercel.app/id/roms/lineageos.html" hreflang="id" lang="id">Bahasa Indonesia</a></nav></div>
 
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../ar/index.html">الفهرس</a><span>/</span><a href="../../roms/index.html">عائلات الرومات</a><span>/</span>LineageOS</nav>
@@ -179,6 +195,22 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="ver" data-l="الإصدار">24.0</td>
           <td class="size" data-l="الحجم">801 MB</td>
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/m5_tab/20270101/lineage-24.0-20270101-nightly-m5_tab-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
+        </tr>
+        <tr>
+          <td data-l="الجهاز"><a href="../../device/nicepool_rtk.html">Freebox Pop / TV (Realtek Wi-Fi/Bluetooth)</a></td>
+          <td class="ver" data-l="الكودنايم">nicepool_rtk</td>
+          <td class="date" data-l="آخر إصدار">2027-01-01</td>
+          <td class="ver" data-l="الإصدار">24.0</td>
+          <td class="size" data-l="الحجم">623 MB</td>
+          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/nicepool_rtk/20270101/lineage-24.0-20270101-nightly-nicepool_rtk-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
+        </tr>
+        <tr>
+          <td data-l="الجهاز"><a href="../../device/coral.html">Google Pixel 4 XL</a></td>
+          <td class="ver" data-l="الكودنايم">coral</td>
+          <td class="date" data-l="آخر إصدار">2027-01-01</td>
+          <td class="ver" data-l="الإصدار">24.0</td>
+          <td class="size" data-l="الحجم">1.27 GB</td>
+          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/coral/20270101/lineage-24.0-20270101-nightly-coral-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
           <td data-l="الجهاز"><a href="../../device/barbet.html">Google Pixel 5a</a></td>
@@ -237,6 +269,14 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/hotdogb/20270101/lineage-24.0-20270101-nightly-hotdogb-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
+          <td data-l="الجهاز"><a href="../../device/hotdog.html">OnePlus 7T Pro</a></td>
+          <td class="ver" data-l="الكودنايم">hotdog</td>
+          <td class="date" data-l="آخر إصدار">2027-01-01</td>
+          <td class="ver" data-l="الإصدار">24.0</td>
+          <td class="size" data-l="الحجم">1.15 GB</td>
+          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/hotdog/20270101/lineage-24.0-20270101-nightly-hotdog-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
+        </tr>
+        <tr>
           <td data-l="الجهاز"><a href="../../device/instantnoodlep.html">OnePlus 8 Pro</a></td>
           <td class="ver" data-l="الكودنايم">instantnoodlep</td>
           <td class="date" data-l="آخر إصدار">2027-01-01</td>
@@ -251,6 +291,14 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="ver" data-l="الإصدار">24.0</td>
           <td class="size" data-l="الحجم">1.21 GB</td>
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/kebab/20270101/lineage-24.0-20270101-nightly-kebab-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
+        </tr>
+        <tr>
+          <td data-l="الجهاز"><a href="../../device/lemonades.html">OnePlus 9R</a></td>
+          <td class="ver" data-l="الكودنايم">lemonades</td>
+          <td class="date" data-l="آخر إصدار">2027-01-01</td>
+          <td class="ver" data-l="الإصدار">24.0</td>
+          <td class="size" data-l="الحجم">1.21 GB</td>
+          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/lemonades/20270101/lineage-24.0-20270101-nightly-lemonades-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
           <td data-l="الجهاز"><a href="../../device/astonc.html">OnePlus Ace 3</a></td>
@@ -2949,28 +2997,12 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/sunstone/20261225/lineage-24.0-20261225-nightly-sunstone-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
-          <td data-l="الجهاز"><a href="../../device/nicepool_rtk.html">Freebox Pop / TV (Realtek Wi-Fi/Bluetooth)</a></td>
-          <td class="ver" data-l="الكودنايم">nicepool_rtk</td>
-          <td class="date" data-l="آخر إصدار">2026-12-25</td>
-          <td class="ver" data-l="الإصدار">24.0</td>
-          <td class="size" data-l="الحجم">624 MB</td>
-          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/nicepool_rtk/20261225/lineage-24.0-20261225-nightly-nicepool_rtk-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
-        </tr>
-        <tr>
           <td data-l="الجهاز"><a href="../../device/walleye.html">Google Pixel 2</a></td>
           <td class="ver" data-l="الكودنايم">walleye</td>
           <td class="date" data-l="آخر إصدار">2026-12-25</td>
           <td class="ver" data-l="الإصدار">22.2</td>
           <td class="size" data-l="الحجم">925 MB</td>
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/walleye/20261225/lineage-22.2-20261225-nightly-walleye-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
-        </tr>
-        <tr>
-          <td data-l="الجهاز"><a href="../../device/coral.html">Google Pixel 4 XL</a></td>
-          <td class="ver" data-l="الكودنايم">coral</td>
-          <td class="date" data-l="آخر إصدار">2026-12-25</td>
-          <td class="ver" data-l="الإصدار">24.0</td>
-          <td class="size" data-l="الحجم">1.27 GB</td>
-          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/coral/20261225/lineage-24.0-20261225-nightly-coral-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
           <td data-l="الجهاز"><a href="../../device/comet.html">Google Pixel 9 Pro Fold</a></td>
@@ -3067,22 +3099,6 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="ver" data-l="الإصدار">24.0</td>
           <td class="size" data-l="الحجم">2.23 GB</td>
           <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/aston/20261225/lineage-24.0-20261225-nightly-aston-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
-        </tr>
-        <tr>
-          <td data-l="الجهاز"><a href="../../device/hotdog.html">OnePlus 7T Pro</a></td>
-          <td class="ver" data-l="الكودنايم">hotdog</td>
-          <td class="date" data-l="آخر إصدار">2026-12-25</td>
-          <td class="ver" data-l="الإصدار">24.0</td>
-          <td class="size" data-l="الحجم">1.15 GB</td>
-          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/hotdog/20261225/lineage-24.0-20261225-nightly-hotdog-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
-        </tr>
-        <tr>
-          <td data-l="الجهاز"><a href="../../device/lemonades.html">OnePlus 9R</a></td>
-          <td class="ver" data-l="الكودنايم">lemonades</td>
-          <td class="date" data-l="آخر إصدار">2026-12-25</td>
-          <td class="ver" data-l="الإصدار">24.0</td>
-          <td class="size" data-l="الحجم">1.21 GB</td>
-          <td class="dl" data-l="الملف"><a href="https://mirrorbits.lineageos.org/full/lemonades/20261225/lineage-24.0-20261225-nightly-lemonades-signed.zip" target="_blank" rel="noopener noreferrer">تحميل</a></td>
         </tr>
         <tr>
           <td data-l="الجهاز"><a href="../../device/hummer.html">OnePlus Ace 5 Pro</a></td>

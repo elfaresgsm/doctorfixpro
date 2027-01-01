@@ -1,6 +1,6 @@
 Doctor Fix Pro, 1 January 2027.
 
-30 new Android builds today across 3 families: LineageOS 27, crDroid 2 and Xiaomi firmware 1. LineageOS leads with Amazon Fire HD 10 (2023), AYN Odin3 Portal and Banana Pi M5 (S905X3, eMMC Only) [Tablet].
+34 new Android builds today across 3 families: LineageOS 31, crDroid 2 and Xiaomi firmware 1. LineageOS leads with Amazon Fire HD 10 (2023), AYN Odin3 Portal and Banana Pi M5 (S905X3, eMMC Only) [Tablet].
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 

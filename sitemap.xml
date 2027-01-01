@@ -3956,16 +3956,19 @@
   <url><loc>https://doctorfixpro.vercel.app/es/firmware/itel/a25.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/firmware/itel/a25.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/firmware/itel/a25.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -3977,16 +3980,19 @@
   <url><loc>https://doctorfixpro.vercel.app/es/errors.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/errors.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/errors.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/id/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/es/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -4108,29 +4114,30 @@
   <url><loc>https://doctorfixpro.vercel.app/id/brand/oppo/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/flash.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/flash.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/stock.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/new.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/flash.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/stock.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/new.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/flash.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/stock.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/new.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/flash.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/stock.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/new.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/flash.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/stock.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/new.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/lineageos-31-phones-started-weekly-builds-in-december-2026.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/lineageos-31-apparat-pereshel-na-ezhenedelnye-sborki.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -4147,6 +4154,166 @@
   <url><loc>https://doctorfixpro.vercel.app/posts/nothing-phone-2-pong-flashing-a-custom-rom-without-losing-what-makes-it-a-nothing.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/mi-9t-pro-redmi-k20-pro-raphael-proshivka-i-vosstanovlenie.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/posts.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/2.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/3.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brands.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-8849.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-acer.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-alldocube.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-amazon.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-ans.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-ascom.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-asus.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-bittium.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-blackshark.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-blackberry.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-blackview.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-blu.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-bluefox.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-bodun.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-bq.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-changhong.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-chiq.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-clearcellular.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-condor.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-creator.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-crosscall.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-cubot.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-daria.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-dell.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-deutschetelekom.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-digicom.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-dji.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-doogee.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-doro.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-dynalink.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-echolink.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-energysistem.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-epson.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-essential.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-estream4k.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-evoforce1.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-facebook.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-fairphone.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-fih.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-fossibot.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-geelygalaxy.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-gigaset.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-globalsec.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-google.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-haier.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hesc.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hiby.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hisense.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hmd.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-honeywell.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-honor.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-horion.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hotwav.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-hp.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-htc.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-huawei.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-ibasso.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-iku.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-infinix.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-intel.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-iqoo.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-isafemobile.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-itel.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-jvc.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-kddi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-konka.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-lava.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-leeco.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-lenovo.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-lepton.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-lge.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-meizu.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-metropcs.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-micromax.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-mobiiot.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-mobvoi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-moondrop.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-motorola.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nebula.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nec.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-netogy.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nokia.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nothing.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nubia.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nuu.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-nvidia.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-oculus.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-omix.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-oneplus.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-onn.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-onyx.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-oplus.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-oppo.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-osom.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-oukitel.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-pax.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-philips.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-pico.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-playstation.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-poly.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-qin.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-qmobile.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-radxa.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-razer.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-rca.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-realme.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-redmi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-rocktek.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-rokid.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-samsung.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-schok.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-shanling.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-sharp.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-shift.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-skyworth.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-sony.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-sonyaudio.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-sosh.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-specta.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-spectra.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-speechi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-stream.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-sw.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-symphony.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-t-mobile.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-tagheuer.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-tcl.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-techbite.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-technicolor.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-teclast.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-tecno.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-teracube.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-touch-dynamic.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-toya.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-trimble.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-trustkernel.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-umidigi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-unihertz.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-unisoc.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-univision.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-verizon.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-vivo.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-vk-digital.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-volla.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-vortex.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-vsmart.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-wacom.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-wiko.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-witooth.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-xelex.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-xgimi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-xiaomi.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-yd.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-yes.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-youfone.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-yuho.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/devices/brand-zte.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/device/2006.html</loc><lastmod>2024-07-13</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/2025.html</loc><lastmod>2024-01-22</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/2105.html</loc><lastmod>2024-12-30</lastmod></url>
@@ -4391,7 +4558,7 @@
   <url><loc>https://doctorfixpro.vercel.app/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -4649,7 +4816,7 @@
   <url><loc>https://doctorfixpro.vercel.app/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -4795,7 +4962,7 @@
   <url><loc>https://doctorfixpro.vercel.app/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -4988,7 +5155,7 @@
   <url><loc>https://doctorfixpro.vercel.app/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>
@@ -5929,7 +6096,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ar/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -6187,7 +6354,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ar/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -6333,7 +6500,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ar/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -6526,7 +6693,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ar/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ar/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>
@@ -7467,7 +7634,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ru/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -7725,7 +7892,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ru/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -7871,7 +8038,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ru/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -8064,7 +8231,7 @@
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/ru/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/ru/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>
@@ -9005,7 +9172,7 @@
   <url><loc>https://doctorfixpro.vercel.app/es/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -9263,7 +9430,7 @@
   <url><loc>https://doctorfixpro.vercel.app/es/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -9409,7 +9576,7 @@
   <url><loc>https://doctorfixpro.vercel.app/es/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -9602,7 +9769,7 @@
   <url><loc>https://doctorfixpro.vercel.app/es/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/es/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/es/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>
@@ -10543,7 +10710,7 @@
   <url><loc>https://doctorfixpro.vercel.app/pt/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -10801,7 +10968,7 @@
   <url><loc>https://doctorfixpro.vercel.app/pt/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -10947,7 +11114,7 @@
   <url><loc>https://doctorfixpro.vercel.app/pt/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -11140,7 +11307,7 @@
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/pt/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/pt/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>
@@ -12081,7 +12248,7 @@
   <url><loc>https://doctorfixpro.vercel.app/id/device/clover.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/cmi.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/comet.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/id/device/coral.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/device/coral.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/coreprimevelte.html</loc><lastmod>2024-03-21</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/corot.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/corsola.html</loc><lastmod>2026-08-23</lastmod></url>
@@ -12339,7 +12506,7 @@
   <url><loc>https://doctorfixpro.vercel.app/id/device/hon660.html</loc><lastmod>2024-03-20</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/hongkong.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/hormoz.html</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/id/device/hotdog.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/device/hotdog.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/hotdogb.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/houji.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/hpe.html</loc><lastmod>2025-01-26</lastmod></url>
@@ -12485,7 +12652,7 @@
   <url><loc>https://doctorfixpro.vercel.app/id/device/lemon.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/lemonade.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/lemonadep.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/id/device/lemonades.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/device/lemonades.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/leopard.html</loc><lastmod>2024-10-24</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/lepton-arm64-only.html</loc><lastmod>2026-08-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/lexus.html</loc><lastmod>2027-01-01</lastmod></url>
@@ -12678,7 +12845,7 @@
   <url><loc>https://doctorfixpro.vercel.app/id/device/nice.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/nice_retcn.html</loc><lastmod>2026-05-23</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/nicepool.html</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://doctorfixpro.vercel.app/id/device/nicepool_rtk.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/device/nicepool_rtk.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/nicole.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/nighthawk.html</loc><lastmod>2025-05-25</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/id/device/nikel.html</loc><lastmod>2024-08-18</lastmod></url>

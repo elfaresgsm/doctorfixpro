@@ -50,6 +50,9 @@ html[data-theme="light"]{--bg:#ffffff; --bg2:#f3f6f9; --fg:#0e1419; --dim:#55616
 .brand{text-decoration:none}
 a.brand:hover strong{color:var(--accent-fg)}
 .crumbs{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:var(--t-13); color:var(--muted); margin:16px 0 0}
+/* A back or previous arrow points the way the reader travels: on an Arabic page
+   that is right, not left, so the glyph is mirrored rather than translated. */
+[dir="rtl"] .arw{display:inline-block; transform:scaleX(-1)}
 .crumbs a{color:var(--muted)}
 .crumbs a:hover{color:var(--accent-fg)}
 .pager{display:flex; gap:var(--s3); justify-content:space-between; margin:var(--s6) 0 0}
