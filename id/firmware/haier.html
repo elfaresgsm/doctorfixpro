@@ -53,7 +53,11 @@ a.brand:hover strong{color:var(--accent-fg)}
 .pg.empty{border-style:dashed; background:transparent}
 a.pg:hover{border-color:var(--accent-line)}
 </style>
-<style>
+
+.back{display:inline-flex; align-items:center; gap:6px; margin:var(--s3) 0 0; padding:5px 11px;
+  border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink-2);
+  font-size:var(--t-13); font-weight:650; text-decoration:none}
+.back:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}<style>
   .lang-switch{display:inline-flex;flex-shrink:0;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
   .theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;padding:6px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
   .theme-toggle:hover{color:var(--accent-fg)}
@@ -90,10 +94,10 @@ a.pg:hover{border-color:var(--accent-line)}
 <body>
 <header class="header">
   <div class="wrap header-in">
-    <a class="mark" href="../../index.html" aria-label="Doctor Fix Pro, home"><svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+    <a class="mark" href="../../id/index.html" aria-label="Doctor Fix Pro, home"><svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
       </svg></a>
-    <a class="brand" href="../../index.html"><strong>Doctor Fix Pro</strong><span>Flash & ROM Android</span></a>
+    <a class="brand" href="../../id/index.html"><strong>Doctor Fix Pro</strong><span>Flash & ROM Android</span></a>
     <a class="btn" href="../../new.html">Terbaru</a>
     <a class="btn" href="../../flash.html">Flash & ROM</a>
     <a class="btn" href="../../id/roms/index.html">Keluarga ROM</a>
@@ -104,7 +108,7 @@ a.pg:hover{border-color:var(--accent-line)}
       <div class="more-menu">
       <a class="" href="../../tools/index.html">Alat</a>
       <a class="" href="../../guides/index.html">Panduan</a>
-      <a class="" href="../../id/learn/index.html">Learn</a>
+      <a class="" href="../../learn/index.html">Belajar</a>
       <a class="" href="../../lookup/index.html">Perangkat apa?</a>
       <a class="" href="../../compare.html">Bandingkan</a>
       <a class="" href="../../check/index.html">Cek</a>
@@ -118,7 +122,8 @@ a.pg:hover{border-color:var(--accent-line)}
 </header>
 
 <main class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Indeks</a><span>/</span><a href="../../firmware/index.html">Firmware</a><span>/</span>Haier</nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../id/index.html">Indeks</a><span>/</span><a href="../../firmware/index.html">Firmware</a><span>/</span>Haier</nav>
+  <a class="back" href="../../firmware/index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Kembali</a>
   <div class="hero">
     <h1>Firmware resmi Haier</h1>
   </div>
@@ -431,8 +436,8 @@ a.pg:hover{border-color:var(--accent-line)}
     </div>
   </div>
   <div class="wrap foot-legal">
-    <p><ul class="sections"><li><a href="../../flash.html">Flash &amp; ROM</a></li><li><a href="../../id/roms/index.html">Keluarga ROM</a></li><li><a href="../../id/firmware/index.html">Firmware resmi</a></li><li><a href="../../tools/index.html">Alat</a></li><li><a href="../../check/index.html">Cek pembaruan</a></li><li><a href="../../compare.html">Bandingkan</a></li><li><a href="../../errors.html">Kode error</a></li><li><a href="../../id/learn/index.html">Learn</a></li></ul></p>
-    <p>Dibuat 2027-01-01 dari baris indeks itu sendiri. <a href="../../index.html">Kembali ke indeks lengkap</a>.</p>
+    <p><ul class="sections"><li><a href="../../flash.html">Flash &amp; ROM</a></li><li><a href="../../id/roms/index.html">Keluarga ROM</a></li><li><a href="../../id/firmware/index.html">Firmware resmi</a></li><li><a href="../../tools/index.html">Alat</a></li><li><a href="../../check/index.html">Cek pembaruan</a></li><li><a href="../../compare.html">Bandingkan</a></li><li><a href="../../errors.html">Kode error</a></li><li><a href="../../learn/index.html">Learn</a></li></ul></p>
+    <p>Dibuat 2027-01-01 dari baris indeks itu sendiri. <a href="../../id/index.html">Kembali ke indeks lengkap</a>.</p>
     <p class="foot-risk">Flash dengan risiko Anda sendiri. Cadangkan data dulu.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Tautan rusak? Beri tahu kami di grup</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>

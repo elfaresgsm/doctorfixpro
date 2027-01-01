@@ -53,7 +53,11 @@ a.brand:hover strong{color:var(--accent-fg)}
 .pg.empty{border-style:dashed; background:transparent}
 a.pg:hover{border-color:var(--accent-line)}
 </style>
-<style>
+
+.back{display:inline-flex; align-items:center; gap:6px; margin:var(--s3) 0 0; padding:5px 11px;
+  border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink-2);
+  font-size:var(--t-13); font-weight:650; text-decoration:none}
+.back:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}<style>
   .lang-switch{display:inline-flex;flex-shrink:0;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
   .theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;padding:6px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
   .theme-toggle:hover{color:var(--accent-fg)}
@@ -103,12 +107,12 @@ a.pg:hover{border-color:var(--accent-line)}
       <summary class="btn">Ещё</summary>
       <div class="more-menu">
       <a class="" href="../../../ru/tools/index.html">Инструменты</a>
-      <a class="" href="../../../guides/index.html">Руководства</a>
-      <a class="" href="../../../ru/learn/index.html">Learn</a>
+      <a class="" href="../../../ru/guides/index.html">Руководства</a>
+      <a class="" href="../../../learn/index.html">Обучение</a>
       <a class="" href="../../../ru/lookup/index.html">Определить устройство</a>
       <a class="" href="../../../ru/compare.html">Сравнение</a>
       <a class="" href="../../../ru/check/index.html">Проверка обновлений</a>
-      <a class="" href="../../../errors.html">Коды ошибок</a>
+      <a class="" href="../../../ru/errors.html">Коды ошибок</a>
       </div>
     </details>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between light and dark" aria-pressed="false" title="Light or dark">
@@ -119,6 +123,7 @@ a.pg:hover{border-color:var(--accent-line)}
 
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../../ru/index.html">Каталог</a><span>/</span><a href="../../../firmware/index.html">Прошивки</a><span>/</span><a href="../../../firmware/xiaomi.html">Xiaomi</a><span>/</span>Xiaomi 17 Max</nav>
+  <a class="back" href="../../../firmware/index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Назад</a>
   <div class="hero">
     <h1>Xiaomi 17 Max</h1>
   </div>
@@ -196,7 +201,7 @@ a.pg:hover{border-color:var(--accent-line)}
     </div>
   </div>
   <div class="wrap foot-legal">
-    <p><ul class="sections"><li><a href="../../../ru/flash.html">Прошивки и ROM</a></li><li><a href="../../../ru/roms/index.html">Семейства ROM</a></li><li><a href="../../../ru/firmware/index.html">Стоковые прошивки</a></li><li><a href="../../../ru/tools/index.html">Инструменты</a></li><li><a href="../../../ru/check/index.html">Проверка обновлений</a></li><li><a href="../../../ru/compare.html">Сравнение</a></li><li><a href="../../../errors.html">Коды ошибок</a></li><li><a href="../../../ru/learn/index.html">Обучение</a></li></ul></p>
+    <p><ul class="sections"><li><a href="../../../ru/flash.html">Прошивки и ROM</a></li><li><a href="../../../ru/roms/index.html">Семейства ROM</a></li><li><a href="../../../ru/firmware/index.html">Стоковые прошивки</a></li><li><a href="../../../ru/tools/index.html">Инструменты</a></li><li><a href="../../../ru/check/index.html">Проверка обновлений</a></li><li><a href="../../../ru/compare.html">Сравнение</a></li><li><a href="../../../ru/errors.html">Коды ошибок</a></li><li><a href="../../../learn/index.html">Обучение</a></li></ul></p>
     <p>Собрано 2027-01-01 из строк самого каталога. <a href="../../../ru/index.html">Вернуться к полному каталогу</a>.</p>
     <p class="foot-risk">Прошивка на ваш риск. Сначала сделайте резервную копию.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Ссылка не работает? Напишите в группу</a></p>

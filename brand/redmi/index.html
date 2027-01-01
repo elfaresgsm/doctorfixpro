@@ -53,7 +53,11 @@ a.brand:hover strong{color:var(--accent-fg)}
 .pg.empty{border-style:dashed; background:transparent}
 a.pg:hover{border-color:var(--accent-line)}
 </style>
-<style>
+
+.back{display:inline-flex; align-items:center; gap:6px; margin:var(--s3) 0 0; padding:5px 11px;
+  border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink-2);
+  font-size:var(--t-13); font-weight:650; text-decoration:none}
+.back:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}<style>
   .lang-switch{display:inline-flex;flex-shrink:0;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
   .theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;padding:6px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
   .theme-toggle:hover{color:var(--accent-fg)}
@@ -118,14 +122,22 @@ a.pg:hover{border-color:var(--accent-line)}
 
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../index.html">Index</a><span>/</span>Redmi: devices and ROMs</nav>
+  <a class="back" href="../../index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Back</a>
   <div class="hero">
     <h1>Redmi: devices and ROMs</h1>
   </div>
-  <p class="sub lead"><b>185</b> Redmi devices, <b>359</b> builds across <b>8</b> ROM families. Newest build in this hub: <b>2026-12-31</b>.</p>
+  <p class="sub lead"><b>185</b> Redmi devices, <b>359</b> builds across <b>8</b> ROM families. Newest build in this hub: <b>2027-01-01</b>.</p>
   <p class="note">A device is here because its own name in this index starts with Redmi. Nothing is guessed from a codename, so a device listed under another name is not in this hub.</p>
   <div class="tbl-wrap"><table>
       <thead><tr><th>Device</th><th>Codename</th><th>ROM families</th><th>Newest build</th><th>Page</th></tr></thead>
       <tbody>
+      <tr>
+        <td>Redmi Note 10 Pro/Max</td>
+        <td class="ver"><code>sweet</code></td>
+        <td>Android Dumps, AxionOS, DerpFest, PixelOS, Stock firmware, crDroid</td>
+        <td class="date">2027-01-01</td>
+        <td class="dl"><a href="../../device/sweet.html">Open</a></td>
+      </tr>
       <tr>
         <td>Redmi 17 / POCO C95 Pro</td>
         <td class="ver"><code>leedsa</code></td>
@@ -209,13 +221,6 @@ a.pg:hover{border-color:var(--accent-line)}
         <td>Android Dumps, Stock firmware, Xiaomi firmware</td>
         <td class="date">2026-12-24</td>
         <td class="dl"><a href="../../device/blue.html">Open</a></td>
-      </tr>
-      <tr>
-        <td>Redmi Note 10 Pro/Max</td>
-        <td class="ver"><code>sweet</code></td>
-        <td>Android Dumps, AxionOS, DerpFest, PixelOS, Stock firmware, crDroid</td>
-        <td class="date">2026-12-24</td>
-        <td class="dl"><a href="../../device/sweet.html">Open</a></td>
       </tr>
       <tr>
         <td>Redmi Note 13 Pro+ 5G</td>

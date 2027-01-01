@@ -53,7 +53,11 @@ a.brand:hover strong{color:var(--accent-fg)}
 .pg.empty{border-style:dashed; background:transparent}
 a.pg:hover{border-color:var(--accent-line)}
 </style>
-<style>
+
+.back{display:inline-flex; align-items:center; gap:6px; margin:var(--s3) 0 0; padding:5px 11px;
+  border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink-2);
+  font-size:var(--t-13); font-weight:650; text-decoration:none}
+.back:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}<style>
   .lang-switch{display:inline-flex;flex-shrink:0;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
   .theme-toggle{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:8px;padding:6px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
   .theme-toggle:hover{color:var(--accent-fg)}
@@ -103,12 +107,12 @@ a.pg:hover{border-color:var(--accent-line)}
       <summary class="btn">Ещё</summary>
       <div class="more-menu">
       <a class="" href="../../ru/tools/index.html">Инструменты</a>
-      <a class="" href="../../guides/index.html">Руководства</a>
-      <a class="" href="../../ru/learn/index.html">Learn</a>
+      <a class="" href="../../ru/guides/index.html">Руководства</a>
+      <a class="" href="../../learn/index.html">Обучение</a>
       <a class="" href="../../ru/lookup/index.html">Определить устройство</a>
       <a class="" href="../../ru/compare.html">Сравнение</a>
       <a class="" href="../../ru/check/index.html">Проверка обновлений</a>
-      <a class="" href="../../errors.html">Коды ошибок</a>
+      <a class="" href="../../ru/errors.html">Коды ошибок</a>
       </div>
     </details>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between light and dark" aria-pressed="false" title="Light or dark">
@@ -119,10 +123,11 @@ a.pg:hover{border-color:var(--accent-line)}
 
 <main class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../../ru/index.html">Каталог</a><span>/</span><a href="../../roms/index.html">Семейства ROM</a><span>/</span>crDroid</nav>
+  <a class="back" href="../../roms/index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Назад</a>
   <div class="hero">
     <h1>crDroid: сборки по устройствам</h1>
   </div>
-  <p class="sub lead"><b>157</b> устройств в каталоге, у <b>117</b> есть сборка за последние 180 дней. Новая сборка: <b>Motorola Moto X4 &middot; 2026-12-30</b>.</p>
+  <p class="sub lead"><b>157</b> устройств в каталоге, у <b>117</b> есть сборка за последние 180 дней. Новая сборка: <b>Poco X3 Pro &middot; 2027-01-01</b>.</p>
 <p class="note">Откуда эти сборки: <a href="https://github.com/crdroidandroid/android_vendor_crDroidOTA" target="_blank" rel="noopener noreferrer">the crDroid OTA repository</a>.</p>
   <div class="grouphead"><h2>Собираются сейчас <span class="count">(117)</span></h2>
     <p class="note">Сборка за последние 180 дней, сначала самые новые.</p></div>
@@ -140,6 +145,22 @@ a.pg:hover{border-color:var(--accent-line)}
         </tr>
       </thead>
       <tbody>
+        <tr>
+          <td data-l="Устройство"><a href="../../device/vayu.html">Poco X3 Pro</a></td>
+          <td class="ver" data-l="Кодовое имя">vayu</td>
+          <td class="date" data-l="Последняя сборка">2027-01-01</td>
+          <td class="ver" data-l="Версия">13.2</td>
+          <td class="size" data-l="Размер">1.75 GB</td>
+          <td class="dl" data-l="Файл"><a href="https://sourceforge.net/projects/crdroid/files/vayu/13.x/crDroidAndroid-17.0-20270101-vayu-v13.2.zip/download" target="_blank" rel="noopener noreferrer">Скачать</a></td>
+        </tr>
+        <tr>
+          <td data-l="Устройство"><a href="../../device/sweet.html">Redmi Note 10 Pro/Max</a></td>
+          <td class="ver" data-l="Кодовое имя">sweet</td>
+          <td class="date" data-l="Последняя сборка">2027-01-01</td>
+          <td class="ver" data-l="Версия">13.2</td>
+          <td class="size" data-l="Размер">1.66 GB</td>
+          <td class="dl" data-l="Файл"><a href="https://sourceforge.net/projects/crdroid/files/sweet/13.x/crDroidAndroid-17.0-20270101-sweet-v13.2.zip/download" target="_blank" rel="noopener noreferrer">Скачать</a></td>
+        </tr>
         <tr>
           <td data-l="Устройство"><a href="../../device/payton.html">Motorola Moto X4</a></td>
           <td class="ver" data-l="Кодовое имя">payton</td>
@@ -667,22 +688,6 @@ a.pg:hover{border-color:var(--accent-line)}
           <td class="ver" data-l="Версия">13.2</td>
           <td class="size" data-l="Размер">1.98 GB</td>
           <td class="dl" data-l="Файл"><a href="https://sourceforge.net/projects/crdroid/files/mondrian/13.x/crDroidAndroid-17.0-20261222-mondrian-v13.2.zip/download" target="_blank" rel="noopener noreferrer">Скачать</a></td>
-        </tr>
-        <tr>
-          <td data-l="Устройство"><a href="../../device/vayu.html">Poco X3 Pro</a></td>
-          <td class="ver" data-l="Кодовое имя">vayu</td>
-          <td class="date" data-l="Последняя сборка">2026-12-22</td>
-          <td class="ver" data-l="Версия">13.2</td>
-          <td class="size" data-l="Размер">1.75 GB</td>
-          <td class="dl" data-l="Файл"><a href="https://sourceforge.net/projects/crdroid/files/vayu/13.x/crDroidAndroid-17.0-20261222-vayu-v13.2.zip/download" target="_blank" rel="noopener noreferrer">Скачать</a></td>
-        </tr>
-        <tr>
-          <td data-l="Устройство"><a href="../../device/sweet.html">Redmi Note 10 Pro/Max</a></td>
-          <td class="ver" data-l="Кодовое имя">sweet</td>
-          <td class="date" data-l="Последняя сборка">2026-12-22</td>
-          <td class="ver" data-l="Версия">13.2</td>
-          <td class="size" data-l="Размер">1.66 GB</td>
-          <td class="dl" data-l="Файл"><a href="https://sourceforge.net/projects/crdroid/files/sweet/13.x/crDroidAndroid-17.0-20261222-sweet-v13.2.zip/download" target="_blank" rel="noopener noreferrer">Скачать</a></td>
         </tr>
         <tr>
           <td data-l="Устройство"><a href="../../device/sweet2.html">Redmi Note 12 Pro 4G</a></td>
@@ -1473,7 +1478,7 @@ a.pg:hover{border-color:var(--accent-line)}
     </div>
   </div>
   <div class="wrap foot-legal">
-    <p><ul class="sections"><li><a href="../../ru/flash.html">Прошивки и ROM</a></li><li><a href="../../ru/roms/index.html">Семейства ROM</a></li><li><a href="../../ru/firmware/index.html">Стоковые прошивки</a></li><li><a href="../../ru/tools/index.html">Инструменты</a></li><li><a href="../../ru/check/index.html">Проверка обновлений</a></li><li><a href="../../ru/compare.html">Сравнение</a></li><li><a href="../../errors.html">Коды ошибок</a></li><li><a href="../../ru/learn/index.html">Обучение</a></li></ul></p>
+    <p><ul class="sections"><li><a href="../../ru/flash.html">Прошивки и ROM</a></li><li><a href="../../ru/roms/index.html">Семейства ROM</a></li><li><a href="../../ru/firmware/index.html">Стоковые прошивки</a></li><li><a href="../../ru/tools/index.html">Инструменты</a></li><li><a href="../../ru/check/index.html">Проверка обновлений</a></li><li><a href="../../ru/compare.html">Сравнение</a></li><li><a href="../../ru/errors.html">Коды ошибок</a></li><li><a href="../../learn/index.html">Обучение</a></li></ul></p>
     <p>Собрано 2027-01-01 из строк самого каталога. <a href="../../ru/index.html">Вернуться к полному каталогу</a>.</p>
     <p class="foot-risk">Прошивка на ваш риск. Сначала сделайте резервную копию.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Ссылка не работает? Напишите в группу</a></p>
