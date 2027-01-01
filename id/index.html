@@ -716,6 +716,10 @@ html{scroll-behavior:smooth}
     gap:4px; padding:5px 8px; max-height:none; max-width:100%; box-sizing:border-box}
   .header .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:10px;
     padding:0 6px; height:23px; line-height:23px; letter-spacing:.02em}
+  /* Narrower than 360px the brand and the status chips no longer share a line
+     without pushing a chip off the edge: give the status row its own line. */
+  .header .header-in{flex-wrap:wrap}
+  .header .head-meta{flex-wrap:wrap; justify-content:flex-start; max-width:100%}
   .nav-in:empty{display:none}
   .hero h1{font-size:26px}
   .hero{padding-block:14px 6px}
@@ -785,11 +789,12 @@ html{scroll-behavior:smooth}
       <div class="l" data-i18n="stat_devs">Perangkat</div>
     </div>
     <div class="stat wide">
-      <div class="n" id="statRange"><bdi>12 Mar 2013</bdi> – <bdi>31 Des 2021</bdi></div>
+      <div class="n" id="statRange"><bdi>12 Mar 2013</bdi> – <bdi>31 Des 2020</bdi></div>
       <div class="l" data-i18n="stat_dates">Tanggal build, semua sumber</div>
     </div>
   </section>
 
+    
     
     
     
