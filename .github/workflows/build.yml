@@ -131,6 +131,7 @@ jobs:
           if [ -f "$SITE/sitemap-index.xml" ]; then cp -a "$SITE/sitemap-index.xml" .; fi
           cp -a "$SITE/flash.html" "$SITE/devices.html" .
           if [ -f "$SITE/compare.html" ]; then cp -a "$SITE/compare.html" .; fi
+          if [ -f "$SITE/404.html" ]; then cp -a "$SITE/404.html" .; fi
           if [ -f "$SITE/errors.html" ]; then cp -a "$SITE/errors.html" .; fi
           # vercel.json carries the host's own rules; it is copied, never generated
           if [ -f "$SITE/vercel.json" ]; then cp -a "$SITE/vercel.json" .; fi
