@@ -29,6 +29,15 @@
 .lang-switch{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:flex-end;padding:6px 0 0;font-size:12px}
 .lang-switch .lang-link{border:1px solid var(--line,#28313b);border-radius:999px;padding:3px 9px;color:inherit;text-decoration:none;line-height:1.6}
 .lang-switch .lang-link.is-current{background:var(--accent-tint,#12303a);border-color:var(--accent-line,#27596a);font-weight:700}
+@media(max-width:640px){
+/* A phone keeps the language row on one line instead of wrapping it to two:
+   the strip scrolls sideways, so every language stays reachable and nothing
+   moves into a menu. */
+.lang-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;max-width:100%;gap:4px;
+  justify-content:flex-start;padding:4px 0 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.lang-switch::-webkit-scrollbar{display:none}
+.lang-switch .lang-link{flex:0 0 auto;padding:2px 8px;font-size:11px;line-height:1.5}
+}
 </style>
 <!-- GoatCounter: cookie-free page views, no consent banner needed.
      Account: https://doctorfixpro.goatcounter.com (site code "doctorfixpro"). -->
