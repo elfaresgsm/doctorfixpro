@@ -182,10 +182,10 @@ a.pg:hover{border-color:var(--accent-line)}
     var want = (input.value || "").trim().toUpperCase();
     out.hidden = true;
     if (!want) { status.className = "status"; status.textContent = ""; return; }
-    fetch("../../learn/certificates.json", { cache: "no-store" })
-      .then(function (r) { return r.json(); })
-      .then(function (reg) {
-        var hit = (reg.certificates || []).filter(function (c) { return String(c.number).toUpperCase() === want; })[0];
+    fetch("https://doctorfix-notify.vercel.app/api/certificate" + "?number=" + encodeURIComponent(want), { cache: "no-store" })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        var hit = res.body && res.body.found ? res.body : null;
         if (!hit) { status.className = "status wait"; status.textContent = MSG.notfound; return; }
         status.className = "status ok"; status.textContent = MSG.found;
         document.querySelector("#v-who").textContent = hit.name || "";

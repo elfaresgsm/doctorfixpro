@@ -194,34 +194,43 @@ a.pg:hover{border-color:var(--accent-line)}
   var make = box.querySelector("#make");
   var paper = box.querySelector("#paper");
   var status = box.querySelector("#c-status");
-  var MSG = { pending: "Этого номера ещё нет в реестре. Пришлите его нам в группу, и его зарегистрируют; до этого страница проверки его не узнает.", registered: "Этот номер есть в реестре. Любой может проверить его на странице проверки.",
-              notfound: "Этого номера нет в реестре." };
-  function number() {
-    var a = new Uint8Array(4);
-    (window.crypto || {}).getRandomValues ? window.crypto.getRandomValues(a) : a.fill(Math.floor(Math.random() * 256));
-    var hex = Array.prototype.map.call(a, function (b) { return ("0" + b.toString(16)).slice(-2); }).join("").toUpperCase();
-    return "DFP-" + new Date().getFullYear() + "-" + hex.slice(0, 6);
-  }
+  var MSG = { asking: "Запрашиваем номер у сервера...", registered: "Этот номер есть в реестре. Любой может проверить его на странице проверки.",
+              refused: "Служба сертификатов не выдала номер. Сертификат не выдан." };
+  var ENDPOINT = "https://doctorfix-notify.vercel.app/api/certificate";
   make.addEventListener("click", function () {
     var name = (who.value || "").trim();
     if (!name) { who.focus(); return; }
-    var num = number();
-    var today = new Date().toISOString().slice(0, 10);
-    box.querySelector("#c-who").textContent = name;
-    box.querySelector("#c-date").textContent = today;
-    box.querySelector("#c-num").textContent = num;
-    paper.hidden = false;
-    form.hidden = true;
     status.className = "status wait";
-    status.textContent = MSG.pending;
-    try { localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: num, name: name, course: slug, issued: today, score: exam.best + "/" + exam.total })); } catch (e) {}
-    fetch("../../learn/certificates.json", { cache: "no-store" })
-      .then(function (r) { return r.json(); })
-      .then(function (reg) {
-        var hit = (reg.certificates || []).filter(function (c) { return String(c.number).toUpperCase() === num; })[0];
-        if (hit) { status.className = "status ok"; status.textContent = MSG.registered; }
+    status.textContent = MSG.asking;
+    make.disabled = true;
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: name, course: slug, score: exam.best, total: exam.total })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        make.disabled = false;
+        if (!res.ok || !res.body || !res.body.number) {
+          status.className = "status wait";
+          status.textContent = MSG.refused + (res.body && res.body.error ? " (" + res.body.error + ")" : "");
+          return;
+        }
+        var num = res.body.number;
+        box.querySelector("#c-who").textContent = name;
+        box.querySelector("#c-date").textContent = res.body.issued || new Date().toISOString().slice(0, 10);
+        box.querySelector("#c-num").textContent = num;
+        paper.hidden = false;
+        form.hidden = true;
+        status.className = "status ok";
+        status.textContent = MSG.registered;
+        try { localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: num, name: name, course: slug, issued: res.body.issued, score: exam.best + "/" + exam.total })); } catch (e) {}
       })
-      .catch(function () {});
+      .catch(function () {
+        make.disabled = false;
+        status.className = "status wait";
+        status.textContent = MSG.refused;
+      });
   });
   box.querySelector("#print").addEventListener("click", function () { window.print(); });
 })();
