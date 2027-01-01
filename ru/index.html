@@ -710,8 +710,12 @@ html{scroll-behavior:smooth}
      full-name language row under it is a duplicate: drop it and give the
      space to the page. */
   .header .lang-row .lang-switch{display:none}
-  .header .sections{display:flex; flex-wrap:wrap; overflow:visible; gap:4px; padding-block:5px; max-height:none}
-  .header .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:10px; padding:0 7px; height:24px; line-height:24px}
+  /* Every section label has to sit fully inside a 320px phone: the row centres
+     its chips and keeps a gutter, and the chips themselves are trimmed. */
+  .header .sections{display:flex; flex-wrap:wrap; justify-content:center; overflow:visible;
+    gap:4px; padding:5px 8px; max-height:none; max-width:100%; box-sizing:border-box}
+  .header .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:10px;
+    padding:0 6px; height:23px; line-height:23px; letter-spacing:.02em}
   .nav-in:empty{display:none}
   .hero h1{font-size:26px}
   .hero{padding-block:14px 6px}
@@ -786,6 +790,7 @@ html{scroll-behavior:smooth}
     </div>
   </section>
 
+    
     
     
     
