@@ -75,7 +75,11 @@ h2 .n{color:var(--muted);font-weight:400;font-size:var(--t-13);margin-inline-sta
 .filters select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:var(--t-13);max-width:100%}
 .alt{font-size:var(--t-13);color:var(--muted);margin:0 0 14px}
 .alt a{margin-right:4px}
-.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 18px;padding:0;list-style:none}
+/* device.css pins the prev/next pager of a device page to both edges with
+   justify-content:space-between, which spread the index pager across the whole
+   row. The index pager is one control: the numbers stay together, right after
+   the previous arrow. */
+.pager{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-start;width:max-content;max-width:100%;margin:0 0 18px;padding:0;list-style:none}
 .pager a,.pager span{display:block;min-width:34px;text-align:center;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:var(--t-12);color:var(--muted)}
 .pager .cur{background:var(--accent);border-color:var(--accent);color:#04191d;font-weight:700}
 .pager a:hover{border-color:var(--accent-line);color:var(--accent-fg);text-decoration:none}
