@@ -169,7 +169,7 @@ a.pg:hover{border-color:var(--accent-line)}
       <dt>Issued</dt><dd id="v-date"></dd>
       <dt>Exam result</dt><dd id="v-score"></dd>
     </dl>
-    <p class="honest">This certificate confirms that the holder completed the course and passed the final exam. It does not mean the exam was supervised.</p>
+    <p class="honest" id="v-honest" hidden>This certificate confirms that the holder completed the course and passed the final exam. It does not mean the exam was supervised.</p>
   </div>
 <script>
 (function () {
@@ -178,25 +178,29 @@ a.pg:hover{border-color:var(--accent-line)}
   var input = document.querySelector("#num");
   var status = document.querySelector("#v-status");
   var out = document.querySelector("#v-out");
+  var honest = document.querySelector("#v-honest");
   var MSG = { found: "This number is genuine.", notfound: "This number is not in the registry.",
+              unavailable: "The verification service could not be reached, so nothing can be confirmed right now. Try again in a moment.",
               courses: {"phone-repair-from-zero":"Phone repair from zero"} };
   function run() {
     var want = (input.value || "").trim().toUpperCase();
     out.hidden = true;
+    if (honest) honest.hidden = true;
     if (!want) { status.className = "status"; status.textContent = ""; return; }
     fetch("https://doctorfix-notify.vercel.app/api/certificate" + "?number=" + encodeURIComponent(want), { cache: "no-store" })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
       .then(function (res) {
         var hit = res.body && res.body.found ? res.body : null;
-        if (!hit) { status.className = "status wait"; status.textContent = MSG.notfound; return; }
+        if (!hit) { status.className = "status wait"; status.textContent = MSG.notfound; out.hidden = true; if (honest) honest.hidden = true; return; }
         status.className = "status ok"; status.textContent = MSG.found;
         document.querySelector("#v-who").textContent = hit.name || "";
         document.querySelector("#v-course").textContent = MSG.courses[hit.course] || hit.course || "";
         document.querySelector("#v-date").textContent = hit.issued || "";
         document.querySelector("#v-score").textContent = hit.score || "";
         out.hidden = false;
+        if (honest) honest.hidden = false;
       })
-      .catch(function () { status.className = "status wait"; status.textContent = MSG.notfound; });
+      .catch(function () { status.className = "status wait"; status.textContent = MSG.unavailable; out.hidden = true; if (honest) honest.hidden = true; });
   }
   btn.addEventListener("click", run);
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); run(); } });
