@@ -1,10 +1,10 @@
 Doctor Fix Pro, 1 January 2027.
 
-11 new Android builds today across one family: LineageOS 11. LineageOS leads with Amazon Fire HD 10 (2023), Google Pixel 5a and Google Pixel 8 Pro.
+22 new Android builds today across one family: LineageOS 22. LineageOS leads with Amazon Fire HD 10 (2023), Banana Pi M5 (S905X3, eMMC Only) [Tablet] and Google Pixel 5a.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
 The index is checked every morning, so this list is new each day, and every day keeps its own page so you can look back at what landed earlier in the week.
 
 Today's list: https://doctorfixpro.vercel.app/new.html
-All 10295 builds in the index: https://doctorfixpro.vercel.app/
+All 10286 builds in the index: https://doctorfixpro.vercel.app/
