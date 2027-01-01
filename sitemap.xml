@@ -3076,17 +3076,35 @@
   <url><loc>https://doctorfixpro.vercel.app/id/firmware/digma/a10.html</loc><lastmod>2017-05-19</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/tools/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/check/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/compare.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/errors.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/lookup/index.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/android16/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/guides/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ar/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/brand/samsung/index.html</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -3128,6 +3146,21 @@
   <url><loc>https://doctorfixpro.vercel.app/ru/stock.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/new.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/ru/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/es/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/pt/devices.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/flash.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/stock.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/new.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://doctorfixpro.vercel.app/id/devices.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/lineageos-31-phones-started-weekly-builds-in-december-2026.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/lineageos-31-apparat-pereshel-na-ezhenedelnye-sborki.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://doctorfixpro.vercel.app/posts/seven-phones-from-2017-that-still-get-builds-in-2026.html</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
