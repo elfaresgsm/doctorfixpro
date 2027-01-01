@@ -677,6 +677,25 @@ a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:v
 <script>(function(){try{var t=localStorage.getItem("dfp-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://doctorfixpro.vercel.app/#organization","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","description":"An index of Android custom ROM builds, recoveries and stock firmware files, one page per device, linking to the file its source publishes.","sameAs":["https://t.me/doctorfixpro_group"]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://doctorfixpro.vercel.app/#website","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","inLanguage":["en","ar","ru"],"publisher":{"@id":"https://doctorfixpro.vercel.app/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://doctorfixpro.vercel.app/lookup/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<style>
+.sec-layer{margin:var(--s5) 0 var(--s4)}
+.sec-h{font-size:var(--t-13); text-transform:uppercase; letter-spacing:.08em; color:var(--muted-2); margin:0 0 var(--s3)}
+.sec-grid{display:grid; gap:var(--s3); grid-template-columns:repeat(auto-fill,minmax(232px,1fr)); list-style:none; margin:0; padding:0}
+.sec-card{margin:0}
+.sec-link{display:flex; flex-direction:column; gap:6px; height:100%; padding:var(--s4); border:1px solid var(--line); border-radius:var(--r); background:var(--card); box-shadow:var(--sh-1); text-decoration:none; color:var(--ink)}
+.sec-link:hover{border-color:var(--accent-line); box-shadow:var(--sh-2); text-decoration:none}
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:var(--s2)}
+.sec-name{font-size:var(--t-14); font-weight:700; color:var(--ink)}
+.sec-n{font-size:var(--t-11); font-variant-numeric:tabular-nums; color:var(--accent-fg); background:var(--accent-tint); border:1px solid var(--accent-line); border-radius:999px; padding:1px 7px}
+.sec-line{font-size:var(--t-13); color:var(--muted); line-height:1.45}
+html{scroll-behavior:smooth}
+.header{position:sticky; top:0; z-index:60; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:saturate(140%) blur(8px)}
+.nav{position:sticky; top:56px; z-index:55; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(6px)}
+.top-link{position:fixed; inset-block-end:14px; inset-inline-end:14px; z-index:50; display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border:1px solid var(--line-2); border-radius:999px; background:var(--card); color:var(--ink-2); font-size:var(--t-12); font-weight:650; text-decoration:none; box-shadow:var(--sh-2)}
+.top-link:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}
+@media(max-width:640px){ .header{position:static} .nav{position:sticky; top:0} .top-link{inset-block-end:10px; inset-inline-end:10px; padding:6px 10px} .sec-grid{grid-template-columns:1fr} }
+@media print{ .top-link{display:none} }
+</style>
 </head>
 <body>
 <header class="header">
@@ -692,7 +711,7 @@ a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:v
     </div>
     <div class="head-meta">
       <a class="chip new" href="new.html"><span class="dot" aria-hidden="true"></span><span class="lbl-long" data-i18n="new_today">الجديد النهارده</span><span class="lbl-short" data-i18n="new_short">جديد النهارده</span><span class="lbl-mini" data-i18n="new_mini">New</span></a>
-      <span class="chip count"><span id="headCount">10,286</span> <span data-i18n="builds">إصدار</span></span>
+      <span class="chip count"><span id="headCount">10,293</span> <span data-i18n="builds">إصدار</span></span>
       <span class="chip date"><span class="dot" aria-hidden="true"></span><span id="headDate">Updated</span></span>
       <div class="langs" role="group" aria-label="Language" data-i18n-aria="lang">
         <button type="button" class="lang" data-lang="en" aria-pressed="true">EN</button>
@@ -706,7 +725,7 @@ a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:v
   </div>
   <div class="wrap lang-row">
   <nav class="lang-switch" aria-label="Language"><a class="lang-link" href="https://doctorfixpro.vercel.app/" hreflang="en" lang="en">English</a><a class="lang-link is-current" href="https://doctorfixpro.vercel.app/ar/" hreflang="ar" lang="ar" aria-current="true">العربية</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ru/" hreflang="ru" lang="ru">Русский</a></nav>
-  <nav class="sections" aria-label="Sections"><a class="chip sect" href="flash.html">فلاشات ورومات</a><a class="chip sect" href="roms/index.html">عائلات الرومات</a><a class="chip sect" href="firmware/index.html">فيرموير رسمي</a><a class="chip sect" href="devices.html">كل الأجهزة</a><details class="more"><summary class="chip sect">المزيد</summary><div class="more-menu"><a href="tools/index.html">Tools</a><a href="posts.html">الدلائل</a><a href="compare.html">Compare</a><a href="check/index.html">Check</a><a href="errors.html">Errors</a></div></details></nav>
+  <nav class="sections" aria-label="Sections"><a class="chip sect" href="new.html">الجديد</a><a class="chip sect" href="flash.html">الفلاش والرومات</a><a class="chip sect" href="roms/index.html">عائلات الرومات</a><a class="chip sect" href="firmware/index.html">الفيرموير الرسمي</a><a class="chip sect" href="devices.html">كل الأجهزة</a><a class="chip sect" href="tools/index.html">الأدوات</a><a class="chip sect" href="posts.html">الدلائل</a><a class="chip sect" href="learn/index.html">تعلّم</a><a class="chip sect" href="lookup/index.html">اعرف جهازك</a><a class="chip sect" href="compare.html">مقارنة</a><a class="chip sect" href="check/index.html">فحص التحديث</a><a class="chip sect" href="errors.html">أكواد الأخطاء</a></nav>
 </div>
 </header>
 
@@ -726,7 +745,7 @@ a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:v
 
   <section class="stats" aria-label="Index summary">
     <div class="stat primary">
-      <div class="n" id="statItems">10,286</div>
+      <div class="n" id="statItems">10,293</div>
       <div class="l" data-i18n="stat_items">عنصر مفهرس</div>
     </div>
     <div class="stat">
@@ -734,70 +753,147 @@ a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:v
       <div class="l" data-i18n="stat_fams">عائلات الرومات</div>
     </div>
     <div class="stat">
-      <div class="n" id="statDevs">6,644</div>
+      <div class="n" id="statDevs">6,643</div>
       <div class="l" data-i18n="stat_devs">جهاز</div>
     </div>
     <div class="stat wide">
-      <div class="n" id="statRange">12 Mar 2013 – 1 Jan 2027</div>
+      <div class="n" id="statRange">12 Mar 2013 – 31 Dec 2026</div>
       <div class="l" data-i18n="stat_dates">تواريخ البناء، كل المصادر</div>
     </div>
   </section>
 
+    <section class="sec-layer" aria-labelledby="sec-layer-h">
+    <h2 id="sec-layer-h" class="sec-h">كل البيلدات</h2>
+    <ul class="sec-grid">
+      <li class="sec-card" id="sec-today">
+        <a class="sec-link" href="../new.html">
+          <span class="sec-head"><span class="sec-name">الجديد</span><span class="sec-n">41</span></span>
+          <span class="sec-line">كل اللي نزل في الفهرس النهارده، مرتب بالعائلة.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-flash">
+        <a class="sec-link" href="../flash.html">
+          <span class="sec-head"><span class="sec-name">الفلاش والرومات</span><span class="sec-n">4,521</span></span>
+          <span class="sec-line">رومات وريكفري وملفات فلاش، صف لكل ملف.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-roms">
+        <a class="sec-link" href="../roms/index.html">
+          <span class="sec-head"><span class="sec-name">عائلات الرومات</span><span class="sec-n">15</span></span>
+          <span class="sec-line">كل عائلة روم وبتدعم أنهي أجهزة لحد دلوقتي.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-stock">
+        <a class="sec-link" href="../firmware/index.html">
+          <span class="sec-head"><span class="sec-name">الفيرموير الرسمي</span><span class="sec-n">5,763</span></span>
+          <span class="sec-line">الفيرموير الرسمي لكل موديل، مع لينك المصدر.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-devices">
+        <a class="sec-link" href="../devices.html">
+          <span class="sec-head"><span class="sec-name">كل الأجهزة</span><span class="sec-n">6,643</span></span>
+          <span class="sec-line">كل صفحات الأجهزة من الألف للياء بالكودنايم.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-tools">
+        <a class="sec-link" href="../tools/index.html">
+          <span class="sec-head"><span class="sec-name">الأدوات</span><span class="sec-n">11</span></span>
+          <span class="sec-line">أدوات الفلاش وفين الشركة بتنشرها.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-guides">
+        <a class="sec-link" href="../posts.html">
+          <span class="sec-head"><span class="sec-name">الدلائل</span><span class="sec-n">3</span></span>
+          <span class="sec-line">دلائل فلاش خطوة بخطوة من توثيق الشركات.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-compare">
+        <a class="sec-link" href="../compare.html">
+          <span class="sec-head"><span class="sec-name">مقارنة</span></span>
+          <span class="sec-line">موبايلين جنب بعض: الإصدارات والعائلات والفيرموير.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-check">
+        <a class="sec-link" href="../check/index.html">
+          <span class="sec-head"><span class="sec-name">فحص التحديث</span></span>
+          <span class="sec-line">موبايلك لسه بياخد تحديثات ولا لأ؟</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-errors">
+        <a class="sec-link" href="../errors.html">
+          <span class="sec-head"><span class="sec-name">أكواد الأخطاء</span><span class="sec-n">24</span></span>
+          <span class="sec-line">رسالة Odin أو SP Flash Tool أو fastboot معناها إيه.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-learn">
+        <a class="sec-link" href="../learn/index.html">
+          <span class="sec-head"><span class="sec-name">تعلّم</span><span class="sec-n">10</span></span>
+          <span class="sec-line">تعلّم صيانة الموبايل: الأدوات والبورد وأعطال الشحن والشاشة.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-lookup">
+        <a class="sec-link" href="../lookup/index.html">
+          <span class="sec-head"><span class="sec-name">اعرف جهازك</span><span class="sec-n">6,643</span></span>
+          <span class="sec-line">اعرف موديلك من الاسم أو الكودنايم أو كود الموديل.</span>
+        </a>
+      </li>
+    </ul>
+  </section>
   <!--DEVICE-INDEX:START-->
   <section class="devlinks" aria-label="Device pages">
-    <p class="devlinks-p">الفهرس فيه 10,286 إصدار أندرويد لـ6,644 جهاز وكودنايم عبر 15 عائلة رومات، وفيرموير رسمي لـ48 ماركة. كل جهاز ليه صفحته بإصداراته وإصدارات الروم والريكفري وتواريخ البناء وأحجام الملفات ولينكات التحميل، والقائمة كلها من الألف للياء على <a href="devices.html">صفحات الأجهزة</a>. بتدور على روم أو فيرموير أو ريكفري لكودنايم؟ ابدأ من هناك.</p>
+    <p class="devlinks-p">الفهرس فيه 10,293 إصدار أندرويد لـ6,643 جهاز وكودنايم عبر 15 عائلة رومات، وفيرموير رسمي لـ48 ماركة. كل جهاز ليه صفحته بإصداراته وإصدارات الروم والريكفري وتواريخ البناء وأحجام الملفات ولينكات التحميل، والقائمة كلها من الألف للياء على <a href="devices.html">صفحات الأجهزة</a>. بتدور على روم أو فيرموير أو ريكفري لكودنايم؟ ابدأ من هناك.</p>
     <h3 class="devlinks-h">أحدث 50 صفحة جهاز</h3>
     <ul class="devlinks-list">
-      <li><a href="../device/astonc.html">OnePlus Ace 3</a></li>
-      <li><a href="../device/barbet.html">Pixel 5a</a></li>
-      <li><a href="../device/cepheus.html">Xiaomi Mi 9</a></li>
-      <li><a href="../device/cmi.html">Mi 10 Pro</a></li>
-      <li><a href="../device/dre.html">OnePlus Nord N200</a></li>
-      <li><a href="../device/dubai.html">Motorola Edge 30</a></li>
-      <li><a href="../device/elish.html">Xiaomi Pad 5 Pro</a></li>
-      <li><a href="../device/f62.html">Samsung Galaxy F62</a></li>
-      <li><a href="../device/hotdogb.html">OnePlus 7T</a></li>
-      <li><a href="../device/husky.html">Pixel 8 Pro</a></li>
-      <li><a href="../device/instantnoodlep.html">OnePlus 8 Pro</a></li>
-      <li><a href="../device/kebab.html">OnePlus 8T</a></li>
-      <li><a href="../device/ktm.html">OnePlus Ace 6</a></li>
-      <li><a href="../device/lexus.html">OnePlus Nord 5</a></li>
-      <li><a href="../device/lynx.html">Pixel 7a</a></li>
-      <li><a href="../device/m5_tab.html">Banana Pi M5 (S905X3, eMMC Only) [Tablet]</a></li>
-      <li><a href="../device/p26.html">Zinwa P26</a></li>
-      <li><a href="../device/panther.html">Pixel 7</a></li>
-      <li><a href="../device/pdx235.html">Sony Xperia 10 V</a></li>
-      <li><a href="../device/pyrite.html">OSOM OV1</a></li>
-      <li><a href="../device/radxa0.html">Radxa Zero (S905Y2, eMMC Only) [Android TV]</a></li>
-      <li><a href="../device/tungsten.html">Amazon Fire HD 10 (2023)</a></li>
       <li><a href="../device/a73xq.html">Samsung Galaxy A73 5G</a></li>
-      <li><a href="../device/asteroids.html">Phone (3a) &amp;amp; (3a) Pro</a></li>
-      <li><a href="../device/aurora.html">Xiaomi 14 Ultra</a></li>
-      <li><a href="../device/avatrn.html">Motorola edge 2024</a></li>
       <li><a href="../device/bangkok-uscc.html">bangkok-uscc</a></li>
-      <li><a href="../device/capri.html">Motorola Moto G10 &amp; G10 Power / Lenovo K13 Note</a></li>
       <li><a href="../device/cupid.html">Xiaomi 12</a></li>
-      <li><a href="../device/d1.html">Hisense D1-M</a></li>
       <li><a href="../device/d1x.html">Samsung Galaxy Note 10 5G</a></li>
       <li><a href="../device/denver.html">Motorola moto g stylus 5G</a></li>
       <li><a href="../device/discovery.html">Sony Xperia XA2 Ultra</a></li>
-      <li><a href="../device/dm1q.html">Samsung Galaxy S23</a></li>
       <li><a href="../device/duchamp.html">Redmi K70E</a></li>
       <li><a href="../device/enuma.html">Xiaomi Pad 5 Pro 5G</a></li>
       <li><a href="../device/eqs.html">Motorola edge 30 ultra</a></li>
       <li><a href="../device/erhai.html">OnePlus Pad 2 Pro / Pad 3</a></li>
       <li><a href="../device/fairlady.html">OnePlus 15T</a></li>
       <li><a href="../device/felix.html">Pixel Fold</a></li>
-      <li><a href="../device/flame.html">Pixel 4</a></li>
       <li><a href="../device/fogo.html">Motorola Moto G (2024)</a></li>
-      <li><a href="../device/fogona.html">moto g play - 2024</a></li>
       <li><a href="../device/garnet.html">Redmi Note 13 Pro 5G / POCO X6 5G</a></li>
       <li><a href="../device/gts7xlwifi.html">Samsung Galaxy Tab S7+ (Wi-Fi)</a></li>
       <li><a href="../device/guam.html">Motorola Moto E7 Plus / Lenovo K12</a></li>
-      <li><a href="../device/h830.html">LG G5 (H830)</a></li>
       <li><a href="../device/h870d.html">LG G6 (EU Unlocked - ENG BL)</a></li>
       <li><a href="../device/h873.html">LG G6 (Canada - ENG BL)</a></li>
-      <li><a href="../device/iolite.html">Redmi Note 17 Pro 5G</a></li>
+      <li><a href="../device/jaws.html">Xiaomi TV Box S (2nd gen)</a></li>
+      <li><a href="../device/judyp.html">LG V35 ThinQ</a></li>
+      <li><a href="../device/lake.html">Motorola moto g7 plus</a></li>
+      <li><a href="../device/lamu.html">Motorola moto g15 / moto g15 power / moto g05</a></li>
+      <li><a href="../device/m20lte.html">Samsung Galaxy M20</a></li>
+      <li><a href="../device/malachite.html">REDMINote14Pro5G</a></li>
+      <li><a href="../device/nabu.html">Xiaomi Pad 5</a></li>
+      <li><a href="../device/nx619j.html">Nubia Red Magic Mars</a></li>
+      <li><a href="../device/odin_m2.html">AYN Odin (M2)</a></li>
+      <li><a href="../device/odin2.html">AYN Odin 2</a></li>
+      <li><a href="../device/oscarru.html">Realme 9 5G</a></li>
+      <li><a href="../device/pdx223.html">Sony Xperia 1 IV</a></li>
+      <li><a href="../device/plato.html">Xiaomi 12T</a></li>
+      <li><a href="../device/polaris.html">Mi MIX 2S</a></li>
+      <li><a href="../device/porg.html">Nvidia Jetson (Nano / Nano 2GB) [Android TV]</a></li>
+      <li><a href="../device/quill.html">Nvidia Jetson (TX2 / TX2 NX) [Android TV]</a></li>
+      <li><a href="../device/racer.html">Motorola edge</a></li>
+      <li><a href="../device/rpn.html">Retroid Pocket Nova</a></li>
+      <li><a href="../device/sunfish.html">Pixel 4a</a></li>
+      <li><a href="../device/sweet.html">Redmi Note 12 Pro 4G</a></li>
+      <li><a href="../device/taimen.html">Pixel 2 XL</a></li>
+      <li><a href="../device/wade.html">Dynalink TV Box 4K (2021)</a></li>
+      <li><a href="../device/waffle.html">OnePlus 12</a></li>
+      <li><a href="../device/a52sxq.html">Samsung Galaxy A52s 5G</a></li>
+      <li><a href="../device/a55x.html">Samsung Galaxy A55 5G (SM-A556X)</a></li>
+      <li><a href="../device/a71.html">OPPO Oppo</a></li>
+      <li><a href="../device/akershus.html">ZTE Axon 9 Pro</a></li>
+      <li><a href="../device/akita.html">Pixel 8a</a></li>
+      <li><a href="../device/alioth.html">Redmi K40</a></li>
+      <li><a href="../device/audi.html">OnePlus Ace 3V</a></li>
+      <li><a href="../device/aurora.html">Xiaomi 14 Ultra</a></li>
+      <li><a href="../device/avicii.html">OnePlus Nord</a></li>
     </ul>
   </section>
   <!--DEVICE-INDEX:END-->
@@ -946,7 +1042,7 @@ var DATA_URL = "data/build-data.b64";
 
 var MONTHS = {"en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "ar": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"], "ru": ["янв.", "февр.", "марта", "апр.", "мая", "июня", "июля", "авг.", "сент.", "окт.", "нояб.", "дек."]};
 var LANG = "ar";
-var STR = {"en": {"tagline": "Android flash &amp; ROMs", "builds": "builds", "builds2": "builds", "families": "Families", "hero_h": "Every fresh build, in one clean index.", "hero_p": "Nightly ROM, recovery and stock firmware builds for Android devices, grouped by family. Search by device or codename, narrow by build date, then download straight from the official mirror.", "stat_items": "Items indexed", "stat_fams": "ROM families", "stat_devs": "Devices", "stat_dates": "Build dates, all sources", "search_ph": "Search device or codename", "all_dates": "All build dates", "showing": "Showing", "of": "of", "reset": "Reset filters", "empty_h": "No builds match those filters", "empty_p": "Try a shorter search, check the codename spelling, or pick a different build date.", "updated": "Updated", "th_device": "Device", "th_code": "Codename", "th_rom": "ROM", "th_ver": "Version", "th_date": "Build date", "th_dl": "Download", "download": "Download", "source_post": "Source post", "no_link": "No link", "group": "Group", "group_title": "Join the Doctor Fix Pro group on Telegram", "foot_sub": "Android flash &amp; ROMs &middot; build index", "foot_note": "LineageOS links follow the latest build for each device; older builds are pruned by the mirror.", "foot_legal": "All download links point to the original source posts and open in a new tab.", "broken": "Broken link? Tell us in the group", "guide_cta": "How to flash", "guide_title": "How to flash", "guide_sub": "Six short steps per family. Read the warning at the bottom of each block before you start.", "step": "Step", "warn": "Before you start", "lang": "Language", "fam_xiaomi": "Xiaomi firmware", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashing is at your own risk. Back up your data first.", "details": "Builds and install steps", "sheet_builds": "Available builds", "sheet_flash": "How to flash this device", "sheet_loading": "Loading builds", "sheet_offline": "Could not reach the mirror just now, so this is the latest build saved in the page.", "sheet_nometa": "This source publishes no file size or checksum, so none is shown.", "sheet_latest": "Latest", "sheet_recovery": "Recovery image", "sheet_copy": "Copy SHA-256", "sheet_copied": "Copied", "sheet_close": "Close", "sheet_size": "Size", "sheet_open": "Open builds and install steps"}, "ar": {"tagline": "فلاشات ورومات أندرويد", "builds": "إصدار", "builds2": "إصدار", "families": "العائلات", "hero_h": "كل إصدار جديد، في مكان واحد مرتب.", "hero_p": "رومات نايتلي وريكفري وفيرموير رسمي لأجهزة أندرويد، مرتبة حسب العائلة. ابحث باسم الجهاز أو الكودنايم، حدّد تاريخ البناء، ونزّل مباشرة من المصدر الرسمي.", "stat_items": "عنصر مفهرس", "stat_fams": "عائلات الرومات", "stat_devs": "جهاز", "stat_dates": "تواريخ البناء، كل المصادر", "search_ph": "ابحث باسم الجهاز أو الكودنايم", "all_dates": "كل تواريخ البناء", "showing": "عرض", "of": "من", "reset": "إلغاء الفلاتر", "empty_h": "مفيش إصدارات مطابقة للفلاتر دي", "empty_p": "جرّب كلمة أقصر، أو راجع كتابة الكودنايم، أو اختار تاريخ بناء تاني.", "updated": "آخر تحديث", "th_device": "الجهاز", "th_code": "الكودنايم", "th_rom": "الروم", "th_ver": "الإصدار", "th_date": "تاريخ البناء", "th_dl": "التحميل", "download": "تحميل", "source_post": "البوست الأصلي", "no_link": "بدون لينك", "group": "الجروب", "group_title": "انضم لجروب Doctor Fix Pro على تليجرام", "foot_sub": "فلاشات ورومات أندرويد &middot; فهرس الإصدارات", "foot_note": "لينكات LineageOS بتتابع آخر إصدار لكل جهاز، والإصدارات الأقدم بيتشالها الميرور.", "foot_legal": "كل لينكات التحميل بتوصل للبوستات الأصلية وبتفتح في تاب جديد.", "broken": "الرابط مش شغال؟ قولنا في الجروب", "guide_cta": "طريقة التركيب", "guide_title": "طريقة التركيب خطوة بخطوة", "guide_sub": "ست خطوات قصيرة لكل عائلة. اقرأ التحذير اللي في آخر كل بلوك قبل ما تبدأ.", "step": "خطوة", "warn": "قبل ما تبدأ", "lang": "اللغة", "fam_xiaomi": "فيرموير شاومي", "fam_gapps": "تطبيقات جوجل", "fam_magisk": "ماجيسك", "foot_risk": "الفلاش على مسؤوليتك. اعمل باكب لبياناتك الأول.", "details": "الإصدارات وخطوات التركيب", "sheet_builds": "الإصدارات المتاحة", "sheet_flash": "طريقة تركيب الجهاز ده", "sheet_loading": "بنجيب الإصدارات", "sheet_offline": "مش قادرين نوصل للميرور دلوقتي، فده آخر إصدار محفوظ في الصفحة.", "sheet_nometa": "المصدر ده مابينشرش حجم الملف ولا checksum، فمفيش حاجة معروضة.", "sheet_latest": "الأحدث", "sheet_recovery": "ملف الريكفري", "sheet_copy": "انسخ SHA-256", "sheet_copied": "اتنسخ", "sheet_close": "إغلاق", "sheet_size": "الحجم", "sheet_open": "افتح الإصدارات وخطوات التركيب"}, "ru": {"tagline": "Прошивки и ROM для Android", "builds": "сборок", "builds2": "сборок", "families": "Семейства", "hero_h": "Все свежие сборки в одном чистом каталоге.", "hero_p": "Ночные сборки ROM, recovery и стоковые прошивки для Android-устройств, сгруппированные по семействам. Ищите по устройству или кодовому имени, фильтруйте по дате сборки и скачивайте прямо с официального зеркала.", "stat_items": "Записей", "stat_fams": "Семейств ROM", "stat_devs": "Устройств", "stat_dates": "Даты сборок, все источники", "search_ph": "Устройство или кодовое имя", "all_dates": "Все даты сборок", "showing": "Показано", "of": "из", "reset": "Сбросить фильтры", "empty_h": "По этим фильтрам ничего не найдено", "empty_p": "Попробуйте более короткий запрос, проверьте написание кодового имени или выберите другую дату сборки.", "updated": "Обновлено", "th_device": "Устройство", "th_code": "Кодовое имя", "th_rom": "ROM", "th_ver": "Версия", "th_date": "Дата сборки", "th_dl": "Скачать", "download": "Скачать", "source_post": "Исходный пост", "no_link": "Нет ссылки", "group": "Группа", "group_title": "Присоединиться к группе Doctor Fix Pro в Telegram", "foot_sub": "Прошивки и ROM для Android &middot; каталог сборок", "foot_note": "Ссылки LineageOS ведут на последнюю сборку для каждого устройства; старые сборки зеркало удаляет.", "foot_legal": "Все ссылки ведут на исходные посты и открываются в новой вкладке.", "broken": "Ссылка не работает? Напишите в группу", "guide_cta": "Как прошить", "guide_title": "Как прошить: пошагово", "guide_sub": "Шесть коротких шагов для каждого семейства. Сначала прочитайте предупреждение в конце блока.", "step": "Шаг", "warn": "Перед началом", "lang": "Язык", "fam_xiaomi": "Прошивки Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Прошивка на ваш риск. Сначала сделайте резервную копию.", "details": "Сборки и установка", "sheet_builds": "Доступные сборки", "sheet_flash": "Как прошить это устройство", "sheet_loading": "Загружаем сборки", "sheet_offline": "Не удалось связаться с зеркалом, поэтому показана последняя сборка, сохранённая в странице.", "sheet_nometa": "Этот источник не публикует размер файла и контрольную сумму, поэтому они не показаны.", "sheet_latest": "Последняя", "sheet_recovery": "Образ recovery", "sheet_copy": "Скопировать SHA-256", "sheet_copied": "Скопировано", "sheet_close": "Закрыть", "sheet_size": "Размер", "sheet_open": "Открыть сборки и шаги установки"}, "es": {"tagline": "Flasheo y ROMs para Android", "builds": "compilaciones", "builds2": "compilaciones", "families": "Familias", "hero_h": "Cada compilación nueva, en un solo índice ordenado.", "hero_p": "Compilaciones nocturnas de ROM, recovery y firmware oficial para dispositivos Android, agrupadas por familia. Busca por dispositivo o nombre en clave, filtra por fecha de compilación y descarga directamente desde el espejo oficial.", "stat_items": "Elementos indexados", "stat_fams": "Familias de ROM", "stat_devs": "Dispositivos", "stat_dates": "Fechas de compilación, todas las fuentes", "search_ph": "Buscar dispositivo o nombre en clave", "all_dates": "Todas las fechas de compilación", "showing": "Mostrando", "of": "de", "reset": "Borrar filtros", "empty_h": "Ninguna compilación coincide con esos filtros", "empty_p": "Prueba una búsqueda más corta, revisa el nombre en clave o elige otra fecha de compilación.", "updated": "Actualizado", "th_device": "Dispositivo", "th_code": "Nombre en clave", "th_rom": "ROM", "th_ver": "Versión", "th_date": "Fecha de compilación", "th_dl": "Descargar", "download": "Descargar", "source_post": "Publicación de origen", "no_link": "Sin enlace", "group": "Grupo", "group_title": "Únete al grupo de Doctor Fix Pro en Telegram", "foot_sub": "Flasheo y ROMs para Android &middot; índice de compilaciones", "foot_note": "Los enlaces de LineageOS siguen la última compilación de cada dispositivo; las anteriores las elimina el espejo.", "foot_legal": "Todos los enlaces de descarga apuntan a las publicaciones originales y se abren en una pestaña nueva.", "broken": "¿Enlace roto? Dínoslo en el grupo", "guide_cta": "Cómo flashear", "guide_title": "Cómo flashear", "guide_sub": "Seis pasos cortos por familia. Lee el aviso al final de cada bloque antes de empezar.", "step": "Paso", "warn": "Antes de empezar", "lang": "Idioma", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashear es bajo tu responsabilidad. Haz una copia de seguridad primero.", "details": "Compilaciones y pasos de instalación", "sheet_builds": "Compilaciones disponibles", "sheet_flash": "Cómo flashear este dispositivo", "sheet_loading": "Cargando compilaciones", "sheet_offline": "No se pudo contactar con el espejo ahora mismo, así que esta es la última compilación guardada en la página.", "sheet_nometa": "Esta fuente no publica tamaño ni suma de comprobación, así que no se muestran.", "sheet_latest": "Última", "sheet_recovery": "Imagen de recovery", "sheet_copy": "Copiar SHA-256", "sheet_copied": "Copiado", "sheet_close": "Cerrar", "sheet_size": "Tamaño", "sheet_open": "Ver compilaciones y pasos de instalación"}, "pt": {"tagline": "Flash e ROMs para Android", "builds": "compilações", "builds2": "compilações", "families": "Famílias", "hero_h": "Cada compilação nova, em um só índice organizado.", "hero_p": "Compilações noturnas de ROM, recovery e firmware oficial para aparelhos Android, agrupadas por família. Pesquise por aparelho ou nome em código, filtre por data da compilação e baixe direto do espelho oficial.", "stat_items": "Itens indexados", "stat_fams": "Famílias de ROM", "stat_devs": "Aparelhos", "stat_dates": "Datas de compilação, todas as fontes", "search_ph": "Pesquisar aparelho ou nome em código", "all_dates": "Todas as datas de compilação", "showing": "Mostrando", "of": "de", "reset": "Limpar filtros", "empty_h": "Nenhuma compilação corresponde a esses filtros", "empty_p": "Tente uma busca mais curta, confira o nome em código ou escolha outra data de compilação.", "updated": "Atualizado", "th_device": "Aparelho", "th_code": "Nome em código", "th_rom": "ROM", "th_ver": "Versão", "th_date": "Data da compilação", "th_dl": "Baixar", "download": "Baixar", "source_post": "Publicação de origem", "no_link": "Sem link", "group": "Grupo", "group_title": "Entre no grupo do Doctor Fix Pro no Telegram", "foot_sub": "Flash e ROMs para Android &middot; índice de compilações", "foot_note": "Os links do LineageOS seguem a compilação mais recente de cada aparelho; as anteriores são removidas pelo espelho.", "foot_legal": "Todos os links de download apontam para as publicações originais e abrem em uma nova aba.", "broken": "Link quebrado? Avise no grupo", "guide_cta": "Como flashear", "guide_title": "Como flashear", "guide_sub": "Seis passos curtos por família. Leia o aviso no fim de cada bloco antes de começar.", "step": "Passo", "warn": "Antes de começar", "lang": "Idioma", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashear é por sua conta e risco. Faça backup dos seus dados primeiro.", "details": "Compilações e passos de instalação", "sheet_builds": "Compilações disponíveis", "sheet_flash": "Como flashear este aparelho", "sheet_loading": "Carregando compilações", "sheet_offline": "Não foi possível acessar o espelho agora, então esta é a última compilação salva na página.", "sheet_nometa": "Esta fonte não publica tamanho nem checksum, então nenhum é mostrado.", "sheet_latest": "Mais recente", "sheet_recovery": "Imagem de recovery", "sheet_copy": "Copiar SHA-256", "sheet_copied": "Copiado", "sheet_close": "Fechar", "sheet_size": "Tamanho", "sheet_open": "Ver compilações e passos de instalação"}, "id": {"tagline": "Flash &amp; ROM Android", "builds": "build", "builds2": "build", "families": "Keluarga", "hero_h": "Setiap build baru, dalam satu indeks yang rapi.", "hero_p": "Build ROM, recovery, dan firmware resmi tiap malam untuk perangkat Android, dikelompokkan per keluarga. Cari berdasarkan perangkat atau nama kode, saring menurut tanggal build, lalu unduh langsung dari mirror resmi.", "stat_items": "Item terindeks", "stat_fams": "Keluarga ROM", "stat_devs": "Perangkat", "stat_dates": "Tanggal build, semua sumber", "search_ph": "Cari perangkat atau nama kode", "all_dates": "Semua tanggal build", "showing": "Menampilkan", "of": "dari", "reset": "Hapus filter", "empty_h": "Tidak ada build yang cocok dengan filter itu", "empty_p": "Coba pencarian yang lebih pendek, periksa ejaan nama kode, atau pilih tanggal build lain.", "updated": "Diperbarui", "th_device": "Perangkat", "th_code": "Nama kode", "th_rom": "ROM", "th_ver": "Versi", "th_date": "Tanggal build", "th_dl": "Unduh", "download": "Unduh", "source_post": "Postingan sumber", "no_link": "Tanpa tautan", "group": "Grup", "group_title": "Gabung grup Doctor Fix Pro di Telegram", "foot_sub": "Flash &amp; ROM Android &middot; indeks build", "foot_note": "Tautan LineageOS mengikuti build terbaru tiap perangkat; build lama dihapus oleh mirror.", "foot_legal": "Semua tautan unduhan mengarah ke postingan sumber asli dan terbuka di tab baru.", "broken": "Tautan rusak? Beri tahu kami di grup", "guide_cta": "Cara flash", "guide_title": "Cara flash", "guide_sub": "Enam langkah singkat per keluarga. Baca peringatan di akhir setiap blok sebelum mulai.", "step": "Langkah", "warn": "Sebelum mulai", "lang": "Bahasa", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashing adalah risiko Anda sendiri. Cadangkan data dulu.", "details": "Build dan langkah pemasangan", "sheet_builds": "Build yang tersedia", "sheet_flash": "Cara flash perangkat ini", "sheet_loading": "Memuat build", "sheet_offline": "Mirror tidak bisa dihubungi sekarang, jadi ini build terakhir yang tersimpan di halaman.", "sheet_nometa": "Sumber ini tidak menerbitkan ukuran atau checksum, jadi tidak ditampilkan.", "sheet_latest": "Terbaru", "sheet_recovery": "Image recovery", "sheet_copy": "Salin SHA-256", "sheet_copied": "Tersalin", "sheet_close": "Tutup", "sheet_size": "Ukuran", "sheet_open": "Lihat build dan langkah pemasangan"}};
+var STR = {"en": {"tagline": "Android flash &amp; ROMs", "builds": "builds", "builds2": "builds", "families": "Families", "hero_h": "Every fresh build, in one clean index.", "hero_p": "Nightly ROM, recovery and stock firmware builds for Android devices, grouped by family. Search by device or codename, narrow by build date, then download straight from the official mirror.", "stat_items": "Items indexed", "stat_fams": "ROM families", "stat_devs": "Devices", "stat_dates": "Build dates, all sources", "search_ph": "Search device or codename", "all_dates": "All build dates", "showing": "Showing", "of": "of", "reset": "Reset filters", "empty_h": "No builds match those filters", "empty_p": "Try a shorter search, check the codename spelling, or pick a different build date.", "updated": "Updated", "th_device": "Device", "th_code": "Codename", "th_rom": "ROM", "th_ver": "Version", "th_date": "Build date", "th_dl": "Download", "download": "Download", "source_post": "Source post", "no_link": "No link", "group": "Group", "group_title": "Join the Doctor Fix Pro group on Telegram", "foot_sub": "Android flash &amp; ROMs &middot; build index", "foot_note": "LineageOS links follow the latest build for each device; older builds are pruned by the mirror.", "foot_legal": "All download links point to the original source posts and open in a new tab.", "broken": "Broken link? Tell us in the group", "guide_cta": "How to flash", "guide_title": "How to flash", "guide_sub": "Six short steps per family. Read the warning at the bottom of each block before you start.", "step": "Step", "warn": "Before you start", "lang": "Language", "fam_xiaomi": "Xiaomi firmware", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashing is at your own risk. Back up your data first.", "details": "Builds and install steps", "sheet_builds": "Available builds", "sheet_flash": "How to flash this device", "sheet_loading": "Loading builds", "sheet_offline": "Could not reach the mirror just now, so this is the latest build saved in the page.", "sheet_nometa": "This source publishes no file size or checksum, so none is shown.", "sheet_latest": "Latest", "sheet_recovery": "Recovery image", "sheet_copy": "Copy SHA-256", "sheet_copied": "Copied", "sheet_close": "Close", "sheet_size": "Size", "sheet_open": "Open builds and install steps"}, "ar": {"tagline": "فلاشات ورومات أندرويد", "builds": "إصدار", "builds2": "إصدار", "families": "العائلات", "hero_h": "كل إصدار جديد، في مكان واحد مرتب.", "hero_p": "رومات نايتلي وريكفري وفيرموير رسمي لأجهزة أندرويد، مرتبة حسب العائلة. ابحث باسم الجهاز أو الكودنايم، حدّد تاريخ البناء، ونزّل مباشرة من المصدر الرسمي.", "stat_items": "عنصر مفهرس", "stat_fams": "عائلات الرومات", "stat_devs": "جهاز", "stat_dates": "تواريخ البناء، كل المصادر", "search_ph": "ابحث باسم الجهاز أو الكودنايم", "all_dates": "كل تواريخ البناء", "showing": "عرض", "of": "من", "reset": "إلغاء الفلاتر", "empty_h": "مفيش إصدارات مطابقة للفلاتر دي", "empty_p": "جرّب كلمة أقصر، أو راجع كتابة الكودنايم، أو اختار تاريخ بناء تاني.", "updated": "آخر تحديث", "th_device": "الجهاز", "th_code": "الكودنايم", "th_rom": "الروم", "th_ver": "الإصدار", "th_date": "تاريخ البناء", "th_dl": "التحميل", "download": "تحميل", "source_post": "البوست الأصلي", "no_link": "بدون لينك", "group": "الجروب", "group_title": "انضم لجروب Doctor Fix Pro على تليجرام", "foot_sub": "فلاشات ورومات أندرويد &middot; فهرس الإصدارات", "foot_note": "لينكات LineageOS بتتابع آخر إصدار لكل جهاز، والإصدارات الأقدم بيتشالها الميرور.", "foot_legal": "كل لينكات التحميل بتوصل للبوستات الأصلية وبتفتح في تاب جديد.", "broken": "الرابط مش شغال؟ قولنا في الجروب", "guide_cta": "طريقة التركيب", "guide_title": "طريقة التركيب خطوة بخطوة", "guide_sub": "ست خطوات قصيرة لكل عائلة. اقرأ التحذير اللي في آخر كل بلوك قبل ما تبدأ.", "step": "خطوة", "warn": "قبل ما تبدأ", "lang": "اللغة", "fam_xiaomi": "فيرموير شاومي", "fam_gapps": "تطبيقات جوجل", "fam_magisk": "ماجيسك", "foot_risk": "الفلاش على مسؤوليتك. اعمل باكب لبياناتك الأول.", "details": "الإصدارات وخطوات التركيب", "sheet_builds": "الإصدارات المتاحة", "sheet_flash": "طريقة تركيب الجهاز ده", "sheet_loading": "بنجيب الإصدارات", "sheet_offline": "مش قادرين نوصل للميرور دلوقتي، فده آخر إصدار محفوظ في الصفحة.", "sheet_nometa": "المصدر ده مابينشرش حجم الملف ولا checksum، فمفيش حاجة معروضة.", "sheet_latest": "الأحدث", "sheet_recovery": "ملف الريكفري", "sheet_copy": "انسخ SHA-256", "sheet_copied": "اتنسخ", "sheet_close": "إغلاق", "sheet_size": "الحجم", "sheet_open": "افتح الإصدارات وخطوات التركيب"}, "ru": {"tagline": "Прошивки и ROM для Android", "builds": "сборок", "builds2": "сборок", "families": "Семейства", "hero_h": "Все свежие сборки в одном чистом каталоге.", "hero_p": "Ночные сборки ROM, recovery и стоковые прошивки для Android-устройств, сгруппированные по семействам. Ищите по устройству или кодовому имени, фильтруйте по дате сборки и скачивайте прямо с официального зеркала.", "stat_items": "Записей", "stat_fams": "Семейств ROM", "stat_devs": "Устройств", "stat_dates": "Даты сборок, все источники", "search_ph": "Устройство или кодовое имя", "all_dates": "Все даты сборок", "showing": "Показано", "of": "из", "reset": "Сбросить фильтры", "empty_h": "По этим фильтрам ничего не найдено", "empty_p": "Попробуйте более короткий запрос, проверьте написание кодового имени или выберите другую дату сборки.", "updated": "Обновлено", "th_device": "Устройство", "th_code": "Кодовое имя", "th_rom": "ROM", "th_ver": "Версия", "th_date": "Дата сборки", "th_dl": "Скачать", "download": "Скачать", "source_post": "Исходный пост", "no_link": "Нет ссылки", "group": "Группа", "group_title": "Присоединиться к группе Doctor Fix Pro в Telegram", "foot_sub": "Прошивки и ROM для Android &middot; каталог сборок", "foot_note": "Ссылки LineageOS ведут на последнюю сборку для каждого устройства; старые сборки зеркало удаляет.", "foot_legal": "Все ссылки ведут на исходные посты и открываются в новой вкладке.", "broken": "Ссылка не работает? Напишите в группу", "guide_cta": "Как прошить", "guide_title": "Как прошить: пошагово", "guide_sub": "Шесть коротких шагов для каждого семейства. Сначала прочитайте предупреждение в конце блока.", "step": "Шаг", "warn": "Перед началом", "lang": "Язык", "fam_xiaomi": "Прошивки Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Прошивка на ваш риск. Сначала сделайте резервную копию.", "details": "Сборки и установка", "sheet_builds": "Доступные сборки", "sheet_flash": "Как прошить это устройство", "sheet_loading": "Загружаем сборки", "sheet_offline": "Не удалось связаться с зеркалом, поэтому показана последняя сборка, сохранённая в странице.", "sheet_nometa": "Этот источник не публикует размер файла и контрольную сумму, поэтому они не показаны.", "sheet_latest": "Последняя", "sheet_recovery": "Образ recovery", "sheet_copy": "Скопировать SHA-256", "sheet_copied": "Скопировано", "sheet_close": "Закрыть", "sheet_size": "Размер", "sheet_open": "Открыть сборки и шаги установки"}};
 STR.en.more = "Show more"; STR.ar.more = "اعرض المزيد"; STR.ru.more = "Показать ещё";
 STR.en.new_today = "What's new today"; STR.ar.new_today = "الجديد النهاردة"; STR.ru.new_today = "Что нового сегодня";
 STR.en.new_short = "New today"; STR.ar.new_short = "جديد النهاردة"; STR.ru.new_short = "Новое сегодня";
@@ -1684,5 +1780,6 @@ a.brand:hover strong{color:var(--accent-fg)}
 a.pg:hover{border-color:var(--accent-line)}
 </style>
 <script>(function(){document.addEventListener("click",function(e){var b=e.target.closest("[data-theme-toggle]");if(!b)return;var root=document.documentElement;var next=root.getAttribute("data-theme")==="light"?"dark":"light";root.setAttribute("data-theme",next);try{localStorage.setItem("dfp-theme",next);}catch(err){}b.setAttribute("aria-pressed",next==="light"?"true":"false");});})();</script>
+  <a class="top-link" href="#top">&#8593; أعلى</a>
 </body>
 </html>
