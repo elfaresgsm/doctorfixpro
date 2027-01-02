@@ -1,0 +1,169 @@
+{
+  "redirects": [
+    {
+      "source": "/firmware/samsung/e1s.html",
+      "destination": "/device/e1q.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/samsung/e2s.html",
+      "destination": "/device/e2q.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5929l1.html",
+      "destination": "/device/waffle.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op595dl1.html",
+      "destination": "/device/waffle.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5cfbl1.html",
+      "destination": "/device/audi.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d2bl1.html",
+      "destination": "/device/giuliac.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5159l1.html",
+      "destination": "/device/gunnar.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d3bl1.html",
+      "destination": "/device/giulia.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d06l1.html",
+      "destination": "/device/corvette.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op535dl1.html",
+      "destination": "/device/oscaro.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/oneplusnordce.html",
+      "destination": "/device/ebba.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/crdroid/op5973l1.html",
+      "destination": "/device/xueying.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/crdroid/op5d3fl1.html",
+      "destination": "/device/benz.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5e93l1.html",
+      "destination": "/device/avalon.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/crdroid/op5943l1.html",
+      "destination": "/device/xigua.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5cf9l1.html",
+      "destination": "/device/astonc.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d35l1.html",
+      "destination": "/device/aston.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op60ebl1.html",
+      "destination": "/device/hummer.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/evolution-x/re54e4l1.html",
+      "destination": "/device/spartan.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/re588bl1.html",
+      "destination": "/device/luigi.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d55l1.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op5d0dl1.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/beyond0.html",
+      "destination": "/device/beyond0lte.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/cph2581.html",
+      "destination": "/device/waffle.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/cph2583.html",
+      "destination": "/device/waffle.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/pjd110.html",
+      "destination": "/device/waffle.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/cph2649.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/cph2653.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/cph2655.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/pjz110.html",
+      "destination": "/device/dodge.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/op611fl1.html",
+      "destination": "/device/infiniti.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/plk110.html",
+      "destination": "/device/infiniti.html",
+      "permanent": true
+    },
+    {
+      "source": "/firmware/lineageos/plz110.html",
+      "destination": "/device/fairlady.html",
+      "permanent": true
+    }
+  ]
+}
