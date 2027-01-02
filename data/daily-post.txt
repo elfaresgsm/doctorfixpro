@@ -1,6 +1,6 @@
 Doctor Fix Pro, 2 January 2027.
 
-18 new Android builds today across 3 families: LineageOS 15, Android Dumps 2 and AxionOS 1. LineageOS leads with ASUS Zenfone Max Pro M1, Motorola edge 40 and Motorola edge 40 pro / moto X40 / edge+ (2023).
+23 new Android builds today across 3 families: LineageOS 20, Android Dumps 2 and AxionOS 1. LineageOS leads with ASUS Zenfone Max Pro M1, AYN Odin 3 and Motorola edge 40.
 
 Every row carries its version, size and build date, plus a checksum wherever the source publishes one, and each download link goes straight to the official mirror instead of a copy.
 
