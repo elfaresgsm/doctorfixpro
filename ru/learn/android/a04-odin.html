@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Видео на языке: арабский</span> &middot; Видео: <a href="https://www.youtube.com/watch?v=5Lr99qp3BQQ" target="_blank" rel="noopener noreferrer">ROM and Flash File Update (6/12/2026) - Samsung, Xiaomi, Pixel</a> &middot; 3 мин</p>
   <h2>Шаги</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Put the phone in download mode first: power off, then the key combination for that model (usually volume down plus power, then confirm). The screen that warns about a custom OS is the right screen.</span></li>
-    <li><span class="k">2</span><span>Open Odin, connect the cable, and wait for the ID:COM box to turn blue. If it does not, it is the cable, the port or the driver, not the firmware.</span></li>
-    <li><span class="k">3</span><span>Load the four files into BL, AP, CP and CSC. Use HOME_CSC when you must keep the user&#39;s data, CSC when you want a clean phone.</span></li>
-    <li><span class="k">4</span><span>Leave the two options that factory-reset and repartition alone unless you know why you need them. Then press Start and do not touch the cable until the phone reboots.</span></li>
-    <li><span class="k">5</span><span>PASS in green means the flash finished. A red FAIL with a message names the stage that stopped: a wrong model, a bootloader value, or a cable that dropped.</span></li>
+    <li><span class="k">1</span><span>Сначала переведите телефон в режим загрузки: выключите, затем комбинация для этой модели (обычно громкость вниз с питанием, потом подтверждение). Экран с предупреждением о нестандартной системе — тот самый.</span></li>
+    <li><span class="k">2</span><span>Откройте Odin, подключите кабель и дождитесь, пока поле ID:COM станет синим. Если не стало — это кабель, порт или драйвер, а не прошивка.</span></li>
+    <li><span class="k">3</span><span>Загрузите четыре файла в BL, AP, CP и CSC. HOME_CSC — когда нужно сохранить данные пользователя, CSC — когда нужен чистый телефон.</span></li>
+    <li><span class="k">4</span><span>Не трогайте две опции сброса и переразметки, если не знаете, зачем они. Затем нажмите Start и не касайтесь кабеля, пока телефон не перезагрузится.</span></li>
+    <li><span class="k">5</span><span>Зелёный PASS значит, что прошивание завершено. Красный FAIL с сообщением называет этап, который остановился: неверная модель, значение загрузчика или отвалившийся кабель.</span></li>
   </ol>
   <h2>Пять вопросов</h2>
   <form class="quiz" data-lesson="a04-odin">
     <fieldset data-a="0">
-      <legend>1. What tells you Odin has seen the phone?</legend>
-        <label><input type="radio" name="q1" value="0"> The ID:COM box turns blue</label>
-        <label><input type="radio" name="q1" value="1"> The screen goes black</label>
-        <label><input type="radio" name="q1" value="2"> Windows plays a sound</label>
+      <legend>1. Что показывает, что Odin видит телефон?</legend>
+        <label><input type="radio" name="q1" value="0"> Поле ID:COM становится синим</label>
+        <label><input type="radio" name="q1" value="1"> Экран гаснет</label>
+        <label><input type="radio" name="q1" value="2"> Windows проигрывает звук</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which file keeps the user&#39;s data?</legend>
+      <legend>2. Какой файл сохраняет данные пользователя?</legend>
         <label><input type="radio" name="q2" value="0"> CSC</label>
         <label><input type="radio" name="q2" value="1"> HOME_CSC</label>
         <label><input type="radio" name="q2" value="2"> AP</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>3. What does a green PASS mean?</legend>
-        <label><input type="radio" name="q3" value="0"> The flash finished</label>
-        <label><input type="radio" name="q3" value="1"> The phone is rooted</label>
-        <label><input type="radio" name="q3" value="2"> The data is backed up</label>
+      <legend>3. Что значит зелёный PASS?</legend>
+        <label><input type="radio" name="q3" value="0"> Прошивание завершено</label>
+        <label><input type="radio" name="q3" value="1"> Телефон получил root</label>
+        <label><input type="radio" name="q3" value="2"> Данные сохранены в копию</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. The flash fails with FAIL. What does the message tell you?</legend>
-        <label><input type="radio" name="q4" value="0"> Nothing useful</label>
-        <label><input type="radio" name="q4" value="1"> The stage that stopped: wrong model, bootloader value, or a dropped cable</label>
-        <label><input type="radio" name="q4" value="2"> The phone&#39;s price</label>
+      <legend>4. Прошивание падает с FAIL. Что говорит сообщение?</legend>
+        <label><input type="radio" name="q4" value="0"> Ничего полезного</label>
+        <label><input type="radio" name="q4" value="1"> Этап, который остановился: неверная модель, значение загрузчика или отвалившийся кабель</label>
+        <label><input type="radio" name="q4" value="2"> Цену телефона</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. When do you unplug the cable?</legend>
-        <label><input type="radio" name="q5" value="0"> As soon as Start is pressed</label>
-        <label><input type="radio" name="q5" value="1"> After the phone reboots</label>
-        <label><input type="radio" name="q5" value="2"> When the screen turns off</label>
+      <legend>5. Когда отключать кабель?</legend>
+        <label><input type="radio" name="q5" value="0"> Сразу после нажатия Start</label>
+        <label><input type="radio" name="q5" value="1"> После перезагрузки телефона</label>
+        <label><input type="radio" name="q5" value="2"> Когда экран гаснет</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Проверить ответы</button>

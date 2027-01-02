@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Видео на языке: арабский</span> &middot; Видео: <a href="https://www.youtube.com/watch?v=sqj4_AiCO6I" target="_blank" rel="noopener noreferrer">شرح انواع المعالجات للهاتف مع ادوات التفليش الاساسيه</a> &middot; 2 мин</p>
   <h2>Шаги</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Odin is Samsung&#39;s flashing tool for Windows. It takes a firmware package in its four slots: BL for the bootloader, AP for the system, CP for the modem, CSC for the region and the wipe.</span></li>
-    <li><span class="k">2</span><span>fastboot is the Android-wide tool. It talks to the bootloader over USB and writes single partitions: boot, recovery, system. It needs an unlocked bootloader, and it does not read Samsung packages.</span></li>
-    <li><span class="k">3</span><span>A box is the third kind: a dedicated programmer for phones that no longer answer over USB, used at board level. Most repairs never need one.</span></li>
-    <li><span class="k">4</span><span>Before the phone, install the driver and check the cable. Half of the &quot;the tool does not see the phone&quot; cases are a charge-only cable or a driver that never installed.</span></li>
-    <li><span class="k">5</span><span>Use the tool version the file expects. A new Odin on an old package, or the reverse, is a common cause of a flash that stops halfway.</span></li>
+    <li><span class="k">1</span><span>Odin — инструмент прошивания Samsung для Windows. Он принимает пакет прошивки в четыре слота: BL для загрузчика, AP для системы, CP для модема, CSC для региона и очистки.</span></li>
+    <li><span class="k">2</span><span>fastboot — инструмент для всего Android. Он говорит с загрузчиком по USB и пишет отдельные разделы: boot, recovery, system. Нужен разблокированный загрузчик, и пакеты Samsung он не читает.</span></li>
+    <li><span class="k">3</span><span>Бокс — третий вид: программатор для телефонов, которые уже не отвечают по USB, работа на уровне платы. Большинству ремонтов он не нужен.</span></li>
+    <li><span class="k">4</span><span>До телефона поставьте драйвер и проверьте кабель. Половина случаев «инструмент не видит телефон» — это кабель только для зарядки или неустановленный драйвер.</span></li>
+    <li><span class="k">5</span><span>Берите ту версию инструмента, которую ждёт файл. Новый Odin на старом пакете или наоборот — частая причина прошивания, которое останавливается на середине.</span></li>
   </ol>
   <h2>Пять вопросов</h2>
   <form class="quiz" data-lesson="a02-tools">
     <fieldset data-a="0">
-      <legend>1. What are the four slots of an Odin firmware package?</legend>
+      <legend>1. Какие четыре слота у пакета прошивки для Odin?</legend>
         <label><input type="radio" name="q1" value="0"> AP, BL, CP, CSC</label>
         <label><input type="radio" name="q1" value="1"> boot, system, data, cache</label>
-        <label><input type="radio" name="q1" value="2"> Odin has one slot</label>
+        <label><input type="radio" name="q1" value="2"> У Odin один слот</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which tool writes single partitions like boot and recovery over fastboot?</legend>
+      <legend>2. Какой инструмент пишет отдельные разделы, такие как boot и recovery, через fastboot?</legend>
         <label><input type="radio" name="q2" value="0"> Odin</label>
         <label><input type="radio" name="q2" value="1"> fastboot</label>
-        <label><input type="radio" name="q2" value="2"> A box</label>
+        <label><input type="radio" name="q2" value="2"> Бокс</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>3. When is a box needed?</legend>
-        <label><input type="radio" name="q3" value="0"> For every Samsung flash</label>
-        <label><input type="radio" name="q3" value="1"> When the phone no longer answers over USB, at board level</label>
-        <label><input type="radio" name="q3" value="2"> To read the build number</label>
+      <legend>3. Когда нужен бокс?</legend>
+        <label><input type="radio" name="q3" value="0"> Для каждого прошивания Samsung</label>
+        <label><input type="radio" name="q3" value="1"> Когда телефон уже не отвечает по USB, на уровне платы</label>
+        <label><input type="radio" name="q3" value="2"> Чтобы прочитать номер сборки</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>4. The tool does not see the phone. What do you check first?</legend>
-        <label><input type="radio" name="q4" value="0"> The cable and the driver</label>
-        <label><input type="radio" name="q4" value="1"> The IMEI</label>
-        <label><input type="radio" name="q4" value="2"> The screen brightness</label>
+      <legend>4. Инструмент не видит телефон. Что проверяют первым?</legend>
+        <label><input type="radio" name="q4" value="0"> Кабель и драйвер</label>
+        <label><input type="radio" name="q4" value="1"> IMEI</label>
+        <label><input type="radio" name="q4" value="2"> Яркость экрана</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. Why does the tool version matter?</legend>
-        <label><input type="radio" name="q5" value="0"> It does not matter</label>
-        <label><input type="radio" name="q5" value="1"> A mismatched version is a common cause of a flash that stops halfway</label>
-        <label><input type="radio" name="q5" value="2"> Newer is always better</label>
+      <legend>5. Почему важна версия инструмента?</legend>
+        <label><input type="radio" name="q5" value="0"> Это не важно</label>
+        <label><input type="radio" name="q5" value="1"> Несовпадающая версия — частая причина прошивания, которое останавливается на середине</label>
+        <label><input type="radio" name="q5" value="2"> Новее всегда лучше</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Проверить ответы</button>

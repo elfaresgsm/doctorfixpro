@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Видео на языке: арабский</span> &middot; Видео: <a href="https://www.youtube.com/watch?v=k-jqxKon1OI" target="_blank" rel="noopener noreferrer">حل عطل الوقف على الشعار Samsung Galaxy A14</a> &middot; 5 мин</p>
   <h2>Шаги</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Stuck on the logo: first let it sit ten minutes on the charger. A phone that was updating needs time; a phone that loops does not need more time.</span></li>
-    <li><span class="k">2</span><span>Wipe the cache from recovery before you wipe the data. If it boots after that, the data is still there.</span></li>
-    <li><span class="k">3</span><span>Dead after a flash: the file was for another model, the bootloader value was older than the phone&#39;s, or the cable dropped mid-write. Read which one before the next attempt.</span></li>
-    <li><span class="k">4</span><span>No IMEI or no network after a flash: the modem file was not written, or the EFS partition was damaged. Stop flashing; more flashes make the EFS harder to recover.</span></li>
-    <li><span class="k">5</span><span>A phone that heats and drains with the screen off is usually not a software fault. Check the charging current before you flash it for a battery complaint.</span></li>
+    <li><span class="k">1</span><span>Висит на логотипе: сначала дайте ему постоять десять минут на зарядке. Телефон, который обновлялся, нуждается во времени; телефон, который зациклился, — нет.</span></li>
+    <li><span class="k">2</span><span>Сотрите кэш из recovery до стирания данных. Если после этого он загрузился, данные на месте.</span></li>
+    <li><span class="k">3</span><span>Мёртв после прошивания: файл был от другой модели, значение загрузчика было старше телефонного, или кабель отвалился в середине записи. Поймите, что именно, до следующей попытки.</span></li>
+    <li><span class="k">4</span><span>Нет IMEI или сети после прошивания: не записался файл модема или повреждён раздел EFS. Остановите прошивание; новые попытки усложняют восстановление EFS.</span></li>
+    <li><span class="k">5</span><span>Телефон греется и разряжается с выключенным экраном — обычно это не программный отказ. Измерьте ток заряда, прежде чем прошивать его по жалобе на батарею.</span></li>
   </ol>
   <h2>Пять вопросов</h2>
   <form class="quiz" data-lesson="a08-failures">
     <fieldset data-a="1">
-      <legend>1. The phone is stuck on the logo. What do you do first?</legend>
-        <label><input type="radio" name="q1" value="0"> Flash a stock firmware</label>
-        <label><input type="radio" name="q1" value="1"> Let it sit ten minutes on the charger</label>
-        <label><input type="radio" name="q1" value="2"> Wipe the data</label>
+      <legend>1. Телефон висит на логотипе. Что делают первым?</legend>
+        <label><input type="radio" name="q1" value="0"> Прошивают заводскую прошивку</label>
+        <label><input type="radio" name="q1" value="1"> Дают постоять десять минут на зарядке</label>
+        <label><input type="radio" name="q1" value="2"> Стирают данные</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>2. Which wipe comes first when you want to keep the data?</legend>
-        <label><input type="radio" name="q2" value="0"> Cache</label>
-        <label><input type="radio" name="q2" value="1"> Data</label>
-        <label><input type="radio" name="q2" value="2"> System</label>
+      <legend>2. Какую очистку делают первой, если данные нужны?</legend>
+        <label><input type="radio" name="q2" value="0"> Кэш</label>
+        <label><input type="radio" name="q2" value="1"> Данные</label>
+        <label><input type="radio" name="q2" value="2"> Систему</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="2">
-      <legend>3. Which is NOT a reason a phone is dead after a flash?</legend>
-        <label><input type="radio" name="q3" value="0"> The file was for another model</label>
-        <label><input type="radio" name="q3" value="1"> The bootloader value was older than the phone&#39;s</label>
-        <label><input type="radio" name="q3" value="2"> The screen protector was on</label>
+      <legend>3. Что НЕ является причиной того, что телефон мёртв после прошивания?</legend>
+        <label><input type="radio" name="q3" value="0"> Файл был от другой модели</label>
+        <label><input type="radio" name="q3" value="1"> Значение загрузчика было старше телефонного</label>
+        <label><input type="radio" name="q3" value="2"> Была наклеена защитная плёнка</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. No IMEI after a flash. What do you do?</legend>
-        <label><input type="radio" name="q4" value="0"> Flash again three times</label>
-        <label><input type="radio" name="q4" value="1"> Stop flashing: the modem file or the EFS partition is the problem</label>
-        <label><input type="radio" name="q4" value="2"> Change the battery</label>
+      <legend>4. Нет IMEI после прошивания. Что делать?</legend>
+        <label><input type="radio" name="q4" value="0"> Прошить ещё три раза</label>
+        <label><input type="radio" name="q4" value="1"> Остановить прошивание: проблема в файле модема или разделе EFS</label>
+        <label><input type="radio" name="q4" value="2"> Заменить батарею</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>5. A phone heats and drains with the screen off. What do you check before flashing?</legend>
-        <label><input type="radio" name="q5" value="0"> The charging current</label>
-        <label><input type="radio" name="q5" value="1"> The wallpaper</label>
-        <label><input type="radio" name="q5" value="2"> The app store account</label>
+      <legend>5. Телефон греется и разряжается с выключенным экраном. Что проверить до прошивания?</legend>
+        <label><input type="radio" name="q5" value="0"> Ток заряда</label>
+        <label><input type="radio" name="q5" value="1"> Обои</label>
+        <label><input type="radio" name="q5" value="2"> Аккаунт магазина</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Проверить ответы</button>
