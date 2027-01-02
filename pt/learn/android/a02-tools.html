@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Vídeo em árabe</span> &middot; Vídeo: <a href="https://www.youtube.com/watch?v=sqj4_AiCO6I" target="_blank" rel="noopener noreferrer">شرح انواع المعالجات للهاتف مع ادوات التفليش الاساسيه</a> &middot; 2 min</p>
   <h2>Os passos</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Odin is Samsung&#39;s flashing tool for Windows. It takes a firmware package in its four slots: BL for the bootloader, AP for the system, CP for the modem, CSC for the region and the wipe.</span></li>
-    <li><span class="k">2</span><span>fastboot is the Android-wide tool. It talks to the bootloader over USB and writes single partitions: boot, recovery, system. It needs an unlocked bootloader, and it does not read Samsung packages.</span></li>
-    <li><span class="k">3</span><span>A box is the third kind: a dedicated programmer for phones that no longer answer over USB, used at board level. Most repairs never need one.</span></li>
-    <li><span class="k">4</span><span>Before the phone, install the driver and check the cable. Half of the &quot;the tool does not see the phone&quot; cases are a charge-only cable or a driver that never installed.</span></li>
-    <li><span class="k">5</span><span>Use the tool version the file expects. A new Odin on an old package, or the reverse, is a common cause of a flash that stops halfway.</span></li>
+    <li><span class="k">1</span><span>O Odin é a ferramenta de flash da Samsung para Windows. Recebe o pacote de firmware em quatro ranhuras: BL para o carregador de arranque, AP para o sistema, CP para o modem, CSC para a região e a limpeza.</span></li>
+    <li><span class="k">2</span><span>O fastboot é a ferramenta de todo o Android. Fala com o carregador de arranque por USB e escreve partições soltas: boot, recovery, system. Precisa do carregador desbloqueado e não lê pacotes da Samsung.</span></li>
+    <li><span class="k">3</span><span>Uma box é o terceiro tipo: um programador dedicado para telemóveis que já não respondem por USB, ao nível da placa. Quase nenhuma reparação precisa de uma.</span></li>
+    <li><span class="k">4</span><span>Antes do telemóvel, instala o controlador e testa o cabo. Metade dos casos de «a ferramenta não vê o telemóvel» é um cabo só de carga ou um controlador que não ficou instalado.</span></li>
+    <li><span class="k">5</span><span>Usa a versão da ferramenta que o ficheiro espera. Um Odin novo sobre um pacote antigo, ou ao contrário, é uma causa comum de um flash que para a meio.</span></li>
   </ol>
   <h2>Cinco perguntas</h2>
   <form class="quiz" data-lesson="a02-tools">
     <fieldset data-a="0">
-      <legend>1. What are the four slots of an Odin firmware package?</legend>
+      <legend>1. Quais são as quatro ranhuras de um pacote de firmware para o Odin?</legend>
         <label><input type="radio" name="q1" value="0"> AP, BL, CP, CSC</label>
         <label><input type="radio" name="q1" value="1"> boot, system, data, cache</label>
-        <label><input type="radio" name="q1" value="2"> Odin has one slot</label>
+        <label><input type="radio" name="q1" value="2"> O Odin tem uma só ranhura</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which tool writes single partitions like boot and recovery over fastboot?</legend>
+      <legend>2. Que ferramenta escreve partições soltas como boot e recovery por fastboot?</legend>
         <label><input type="radio" name="q2" value="0"> Odin</label>
         <label><input type="radio" name="q2" value="1"> fastboot</label>
-        <label><input type="radio" name="q2" value="2"> A box</label>
+        <label><input type="radio" name="q2" value="2"> Uma box</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>3. When is a box needed?</legend>
-        <label><input type="radio" name="q3" value="0"> For every Samsung flash</label>
-        <label><input type="radio" name="q3" value="1"> When the phone no longer answers over USB, at board level</label>
-        <label><input type="radio" name="q3" value="2"> To read the build number</label>
+      <legend>3. Quando é precisa uma box?</legend>
+        <label><input type="radio" name="q3" value="0"> Em cada flash de Samsung</label>
+        <label><input type="radio" name="q3" value="1"> Quando o telemóvel já não responde por USB, ao nível da placa</label>
+        <label><input type="radio" name="q3" value="2"> Para ler o número de compilação</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>4. The tool does not see the phone. What do you check first?</legend>
-        <label><input type="radio" name="q4" value="0"> The cable and the driver</label>
-        <label><input type="radio" name="q4" value="1"> The IMEI</label>
-        <label><input type="radio" name="q4" value="2"> The screen brightness</label>
+      <legend>4. A ferramenta não vê o telemóvel. O que se verifica primeiro?</legend>
+        <label><input type="radio" name="q4" value="0"> O cabo e o controlador</label>
+        <label><input type="radio" name="q4" value="1"> O IMEI</label>
+        <label><input type="radio" name="q4" value="2"> O brilho do ecrã</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. Why does the tool version matter?</legend>
-        <label><input type="radio" name="q5" value="0"> It does not matter</label>
-        <label><input type="radio" name="q5" value="1"> A mismatched version is a common cause of a flash that stops halfway</label>
-        <label><input type="radio" name="q5" value="2"> Newer is always better</label>
+      <legend>5. Porque é que a versão da ferramenta importa?</legend>
+        <label><input type="radio" name="q5" value="0"> Não importa</label>
+        <label><input type="radio" name="q5" value="1"> Uma versão que não coincide é uma causa comum de um flash que para a meio</label>
+        <label><input type="radio" name="q5" value="2"> O mais recente é sempre melhor</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Corrigir as minhas respostas</button>

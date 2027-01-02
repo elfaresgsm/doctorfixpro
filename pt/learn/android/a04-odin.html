@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Vídeo em árabe</span> &middot; Vídeo: <a href="https://www.youtube.com/watch?v=5Lr99qp3BQQ" target="_blank" rel="noopener noreferrer">ROM and Flash File Update (6/12/2026) - Samsung, Xiaomi, Pixel</a> &middot; 3 min</p>
   <h2>Os passos</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Put the phone in download mode first: power off, then the key combination for that model (usually volume down plus power, then confirm). The screen that warns about a custom OS is the right screen.</span></li>
-    <li><span class="k">2</span><span>Open Odin, connect the cable, and wait for the ID:COM box to turn blue. If it does not, it is the cable, the port or the driver, not the firmware.</span></li>
-    <li><span class="k">3</span><span>Load the four files into BL, AP, CP and CSC. Use HOME_CSC when you must keep the user&#39;s data, CSC when you want a clean phone.</span></li>
-    <li><span class="k">4</span><span>Leave the two options that factory-reset and repartition alone unless you know why you need them. Then press Start and do not touch the cable until the phone reboots.</span></li>
-    <li><span class="k">5</span><span>PASS in green means the flash finished. A red FAIL with a message names the stage that stopped: a wrong model, a bootloader value, or a cable that dropped.</span></li>
+    <li><span class="k">1</span><span>Primeiro põe o telemóvel em modo de descarga: desliga-o e usa a combinação desse modelo (normalmente baixar volume com o botão de ligar, e confirmar). O ecrã que avisa de um sistema personalizado é o certo.</span></li>
+    <li><span class="k">2</span><span>Abre o Odin, liga o cabo e espera que a caixa ID:COM fique azul. Se não ficar, é o cabo, a porta ou o controlador, não o firmware.</span></li>
+    <li><span class="k">3</span><span>Carrega os quatro ficheiros em BL, AP, CP e CSC. Usa HOME_CSC quando tens de manter os dados do utilizador, CSC quando queres um telemóvel limpo.</span></li>
+    <li><span class="k">4</span><span>Não mexas nas duas opções de reposição e repartição a não ser que saibas porque precisas delas. Depois carrega em Start e não toques no cabo até o telemóvel arrancar.</span></li>
+    <li><span class="k">5</span><span>Um PASS verde significa que o flash terminou. Um FAIL vermelho com uma mensagem nomeia a etapa que parou: um modelo errado, um valor de carregador de arranque ou um cabo que se soltou.</span></li>
   </ol>
   <h2>Cinco perguntas</h2>
   <form class="quiz" data-lesson="a04-odin">
     <fieldset data-a="0">
-      <legend>1. What tells you Odin has seen the phone?</legend>
-        <label><input type="radio" name="q1" value="0"> The ID:COM box turns blue</label>
-        <label><input type="radio" name="q1" value="1"> The screen goes black</label>
-        <label><input type="radio" name="q1" value="2"> Windows plays a sound</label>
+      <legend>1. O que mostra que o Odin vê o telemóvel?</legend>
+        <label><input type="radio" name="q1" value="0"> A caixa ID:COM fica azul</label>
+        <label><input type="radio" name="q1" value="1"> O ecrã apaga-se</label>
+        <label><input type="radio" name="q1" value="2"> O Windows faz um som</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which file keeps the user&#39;s data?</legend>
+      <legend>2. Que ficheiro mantém os dados do utilizador?</legend>
         <label><input type="radio" name="q2" value="0"> CSC</label>
         <label><input type="radio" name="q2" value="1"> HOME_CSC</label>
         <label><input type="radio" name="q2" value="2"> AP</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>3. What does a green PASS mean?</legend>
-        <label><input type="radio" name="q3" value="0"> The flash finished</label>
-        <label><input type="radio" name="q3" value="1"> The phone is rooted</label>
-        <label><input type="radio" name="q3" value="2"> The data is backed up</label>
+      <legend>3. O que significa um PASS verde?</legend>
+        <label><input type="radio" name="q3" value="0"> O flash terminou</label>
+        <label><input type="radio" name="q3" value="1"> O telemóvel tem root</label>
+        <label><input type="radio" name="q3" value="2"> Os dados foram copiados</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. The flash fails with FAIL. What does the message tell you?</legend>
-        <label><input type="radio" name="q4" value="0"> Nothing useful</label>
-        <label><input type="radio" name="q4" value="1"> The stage that stopped: wrong model, bootloader value, or a dropped cable</label>
-        <label><input type="radio" name="q4" value="2"> The phone&#39;s price</label>
+      <legend>4. O flash falha com FAIL. O que diz a mensagem?</legend>
+        <label><input type="radio" name="q4" value="0"> Nada de útil</label>
+        <label><input type="radio" name="q4" value="1"> A etapa que parou: modelo errado, valor do carregador ou cabo solto</label>
+        <label><input type="radio" name="q4" value="2"> O preço do telemóvel</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. When do you unplug the cable?</legend>
-        <label><input type="radio" name="q5" value="0"> As soon as Start is pressed</label>
-        <label><input type="radio" name="q5" value="1"> After the phone reboots</label>
-        <label><input type="radio" name="q5" value="2"> When the screen turns off</label>
+      <legend>5. Quando se desliga o cabo?</legend>
+        <label><input type="radio" name="q5" value="0"> Assim que se carrega em Start</label>
+        <label><input type="radio" name="q5" value="1"> Depois de o telemóvel arrancar</label>
+        <label><input type="radio" name="q5" value="2"> Quando o ecrã apaga</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Corrigir as minhas respostas</button>
