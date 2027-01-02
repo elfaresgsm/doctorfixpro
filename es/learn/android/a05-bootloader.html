@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Vídeo en árabe</span> &middot; Vídeo: <a href="https://www.youtube.com/watch?v=7TpEzR-ZJyg" target="_blank" rel="noopener noreferrer">ROM and Flash File Update (5-12-2026) - Samsung, Xiaomi, Pixel</a> &middot; 3 min</p>
   <h2>Los pasos</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>The bootloader is the first program that runs. Locked, it only accepts the maker&#39;s signed images. Unlocked, it accepts anything, which is why every custom ROM starts here.</span></li>
-    <li><span class="k">2</span><span>Unlocking wipes the phone. It is not a setting you try; it is a decision you take after a backup.</span></li>
-    <li><span class="k">3</span><span>Some makers make you wait days between asking and unlocking, and some stop the warranty. Know which one you are on before you promise a customer anything.</span></li>
-    <li><span class="k">4</span><span>Download mode is Samsung&#39;s own flashing state; fastboot mode is the Android one. Both are entered from a powered-off phone with a key combination, not from a menu.</span></li>
-    <li><span class="k">5</span><span>Locking again is possible, but a locked bootloader with a custom system inside will not boot. Go back to stock before you relock.</span></li>
+    <li><span class="k">1</span><span>El cargador de arranque es el primer programa que se ejecuta. Bloqueado, solo acepta imágenes firmadas del fabricante. Desbloqueado, acepta cualquier cosa, y por eso toda ROM personalizada empieza aquí.</span></li>
+    <li><span class="k">2</span><span>Desbloquear borra el teléfono. No es un ajuste que se prueba; es una decisión que se toma después de una copia de seguridad.</span></li>
+    <li><span class="k">3</span><span>Algunos fabricantes hacen esperar días entre la petición y el desbloqueo, y otros anulan la garantía. Sabe en cuál estás antes de prometer nada a un cliente.</span></li>
+    <li><span class="k">4</span><span>El modo descarga es el estado de flasheo propio de Samsung; el modo fastboot es el de Android. A los dos se entra con el teléfono apagado y una combinación de teclas, no desde un menú.</span></li>
+    <li><span class="k">5</span><span>Volver a bloquear es posible, pero un cargador bloqueado con un sistema personalizado dentro no arranca. Vuelve al oficial antes de bloquear.</span></li>
   </ol>
   <h2>Cinco preguntas</h2>
   <form class="quiz" data-lesson="a05-bootloader">
     <fieldset data-a="1">
-      <legend>1. What does an unlocked bootloader accept?</legend>
-        <label><input type="radio" name="q1" value="0"> Only the maker&#39;s signed images</label>
-        <label><input type="radio" name="q1" value="1"> Unsigned images too, which is what custom ROMs need</label>
-        <label><input type="radio" name="q1" value="2"> Nothing</label>
+      <legend>1. ¿Qué acepta un cargador de arranque desbloqueado?</legend>
+        <label><input type="radio" name="q1" value="0"> Solo imágenes firmadas del fabricante</label>
+        <label><input type="radio" name="q1" value="1"> También imágenes sin firmar, que es lo que necesitan las ROM personalizadas</label>
+        <label><input type="radio" name="q1" value="2"> Nada</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>2. What happens to the user&#39;s data when the bootloader is unlocked?</legend>
-        <label><input type="radio" name="q2" value="0"> It is wiped</label>
-        <label><input type="radio" name="q2" value="1"> It is kept</label>
-        <label><input type="radio" name="q2" value="2"> It is encrypted</label>
+      <legend>2. ¿Qué pasa con los datos del usuario al desbloquear el cargador?</legend>
+        <label><input type="radio" name="q2" value="0"> Se borran</label>
+        <label><input type="radio" name="q2" value="1"> Se conservan</label>
+        <label><input type="radio" name="q2" value="2"> Se cifran</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>3. How do you enter download or fastboot mode?</legend>
-        <label><input type="radio" name="q3" value="0"> From the settings menu</label>
-        <label><input type="radio" name="q3" value="1"> From a powered-off phone with a key combination</label>
-        <label><input type="radio" name="q3" value="2"> From the charger</label>
+      <legend>3. ¿Cómo se entra en modo descarga o fastboot?</legend>
+        <label><input type="radio" name="q3" value="0"> Desde el menú de ajustes</label>
+        <label><input type="radio" name="q3" value="1"> Con el teléfono apagado y una combinación de teclas</label>
+        <label><input type="radio" name="q3" value="2"> Con el cargador conectado</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. Can you relock the bootloader with a custom system installed?</legend>
-        <label><input type="radio" name="q4" value="0"> Yes, and it boots normally</label>
-        <label><input type="radio" name="q4" value="1"> You can lock it, but it will not boot: go back to stock first</label>
-        <label><input type="radio" name="q4" value="2"> Locking is impossible</label>
+      <legend>4. ¿Se puede bloquear el cargador con un sistema personalizado instalado?</legend>
+        <label><input type="radio" name="q4" value="0"> Sí, y arranca normal</label>
+        <label><input type="radio" name="q4" value="1"> Se puede bloquear, pero no arrancará: vuelve al oficial primero</label>
+        <label><input type="radio" name="q4" value="2"> Bloquear es imposible</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>5. Why check the maker&#39;s unlocking policy before promising a customer?</legend>
-        <label><input type="radio" name="q5" value="0"> Because some make you wait days and some void the warranty</label>
-        <label><input type="radio" name="q5" value="1"> Because it changes the price of the phone</label>
-        <label><input type="radio" name="q5" value="2"> Because it changes the IMEI</label>
+      <legend>5. ¿Por qué comprobar la política de desbloqueo del fabricante antes de prometer a un cliente?</legend>
+        <label><input type="radio" name="q5" value="0"> Porque algunos hacen esperar días y otros anulan la garantía</label>
+        <label><input type="radio" name="q5" value="1"> Porque cambia el precio del teléfono</label>
+        <label><input type="radio" name="q5" value="2"> Porque cambia el IMEI</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Corregir mis respuestas</button>

@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Vídeo en árabe</span> &middot; Vídeo: <a href="https://www.youtube.com/watch?v=5Lr99qp3BQQ" target="_blank" rel="noopener noreferrer">ROM and Flash File Update (6/12/2026) - Samsung, Xiaomi, Pixel</a> &middot; 3 min</p>
   <h2>Los pasos</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Put the phone in download mode first: power off, then the key combination for that model (usually volume down plus power, then confirm). The screen that warns about a custom OS is the right screen.</span></li>
-    <li><span class="k">2</span><span>Open Odin, connect the cable, and wait for the ID:COM box to turn blue. If it does not, it is the cable, the port or the driver, not the firmware.</span></li>
-    <li><span class="k">3</span><span>Load the four files into BL, AP, CP and CSC. Use HOME_CSC when you must keep the user&#39;s data, CSC when you want a clean phone.</span></li>
-    <li><span class="k">4</span><span>Leave the two options that factory-reset and repartition alone unless you know why you need them. Then press Start and do not touch the cable until the phone reboots.</span></li>
-    <li><span class="k">5</span><span>PASS in green means the flash finished. A red FAIL with a message names the stage that stopped: a wrong model, a bootloader value, or a cable that dropped.</span></li>
+    <li><span class="k">1</span><span>Primero pon el teléfono en modo descarga: apágalo y usa la combinación de esa modelo (normalmente bajar volumen con encendido, y confirmar). La pantalla que avisa de un sistema personalizado es la correcta.</span></li>
+    <li><span class="k">2</span><span>Abre Odin, conecta el cable y espera a que la casilla ID:COM se ponga azul. Si no se pone, es el cable, el puerto o el controlador, no el firmware.</span></li>
+    <li><span class="k">3</span><span>Carga los cuatro archivos en BL, AP, CP y CSC. Usa HOME_CSC cuando debas conservar los datos del usuario, CSC cuando quieras un teléfono limpio.</span></li>
+    <li><span class="k">4</span><span>No toques las dos opciones de restablecer y reparticionar salvo que sepas por qué las necesitas. Después pulsa Start y no toques el cable hasta que el teléfono arranque.</span></li>
+    <li><span class="k">5</span><span>Un PASS en verde significa que el flasheo terminó. Un FAIL en rojo con un mensaje nombra la etapa que se paró: un modelo equivocado, un valor de cargador de arranque o un cable que se soltó.</span></li>
   </ol>
   <h2>Cinco preguntas</h2>
   <form class="quiz" data-lesson="a04-odin">
     <fieldset data-a="0">
-      <legend>1. What tells you Odin has seen the phone?</legend>
-        <label><input type="radio" name="q1" value="0"> The ID:COM box turns blue</label>
-        <label><input type="radio" name="q1" value="1"> The screen goes black</label>
-        <label><input type="radio" name="q1" value="2"> Windows plays a sound</label>
+      <legend>1. ¿Qué indica que Odin ve el teléfono?</legend>
+        <label><input type="radio" name="q1" value="0"> La casilla ID:COM se pone azul</label>
+        <label><input type="radio" name="q1" value="1"> La pantalla se apaga</label>
+        <label><input type="radio" name="q1" value="2"> Windows suena</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which file keeps the user&#39;s data?</legend>
+      <legend>2. ¿Qué archivo conserva los datos del usuario?</legend>
         <label><input type="radio" name="q2" value="0"> CSC</label>
         <label><input type="radio" name="q2" value="1"> HOME_CSC</label>
         <label><input type="radio" name="q2" value="2"> AP</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>3. What does a green PASS mean?</legend>
-        <label><input type="radio" name="q3" value="0"> The flash finished</label>
-        <label><input type="radio" name="q3" value="1"> The phone is rooted</label>
-        <label><input type="radio" name="q3" value="2"> The data is backed up</label>
+      <legend>3. ¿Qué significa un PASS en verde?</legend>
+        <label><input type="radio" name="q3" value="0"> El flasheo terminó</label>
+        <label><input type="radio" name="q3" value="1"> El teléfono tiene root</label>
+        <label><input type="radio" name="q3" value="2"> Los datos se copiaron</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. The flash fails with FAIL. What does the message tell you?</legend>
-        <label><input type="radio" name="q4" value="0"> Nothing useful</label>
-        <label><input type="radio" name="q4" value="1"> The stage that stopped: wrong model, bootloader value, or a dropped cable</label>
-        <label><input type="radio" name="q4" value="2"> The phone&#39;s price</label>
+      <legend>4. El flasheo falla con FAIL. ¿Qué dice el mensaje?</legend>
+        <label><input type="radio" name="q4" value="0"> Nada útil</label>
+        <label><input type="radio" name="q4" value="1"> La etapa que se paró: modelo equivocado, valor del cargador o cable suelto</label>
+        <label><input type="radio" name="q4" value="2"> El precio del teléfono</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. When do you unplug the cable?</legend>
-        <label><input type="radio" name="q5" value="0"> As soon as Start is pressed</label>
-        <label><input type="radio" name="q5" value="1"> After the phone reboots</label>
-        <label><input type="radio" name="q5" value="2"> When the screen turns off</label>
+      <legend>5. ¿Cuándo se desconecta el cable?</legend>
+        <label><input type="radio" name="q5" value="0"> En cuanto se pulsa Start</label>
+        <label><input type="radio" name="q5" value="1"> Después de que el teléfono arranque</label>
+        <label><input type="radio" name="q5" value="2"> Cuando la pantalla se apaga</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Corregir mis respuestas</button>
