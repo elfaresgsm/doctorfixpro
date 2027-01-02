@@ -342,26 +342,27 @@ a.pg:hover{border-color:var(--accent-line)}
   var L = { score: "You answered {right} of {total} correctly.", passMsg: "That is a pass. Your certificate is ready.",
             failMsg: "That is below the pass mark of {pass}. Read the lessons you missed and try again; nothing is lost.", down: "The exam service could not be reached, so the exam cannot be taken right now. Nothing has been submitted.",
             incomplete: "Answer all {total} questions before submitting.", sending: "Sending your answers...",
-            scored: "The server scored {right} of {total}." };
+            scored: "The server scored {right} of {total}.", waiting: "One moment, starting the exam..." };
   var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
   var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
 
+  var startPromise = null;
   function startExam() {
     scoreEl.textContent = "";
-    fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
+    startPromise = fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
                    body: JSON.stringify({ course: slug }) })
       .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
       .then(function (res) {
         if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
         token = res.body.token; ready = true;
       })
-      .catch(function () { ready = false; verdictEl.textContent = L.down; });
+      .catch(function () { ready = false; });
+    return startPromise;
   }
   startExam();
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    if (!ready) { verdictEl.textContent = L.down; return; }
     var sets = form.querySelectorAll("fieldset[data-q]");
     var answers = [], complete = true;
     sets.forEach(function (fs) {
@@ -372,6 +373,19 @@ a.pg:hover{border-color:var(--accent-line)}
     if (!complete) { verdictEl.textContent = L.incomplete.replace("{total}", total); return; }
     var name = (form.querySelector("#who").value || "").trim();
     if (!name) { form.querySelector("#who").focus(); return; }
+    if (!ready) {
+      // The token request may still be in flight: wait for it rather than
+      // telling the reader the service is down.
+      verdictEl.textContent = L.waiting;
+      Promise.resolve(startPromise || startExam()).then(function () {
+        if (!ready) { verdictEl.textContent = L.down; return; }
+        submitAnswers(answers, name);
+      });
+      return;
+    }
+    submitAnswers(answers, name);
+  });
+  function submitAnswers(answers, name) {
     verdictEl.textContent = L.sending;
     fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
@@ -396,7 +410,7 @@ a.pg:hover{border-color:var(--accent-line)}
         } catch (err) { /* private mode: the certificate still shows on the page */ }
       })
       .catch(function () { verdictEl.textContent = L.down; startExam(); });
-  });
+  }
   var printBtn = document.querySelector("#print");
   if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 })();
