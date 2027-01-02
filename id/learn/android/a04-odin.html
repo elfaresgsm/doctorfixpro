@@ -199,47 +199,47 @@ a.pg:hover{border-color:var(--accent-line)}
   <p class="meta"><span class="vlang">Video dalam Arab</span> &middot; Video: <a href="https://www.youtube.com/watch?v=5Lr99qp3BQQ" target="_blank" rel="noopener noreferrer">ROM and Flash File Update (6/12/2026) - Samsung, Xiaomi, Pixel</a> &middot; 3 mnt</p>
   <h2>Langkahnya</h2>
   <ol class="steps">
-    <li><span class="k">1</span><span>Put the phone in download mode first: power off, then the key combination for that model (usually volume down plus power, then confirm). The screen that warns about a custom OS is the right screen.</span></li>
-    <li><span class="k">2</span><span>Open Odin, connect the cable, and wait for the ID:COM box to turn blue. If it does not, it is the cable, the port or the driver, not the firmware.</span></li>
-    <li><span class="k">3</span><span>Load the four files into BL, AP, CP and CSC. Use HOME_CSC when you must keep the user&#39;s data, CSC when you want a clean phone.</span></li>
-    <li><span class="k">4</span><span>Leave the two options that factory-reset and repartition alone unless you know why you need them. Then press Start and do not touch the cable until the phone reboots.</span></li>
-    <li><span class="k">5</span><span>PASS in green means the flash finished. A red FAIL with a message names the stage that stopped: a wrong model, a bootloader value, or a cable that dropped.</span></li>
+    <li><span class="k">1</span><span>Pertama masukkan ponsel ke mode unduh: matikan, lalu kombinasi tombol model itu (biasanya volume turun dengan daya, lalu konfirmasi). Layar yang memperingatkan sistem kustom adalah layar yang benar.</span></li>
+    <li><span class="k">2</span><span>Buka Odin, sambungkan kabel, dan tunggu kotak ID:COM menjadi biru. Kalau tidak, itu kabel, port atau driver, bukan firmware.</span></li>
+    <li><span class="k">3</span><span>Muat empat berkas ke BL, AP, CP dan CSC. Pakai HOME_CSC saat data pengguna harus dipertahankan, CSC saat ingin ponsel bersih.</span></li>
+    <li><span class="k">4</span><span>Jangan sentuh dua opsi reset dan repartisi kecuali kamu tahu kenapa memerlukannya. Lalu tekan Start dan jangan sentuh kabel sampai ponsel menyala.</span></li>
+    <li><span class="k">5</span><span>PASS hijau berarti flashing selesai. FAIL merah dengan pesan menyebut tahap yang berhenti: model salah, nilai bootloader, atau kabel yang lepas.</span></li>
   </ol>
   <h2>Lima pertanyaan</h2>
   <form class="quiz" data-lesson="a04-odin">
     <fieldset data-a="0">
-      <legend>1. What tells you Odin has seen the phone?</legend>
-        <label><input type="radio" name="q1" value="0"> The ID:COM box turns blue</label>
-        <label><input type="radio" name="q1" value="1"> The screen goes black</label>
-        <label><input type="radio" name="q1" value="2"> Windows plays a sound</label>
+      <legend>1. Apa yang menunjukkan Odin melihat ponsel?</legend>
+        <label><input type="radio" name="q1" value="0"> Kotak ID:COM menjadi biru</label>
+        <label><input type="radio" name="q1" value="1"> Layar menjadi gelap</label>
+        <label><input type="radio" name="q1" value="2"> Windows berbunyi</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>2. Which file keeps the user&#39;s data?</legend>
+      <legend>2. Berkas mana yang mempertahankan data pengguna?</legend>
         <label><input type="radio" name="q2" value="0"> CSC</label>
         <label><input type="radio" name="q2" value="1"> HOME_CSC</label>
         <label><input type="radio" name="q2" value="2"> AP</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="0">
-      <legend>3. What does a green PASS mean?</legend>
-        <label><input type="radio" name="q3" value="0"> The flash finished</label>
-        <label><input type="radio" name="q3" value="1"> The phone is rooted</label>
-        <label><input type="radio" name="q3" value="2"> The data is backed up</label>
+      <legend>3. Apa arti PASS hijau?</legend>
+        <label><input type="radio" name="q3" value="0"> Flashing selesai</label>
+        <label><input type="radio" name="q3" value="1"> Ponsel sudah di-root</label>
+        <label><input type="radio" name="q3" value="2"> Data sudah dicadangkan</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>4. The flash fails with FAIL. What does the message tell you?</legend>
-        <label><input type="radio" name="q4" value="0"> Nothing useful</label>
-        <label><input type="radio" name="q4" value="1"> The stage that stopped: wrong model, bootloader value, or a dropped cable</label>
-        <label><input type="radio" name="q4" value="2"> The phone&#39;s price</label>
+      <legend>4. Flashing gagal dengan FAIL. Apa kata pesannya?</legend>
+        <label><input type="radio" name="q4" value="0"> Tidak ada yang berguna</label>
+        <label><input type="radio" name="q4" value="1"> Tahap yang berhenti: model salah, nilai bootloader atau kabel lepas</label>
+        <label><input type="radio" name="q4" value="2"> Harga ponsel</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <fieldset data-a="1">
-      <legend>5. When do you unplug the cable?</legend>
-        <label><input type="radio" name="q5" value="0"> As soon as Start is pressed</label>
-        <label><input type="radio" name="q5" value="1"> After the phone reboots</label>
-        <label><input type="radio" name="q5" value="2"> When the screen turns off</label>
+      <legend>5. Kapan kabel dicabut?</legend>
+        <label><input type="radio" name="q5" value="0"> Begitu Start ditekan</label>
+        <label><input type="radio" name="q5" value="1"> Setelah ponsel menyala</label>
+        <label><input type="radio" name="q5" value="2"> Saat layar mati</label>
       <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Periksa jawaban saya</button>
