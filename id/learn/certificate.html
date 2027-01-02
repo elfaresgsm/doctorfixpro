@@ -189,12 +189,8 @@ a.pg:hover{border-color:var(--accent-line)}
 .verify dd{margin:0;font-weight:700}
 @media print{.paper{border:2px solid #2fb6cc}nav,footer,.no-print{display:none!important}}
 </style>
-  <div class="cert" data-course="phone-repair-from-zero" data-title="Servis ponsel dari nol">
+  <div class="cert" data-course="phone-repair-from-zero">
     <p class="need" hidden>Sertifikat butuh lulus ujian akhir dulu. <a href="../../learn/exam.html">Ujian akhir</a></p>
-    <div class="field no-print"><label for="who">Namamu</label>
-      <input id="who" type="text" autocomplete="name" maxlength="60">
-      <p><button type="button" id="make">Buat sertifikat saya</button></p>
-    </div>
     <div class="paper" id="paper" hidden>
       <p class="k">Sertifikat penyelesaian</p>
       <h2>Servis ponsel dari nol</h2>
@@ -207,7 +203,7 @@ a.pg:hover{border-color:var(--accent-line)}
       <p class="status wait" id="c-status"></p>
       <p class="honest">Sertifikat ini menyatakan bahwa pemegangnya menyelesaikan kursus dan lulus ujian akhir. Ini tidak berarti ujiannya diawasi.</p>
       <p class="no-print"><button type="button" id="print">Cetak atau simpan PDF</button>
-      <a href="../../learn/verify.html">Periksa nomor ini</a></p>
+        <a href="../../learn/verify.html">Periksa nomor ini</a></p>
     </div>
   </div>
 <script>
@@ -215,58 +211,26 @@ a.pg:hover{border-color:var(--accent-line)}
   var box = document.querySelector(".cert");
   if (!box) return;
   var slug = box.dataset.course;
-  var examKey = "dfp.exam." + slug;
-  var exam = null;
-  try { exam = JSON.parse(localStorage.getItem(examKey) || "null"); } catch (e) {}
+  var record = null;
+  try { record = JSON.parse(localStorage.getItem("dfp.cert." + slug) || "null"); } catch (e) {}
   var need = box.querySelector(".need");
-  var form = box.querySelector(".field");
-  if (!exam || !exam.passed) {
-    if (need) need.hidden = false;
-    if (form) form.hidden = true;
-    return;
-  }
-  var who = box.querySelector("#who");
-  var make = box.querySelector("#make");
+  if (!record || !record.number) { if (need) need.hidden = false; return; }
   var paper = box.querySelector("#paper");
   var status = box.querySelector("#c-status");
-  var MSG = { asking: "Meminta nomor ke server...", registered: "Nomor ini ada di daftar. Siapa saja bisa memeriksanya di halaman verifikasi.",
-              refused: "Layanan sertifikat tidak menerbitkan nomor. Tidak ada yang diterbitkan." };
-  var ENDPOINT = "https://doctorfix-notify.vercel.app/api/certificate";
-  make.addEventListener("click", function () {
-    var name = (who.value || "").trim();
-    if (!name) { who.focus(); return; }
-    status.className = "status wait";
-    status.textContent = MSG.asking;
-    make.disabled = true;
-    fetch(ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name: name, course: slug, score: exam.best, total: exam.total })
+  var MSG = { registered: "Nomor ini ada di daftar. Siapa saja bisa memeriksanya di halaman verifikasi.",
+              notfound: "Nomor ini tidak ada di daftar.",
+              unavailable: "Layanan verifikasi tidak bisa dihubungi, jadi belum ada yang bisa dipastikan sekarang. Coba lagi sebentar lagi." };
+  box.querySelector("#c-who").textContent = record.name || "";
+  box.querySelector("#c-date").textContent = record.issued || "";
+  box.querySelector("#c-num").textContent = record.number;
+  paper.hidden = false;
+  fetch("https://doctorfix-notify.vercel.app/api/certificate" + "?number=" + encodeURIComponent(record.number), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (j && j.found) { status.className = "status ok"; status.textContent = MSG.registered; }
+      else { status.className = "status wait"; status.textContent = MSG.notfound; }
     })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
-      .then(function (res) {
-        make.disabled = false;
-        if (!res.ok || !res.body || !res.body.number) {
-          status.className = "status wait";
-          status.textContent = MSG.refused + (res.body && res.body.error ? " (" + res.body.error + ")" : "");
-          return;
-        }
-        var num = res.body.number;
-        box.querySelector("#c-who").textContent = name;
-        box.querySelector("#c-date").textContent = res.body.issued || new Date().toISOString().slice(0, 10);
-        box.querySelector("#c-num").textContent = num;
-        paper.hidden = false;
-        form.hidden = true;
-        status.className = "status ok";
-        status.textContent = MSG.registered;
-        try { localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: num, name: name, course: slug, issued: res.body.issued, score: exam.best + "/" + exam.total })); } catch (e) {}
-      })
-      .catch(function () {
-        make.disabled = false;
-        status.className = "status wait";
-        status.textContent = MSG.refused;
-      });
-  });
+    .catch(function () { status.className = "status wait"; status.textContent = MSG.unavailable; });
   box.querySelector("#print").addEventListener("click", function () { window.print(); });
 })();
 </script>
@@ -326,7 +290,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </div>
   <div class="wrap foot-legal">
     <p><ul class="sections"><li><a href="../../id/flash.html">Flash &amp; ROM</a></li><li><a href="../../id/roms/index.html">Keluarga ROM</a></li><li><a href="../../id/firmware/index.html">Firmware resmi</a></li><li><a href="../../id/tools/index.html">Alat</a></li><li><a href="../../id/check/index.html">Cek pembaruan</a></li><li><a href="../../id/compare.html">Bandingkan</a></li><li><a href="../../id/errors.html">Kode error</a></li><li><a href="../../id/learn/index.html">Learn</a></li></ul></p>
-    <p>Dibuat 2027-01-01 dari baris indeks itu sendiri. <a href="../../id/index.html">Kembali ke indeks lengkap</a>.</p>
+    <p>Dibuat 2027-01-02 dari baris indeks itu sendiri. <a href="../../id/index.html">Kembali ke indeks lengkap</a>.</p>
     <p class="foot-risk">Flash dengan risiko Anda sendiri. Cadangkan data dulu.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Tautan rusak? Beri tahu kami di grup</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>

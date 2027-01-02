@@ -189,186 +189,214 @@ a.pg:hover{border-color:var(--accent-line)}
 .verify dd{margin:0;font-weight:700}
 @media print{.paper{border:2px solid #2fb6cc}nav,footer,.no-print{display:none!important}}
 </style>
-  <form class="exam" data-course="phone-repair-from-zero" data-pass="16">
-    <fieldset data-a="1">
+  <form class="exam" data-course="phone-repair-from-zero" data-total="20">
+    <div class="field"><label for="who">اسمك زي ما تحب يظهر على الشهادة بالظبط</label>
+      <input id="who" type="text" autocomplete="name" maxlength="60"></div>
+    <fieldset data-q="1">
       <legend>1. تعمل إيه قبل ما تقيس أي حاجة؟</legend>
         <label><input type="radio" name="q1" value="0"> أفتح الجهاز على طول</label>
         <label><input type="radio" name="q1" value="1"> أتأكد إن الأفوميتر بيصفّر على البزر</label>
         <label><input type="radio" name="q1" value="2"> أشيل البطارية وألحم</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="2">
       <legend>2. في وضع الفولت، الطرف الأسود بيتحط فين؟</legend>
         <label><input type="radio" name="q2" value="0"> على أرضي البوردة</label>
         <label><input type="radio" name="q2" value="1"> على أي مكون</label>
         <label><input type="radio" name="q2" value="2"> على الشاحن</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="3">
       <legend>3. عطل مفيش له حل منشور. تبحث بإيه؟</legend>
         <label><input type="radio" name="q3" value="0"> اسم الموبايل التجاري</label>
         <label><input type="radio" name="q3" value="1"> سعر الموبايل</label>
         <label><input type="radio" name="q3" value="2"> رقم البوردة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="4">
       <legend>4. تعمل إيه قبل اللحام؟</legend>
         <label><input type="radio" name="q4" value="0"> أسخّن البوردة</label>
         <label><input type="radio" name="q4" value="1"> أقرا المسار وأشوف النقطة رايحة فين</label>
         <label><input type="radio" name="q4" value="2"> أشيل الآيسي</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="5">
       <legend>5. تبدأ منين في عطل الشحن؟</legend>
         <label><input type="radio" name="q5" value="0"> شاحن وكابل متأكد منهم</label>
         <label><input type="radio" name="q5" value="1"> آيسي الشحن</label>
         <label><input type="radio" name="q5" value="2"> البطارية</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="6">
       <legend>6. ٥ فولت واصلين والسوكت سليم. العطل فين؟</legend>
         <label><input type="radio" name="q6" value="0"> في الشاحن</label>
         <label><input type="radio" name="q6" value="1"> في الكابل</label>
         <label><input type="radio" name="q6" value="2"> جوه البوردة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="7">
       <legend>7. تفصل إيه قبل فليكس الشاشة؟</legend>
         <label><input type="radio" name="q7" value="0"> البطارية</label>
         <label><input type="radio" name="q7" value="1"> الكاميرا</label>
         <label><input type="radio" name="q7" value="2"> السماعة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="8">
       <legend>8. إيه اللي مينفعش تستخدمه في فتح الزجاج؟</legend>
         <label><input type="radio" name="q8" value="0"> كارت بلاستيك</label>
         <label><input type="radio" name="q8" value="1"> الحديد</label>
         <label><input type="radio" name="q8" value="2"> كوب شفط</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="9">
       <legend>9. جهاز ميت مش بيسحب تيار. ده بيستبعد إيه؟</legend>
         <label><input type="radio" name="q9" value="0"> بطارية ميتة</label>
         <label><input type="radio" name="q9" value="1"> سوكت مكسور</label>
         <label><input type="radio" name="q9" value="2"> مشكلة سوفت وير</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="10">
       <legend>10. الجهاز دخل وضع الداونلود. ده معناه إيه؟</legend>
         <label><input type="radio" name="q10" value="0"> البطارية ميتة</label>
         <label><input type="radio" name="q10" value="1"> الجهاز حيّ وممكن ياخد فيرموير</label>
         <label><input type="radio" name="q10" value="2"> الشاشة مكسورة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="11">
       <legend>11. تفحص إيه قبل ما تفتح الجهاز؟</legend>
         <label><input type="radio" name="q11" value="0"> جوه السوكت بكشاف</label>
         <label><input type="radio" name="q11" value="1"> الكاميرا</label>
         <label><input type="radio" name="q11" value="2"> حالة البطارية</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="12">
       <legend>12. بعد لحام السوكت، تفحص إيه قبل التشغيل؟</legend>
         <label><input type="radio" name="q12" value="0"> واقي الشاشة</label>
         <label><input type="radio" name="q12" value="1"> درج الشريحة</label>
         <label><input type="radio" name="q12" value="2"> كل طرف تحت الميكروسكوب للتأكد من عدم وجود قصر</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="13">
       <legend>13. إيه اللي لازم يطابق قبل الفلاش؟</legend>
         <label><input type="radio" name="q13" value="0"> خلفية الشاشة</label>
         <label><input type="radio" name="q13" value="1"> كود الموديل والمنطقة</label>
         <label><input type="radio" name="q13" value="2"> السعر</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="14">
       <legend>14. الفلاش وقف في النص. تعمل إيه الأول؟</legend>
         <label><input type="radio" name="q14" value="0"> أعيد نفس الملف بنفس الكابل</label>
         <label><input type="radio" name="q14" value="1"> أجرّب فيرموير موديل تاني</label>
         <label><input type="radio" name="q14" value="2"> أغيّر البوردة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="15">
       <legend>15. بتاخد إيه قبل شغل FRP؟</legend>
         <label><input type="radio" name="q15" value="0"> السعر مقدمًا</label>
         <label><input type="radio" name="q15" value="1"> مفيش حاجة</label>
         <label><input type="radio" name="q15" value="2"> إثبات إن الجهاز بتاع العميل</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="16">
       <legend>16. إيه اللي بيحدد طريقة FRP اللي لسه شغالة؟</legend>
         <label><input type="radio" name="q16" value="0"> الشاحن</label>
         <label><input type="radio" name="q16" value="1"> إصدار أندرويد وتاريخ تحديث الأمان</label>
         <label><input type="radio" name="q16" value="2"> خلفية الشاشة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="17">
       <legend>17. إزاي تقيس بوردة وإنت بتدور على قصر؟</legend>
         <label><input type="radio" name="q17" value="0"> فولت والجهاز شغال</label>
         <label><input type="radio" name="q17" value="1"> بزر والبطارية مركبة</label>
         <label><input type="radio" name="q17" value="2"> وضع الدايود والبوردة مش موصولة والطرف الأحمر على الأرضي</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="18">
       <legend>18. مكثف بيقرا صفر على الناحيتين. يبقى إيه؟</legend>
         <label><input type="radio" name="q18" value="0"> قصر</label>
         <label><input type="radio" name="q18" value="1"> مكثف سليم</label>
         <label><input type="radio" name="q18" value="2"> مقاومة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="19">
       <legend>19. بتجرّب إيه الأول؟</legend>
         <label><input type="radio" name="q19" value="0"> البوردة</label>
         <label><input type="radio" name="q19" value="1"> الرخيص: الشاحن والكابل والبطارية والسوكت</label>
         <label><input type="radio" name="q19" value="2"> الآيسيهات</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="20">
       <legend>20. بعد كل تغيير بتعمل إيه؟</legend>
         <label><input type="radio" name="q20" value="0"> أنتقل لجهاز تاني</label>
         <label><input type="radio" name="q20" value="1"> أحصّل من العميل</label>
         <label><input type="radio" name="q20" value="2"> أجرّب بنفس الطريقة زي الأول وأكتب النتيجة</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">صحّح إجاباتي</button>
     <p class="score" role="status"></p>
     <p class="verdict"></p>
-    <a class="cta" href="../../learn/certificate.html" hidden>استلم شهادتي &rarr;</a>
   </form>
+  <div class="paper" id="paper" hidden>
+    <p class="k">شهادة إتمام</p>
+    <h2>صيانة الموبايل من الصفر</h2>
+    <dl>
+      <dt>صاحب الشهادة</dt><dd id="c-who"></dd>
+      <dt>الكورس</dt><dd>صيانة الموبايل من الصفر</dd>
+      <dt>تاريخ الإصدار</dt><dd id="c-date"></dd>
+      <dt>رقم التحقق</dt><dd class="num" id="c-num"></dd>
+    </dl>
+    <p class="honest">الشهادة دي بتأكد إن صاحبها خلّص الكورس ونجح في الاختبار النهائي. مش معناها إن الاختبار كان تحت إشراف.</p>
+    <p class="no-print"><button type="button" id="print">اطبع أو احفظ PDF</button>
+      <a href="../../learn/verify.html">اتأكد من الرقم ده</a></p>
+  </div>
 <script>
 (function () {
   var form = document.querySelector("form.exam");
   if (!form) return;
-  var key = "dfp.exam." + form.dataset.course;
-  var pass = Number(form.dataset.pass || 16);
-  var L = { right: "صح", wrong: "مش دي",
-            score: "جاوبت {right} من {total} صح.", passMsg: "ده نجاح. شهادتك جاهزة.",
-            failMsg: "ده أقل من درجة النجاح {pass}. اقرا الدروس اللي غلطت فيها وجرّب تاني؛ مفيش حاجة ضاعت." };
+  var slug = form.dataset.course;
+  var total = Number(form.dataset.total || 20);
+  var token = "", ready = false;
+  var paper = document.querySelector("#paper");
+  var L = { score: "جاوبت {right} من {total} صح.", passMsg: "ده نجاح. شهادتك جاهزة.",
+            failMsg: "ده أقل من درجة النجاح {pass}. اقرا الدروس اللي غلطت فيها وجرّب تاني؛ مفيش حاجة ضاعت.", down: "مش قادرين نوصل لخدمة الاختبار، فمش ممكن تقدم الاختبار دلوقتي. مفيش حاجة اتبعتت.",
+            incomplete: "جاوب على {total} سؤال كلهم قبل ما تبعت.", sending: "بنسلّم إجاباتك...",
+            scored: "السيرفر حسبلك {right} من {total}." };
+  var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
+  var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
+
+  function startExam() {
+    scoreEl.textContent = "";
+    fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
+                   body: JSON.stringify({ course: slug }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
+        token = res.body.token; ready = true;
+      })
+      .catch(function () { ready = false; verdictEl.textContent = L.down; });
+  }
+  startExam();
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var sets = form.querySelectorAll("fieldset[data-a]");
-    var right = 0, total = sets.length, complete = true;
+    if (!ready) { verdictEl.textContent = L.down; return; }
+    var sets = form.querySelectorAll("fieldset[data-q]");
+    var answers = [], complete = true;
     sets.forEach(function (fs) {
       var chosen = fs.querySelector("input:checked");
-      var mark = fs.querySelector(".mark");
-      fs.classList.remove("ok", "no");
-      if (!chosen) { complete = false; mark.textContent = ""; return; }
-      var ok = chosen.value === fs.dataset.a;
-      if (ok) right++;
-      fs.classList.add(ok ? "ok" : "no");
-      mark.textContent = ok ? L.right : L.wrong;
+      if (!chosen) complete = false;
+      answers.push(chosen ? Number(chosen.value) : -1);
     });
-    if (!complete) { form.querySelector(".score").textContent = ""; return; }
-    var passed = right >= pass;
-    form.querySelector(".score").textContent = L.score.replace("{right}", right).replace("{total}", total);
-    form.querySelector(".verdict").textContent = passed ? L.passMsg : L.failMsg.replace("{pass}", pass);
-    form.querySelector(".cta").hidden = !passed;
-    try {
-      var prev = JSON.parse(localStorage.getItem(key) || "null");
-      var best = prev && prev.best ? Math.max(prev.best, right) : right;
-      localStorage.setItem(key, JSON.stringify({ score: right, total: total, best: best, passed: passed || (prev && prev.passed) || false, at: new Date().toISOString() }));
-    } catch (err) { /* private mode: the result still shows on the page */ }
+    if (!complete) { verdictEl.textContent = L.incomplete.replace("{total}", total); return; }
+    var name = (form.querySelector("#who").value || "").trim();
+    if (!name) { form.querySelector("#who").focus(); return; }
+    verdictEl.textContent = L.sending;
+    fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || typeof res.body.score !== "number") {
+          verdictEl.textContent = L.down;
+          startExam();
+          return;
+        }
+        var b = res.body;
+        scoreEl.textContent = L.scored.replace("{right}", b.score).replace("{total}", b.total || total);
+        if (!b.passed) { verdictEl.textContent = L.failMsg.replace("{pass}", 16); return; }
+        verdictEl.textContent = L.passMsg;
+        document.querySelector("#c-who").textContent = name;
+        document.querySelector("#c-date").textContent = b.issued || new Date().toISOString().slice(0, 10);
+        document.querySelector("#c-num").textContent = b.number || "";
+        paper.hidden = false;
+        try {
+          localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: b.number, name: name, course: slug, issued: b.issued, score: b.score + "/" + (b.total || total) }));
+          localStorage.setItem("dfp.exam." + slug, JSON.stringify({ score: b.score, total: b.total || total, passed: true, at: new Date().toISOString() }));
+        } catch (err) { /* private mode: the certificate still shows on the page */ }
+      })
+      .catch(function () { verdictEl.textContent = L.down; startExam(); });
   });
+  var printBtn = document.querySelector("#print");
+  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 })();
 </script>
 </main>
@@ -427,7 +455,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </div>
   <div class="wrap foot-legal">
     <p><ul class="sections"><li><a href="../../ar/flash.html">فلاشات ورومات</a></li><li><a href="../../ar/roms/index.html">عائلات الرومات</a></li><li><a href="../../ar/firmware/index.html">فيرموير رسمي</a></li><li><a href="../../ar/tools/index.html">الأدوات</a></li><li><a href="../../ar/check/index.html">فحص التحديث</a></li><li><a href="../../ar/compare.html">مقارنة</a></li><li><a href="../../ar/errors.html">أكواد الأخطاء</a></li><li><a href="../../ar/learn/index.html">التعلّم</a></li></ul></p>
-    <p>اتولّدت في 2027-01-01 من صفوف الفهرس نفسها. <a href="../../ar/index.html">رجوع للفهرس الكامل</a>.</p>
+    <p>اتولّدت في 2027-01-02 من صفوف الفهرس نفسها. <a href="../../ar/index.html">رجوع للفهرس الكامل</a>.</p>
     <p class="foot-risk">الفلاش على مسؤوليتك. اعمل باك أب لبياناتك الأول.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">رابط مش شغال؟ قولنا في الجروب</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>

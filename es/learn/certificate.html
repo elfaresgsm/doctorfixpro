@@ -189,12 +189,8 @@ a.pg:hover{border-color:var(--accent-line)}
 .verify dd{margin:0;font-weight:700}
 @media print{.paper{border:2px solid #2fb6cc}nav,footer,.no-print{display:none!important}}
 </style>
-  <div class="cert" data-course="phone-repair-from-zero" data-title="Reparación de móviles desde cero">
+  <div class="cert" data-course="phone-repair-from-zero">
     <p class="need" hidden>El certificado necesita aprobar antes el examen final. <a href="../../learn/exam.html">El examen final</a></p>
-    <div class="field no-print"><label for="who">Tu nombre</label>
-      <input id="who" type="text" autocomplete="name" maxlength="60">
-      <p><button type="button" id="make">Crear mi certificado</button></p>
-    </div>
     <div class="paper" id="paper" hidden>
       <p class="k">Certificado de finalización</p>
       <h2>Reparación de móviles desde cero</h2>
@@ -207,7 +203,7 @@ a.pg:hover{border-color:var(--accent-line)}
       <p class="status wait" id="c-status"></p>
       <p class="honest">Este certificado confirma que el titular completó el curso y aprobó el examen final. No significa que el examen estuviera supervisado.</p>
       <p class="no-print"><button type="button" id="print">Imprimir o guardar en PDF</button>
-      <a href="../../learn/verify.html">Comprobar este número</a></p>
+        <a href="../../learn/verify.html">Comprobar este número</a></p>
     </div>
   </div>
 <script>
@@ -215,58 +211,26 @@ a.pg:hover{border-color:var(--accent-line)}
   var box = document.querySelector(".cert");
   if (!box) return;
   var slug = box.dataset.course;
-  var examKey = "dfp.exam." + slug;
-  var exam = null;
-  try { exam = JSON.parse(localStorage.getItem(examKey) || "null"); } catch (e) {}
+  var record = null;
+  try { record = JSON.parse(localStorage.getItem("dfp.cert." + slug) || "null"); } catch (e) {}
   var need = box.querySelector(".need");
-  var form = box.querySelector(".field");
-  if (!exam || !exam.passed) {
-    if (need) need.hidden = false;
-    if (form) form.hidden = true;
-    return;
-  }
-  var who = box.querySelector("#who");
-  var make = box.querySelector("#make");
+  if (!record || !record.number) { if (need) need.hidden = false; return; }
   var paper = box.querySelector("#paper");
   var status = box.querySelector("#c-status");
-  var MSG = { asking: "Pidiendo tu número al servidor...", registered: "Este número está en el registro. Cualquiera puede comprobarlo en la página de verificación.",
-              refused: "El servicio de certificados no ha emitido un número. No se ha emitido nada." };
-  var ENDPOINT = "https://doctorfix-notify.vercel.app/api/certificate";
-  make.addEventListener("click", function () {
-    var name = (who.value || "").trim();
-    if (!name) { who.focus(); return; }
-    status.className = "status wait";
-    status.textContent = MSG.asking;
-    make.disabled = true;
-    fetch(ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name: name, course: slug, score: exam.best, total: exam.total })
+  var MSG = { registered: "Este número está en el registro. Cualquiera puede comprobarlo en la página de verificación.",
+              notfound: "Este número no está en el registro.",
+              unavailable: "No se pudo contactar con el servicio de verificación, así que ahora mismo no se puede confirmar nada. Inténtalo en un momento." };
+  box.querySelector("#c-who").textContent = record.name || "";
+  box.querySelector("#c-date").textContent = record.issued || "";
+  box.querySelector("#c-num").textContent = record.number;
+  paper.hidden = false;
+  fetch("https://doctorfix-notify.vercel.app/api/certificate" + "?number=" + encodeURIComponent(record.number), { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (j) {
+      if (j && j.found) { status.className = "status ok"; status.textContent = MSG.registered; }
+      else { status.className = "status wait"; status.textContent = MSG.notfound; }
     })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
-      .then(function (res) {
-        make.disabled = false;
-        if (!res.ok || !res.body || !res.body.number) {
-          status.className = "status wait";
-          status.textContent = MSG.refused + (res.body && res.body.error ? " (" + res.body.error + ")" : "");
-          return;
-        }
-        var num = res.body.number;
-        box.querySelector("#c-who").textContent = name;
-        box.querySelector("#c-date").textContent = res.body.issued || new Date().toISOString().slice(0, 10);
-        box.querySelector("#c-num").textContent = num;
-        paper.hidden = false;
-        form.hidden = true;
-        status.className = "status ok";
-        status.textContent = MSG.registered;
-        try { localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: num, name: name, course: slug, issued: res.body.issued, score: exam.best + "/" + exam.total })); } catch (e) {}
-      })
-      .catch(function () {
-        make.disabled = false;
-        status.className = "status wait";
-        status.textContent = MSG.refused;
-      });
-  });
+    .catch(function () { status.className = "status wait"; status.textContent = MSG.unavailable; });
   box.querySelector("#print").addEventListener("click", function () { window.print(); });
 })();
 </script>
@@ -326,7 +290,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </div>
   <div class="wrap foot-legal">
     <p><ul class="sections"><li><a href="../../es/flash.html">Flasheo y ROMs</a></li><li><a href="../../es/roms/index.html">Familias de ROM</a></li><li><a href="../../es/firmware/index.html">Firmware oficial</a></li><li><a href="../../es/tools/index.html">Herramientas</a></li><li><a href="../../es/check/index.html">Comprobar actualizaciones</a></li><li><a href="../../es/compare.html">Comparar</a></li><li><a href="../../es/errors.html">Códigos de error</a></li><li><a href="../../es/learn/index.html">Learn</a></li></ul></p>
-    <p>Generado el 2027-01-01 a partir de las propias filas del índice. <a href="../../es/index.html">Volver al índice completo</a>.</p>
+    <p>Generado el 2027-01-02 a partir de las propias filas del índice. <a href="../../es/index.html">Volver al índice completo</a>.</p>
     <p class="foot-risk">Flashear es bajo tu responsabilidad. Haz una copia de seguridad primero.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">¿Enlace roto? Dínoslo en el grupo</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>

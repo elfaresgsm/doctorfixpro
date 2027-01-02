@@ -189,186 +189,214 @@ a.pg:hover{border-color:var(--accent-line)}
 .verify dd{margin:0;font-weight:700}
 @media print{.paper{border:2px solid #2fb6cc}nav,footer,.no-print{display:none!important}}
 </style>
-  <form class="exam" data-course="phone-repair-from-zero" data-pass="16">
-    <fieldset data-a="1">
+  <form class="exam" data-course="phone-repair-from-zero" data-total="20">
+    <div class="field"><label for="who">Your name, exactly as it should appear on the certificate</label>
+      <input id="who" type="text" autocomplete="name" maxlength="60"></div>
+    <fieldset data-q="1">
       <legend>1. What do you do before you measure anything?</legend>
         <label><input type="radio" name="q1" value="0"> Open the phone straight away</label>
         <label><input type="radio" name="q1" value="1"> Prove the meter beeps on continuity</label>
         <label><input type="radio" name="q1" value="2"> Pull the battery and solder</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="2">
       <legend>2. In DC volts, where does the black probe go?</legend>
         <label><input type="radio" name="q2" value="0"> On board ground</label>
         <label><input type="radio" name="q2" value="1"> On any component</label>
         <label><input type="radio" name="q2" value="2"> On the charger</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="3">
       <legend>3. A fault has no published solution. What do you search by?</legend>
         <label><input type="radio" name="q3" value="0"> The phone&#39;s marketing name</label>
         <label><input type="radio" name="q3" value="1"> The phone&#39;s price</label>
         <label><input type="radio" name="q3" value="2"> The board number</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="4">
       <legend>4. What do you do before soldering?</legend>
         <label><input type="radio" name="q4" value="0"> Heat the board</label>
         <label><input type="radio" name="q4" value="1"> Read the track and see where the point goes</label>
         <label><input type="radio" name="q4" value="2"> Remove the IC</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="5">
       <legend>5. Where do you start on a charging fault?</legend>
         <label><input type="radio" name="q5" value="0"> A charger and cable you trust</label>
         <label><input type="radio" name="q5" value="1"> The charging IC</label>
         <label><input type="radio" name="q5" value="2"> The battery</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="6">
       <legend>6. 5 V reach the socket and the socket is sound. Where is the fault?</legend>
         <label><input type="radio" name="q6" value="0"> In the charger</label>
         <label><input type="radio" name="q6" value="1"> In the cable</label>
         <label><input type="radio" name="q6" value="2"> On the board</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="7">
       <legend>7. What do you disconnect before the screen flex?</legend>
         <label><input type="radio" name="q7" value="0"> The battery</label>
         <label><input type="radio" name="q7" value="1"> The camera</label>
         <label><input type="radio" name="q7" value="2"> The speaker</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="8">
       <legend>8. What do you never use to lever the glass?</legend>
         <label><input type="radio" name="q8" value="0"> A plastic card</label>
         <label><input type="radio" name="q8" value="1"> Metal</label>
         <label><input type="radio" name="q8" value="2"> A suction cup</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="9">
       <legend>9. A dead phone draws no current. What does that rule out?</legend>
         <label><input type="radio" name="q9" value="0"> A dead battery</label>
         <label><input type="radio" name="q9" value="1"> A broken socket</label>
         <label><input type="radio" name="q9" value="2"> A software problem</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="10">
       <legend>10. Download mode comes up. What does that mean?</legend>
         <label><input type="radio" name="q10" value="0"> The battery is dead</label>
         <label><input type="radio" name="q10" value="1"> The phone is alive and can take firmware</label>
         <label><input type="radio" name="q10" value="2"> The screen is broken</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="11">
       <legend>11. What do you check before opening the phone?</legend>
         <label><input type="radio" name="q11" value="0"> The inside of the socket with a light</label>
         <label><input type="radio" name="q11" value="1"> The camera</label>
         <label><input type="radio" name="q11" value="2"> The battery health</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="12">
       <legend>12. After soldering a port, what do you check before powering up?</legend>
         <label><input type="radio" name="q12" value="0"> The screen protector</label>
         <label><input type="radio" name="q12" value="1"> The SIM tray</label>
         <label><input type="radio" name="q12" value="2"> Every pin for a bridge under the microscope</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="13">
       <legend>13. What has to match before a flash?</legend>
         <label><input type="radio" name="q13" value="0"> The wallpaper</label>
         <label><input type="radio" name="q13" value="1"> The model code and the region</label>
         <label><input type="radio" name="q13" value="2"> The price</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="14">
       <legend>14. The flash stops halfway. What do you do first?</legend>
         <label><input type="radio" name="q14" value="0"> Repeat the same file on the same cable</label>
         <label><input type="radio" name="q14" value="1"> Try another model&#39;s firmware</label>
         <label><input type="radio" name="q14" value="2"> Replace the board</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="15">
       <legend>15. What do you get before an FRP job?</legend>
         <label><input type="radio" name="q15" value="0"> The price up front</label>
         <label><input type="radio" name="q15" value="1"> Nothing</label>
         <label><input type="radio" name="q15" value="2"> Proof the phone is the customer&#39;s</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="16">
       <legend>16. What decides which FRP method still works?</legend>
         <label><input type="radio" name="q16" value="0"> The charger</label>
         <label><input type="radio" name="q16" value="1"> The Android version and the security patch date</label>
         <label><input type="radio" name="q16" value="2"> The wallpaper</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="17">
       <legend>17. How do you measure a board when hunting a short?</legend>
         <label><input type="radio" name="q17" value="0"> Volts with the phone on</label>
         <label><input type="radio" name="q17" value="1"> Continuity with the battery in</label>
         <label><input type="radio" name="q17" value="2"> Diode mode, board unpowered, red probe on ground</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="18">
       <legend>18. A capacitor reads zero on both sides. What is it?</legend>
         <label><input type="radio" name="q18" value="0"> A short</label>
         <label><input type="radio" name="q18" value="1"> A good capacitor</label>
         <label><input type="radio" name="q18" value="2"> A resistor</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="19">
       <legend>19. What do you test first?</legend>
         <label><input type="radio" name="q19" value="0"> The board</label>
         <label><input type="radio" name="q19" value="1"> The cheap things: charger, cable, battery, socket</label>
         <label><input type="radio" name="q19" value="2"> The ICs</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="20">
       <legend>20. After every change you...</legend>
         <label><input type="radio" name="q20" value="0"> Move to the next phone</label>
         <label><input type="radio" name="q20" value="1"> Charge the customer</label>
         <label><input type="radio" name="q20" value="2"> Test the same way as at the start and write the result</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Check my answers</button>
     <p class="score" role="status"></p>
     <p class="verdict"></p>
-    <a class="cta" href="../learn/certificate.html" hidden>Get my certificate &rarr;</a>
   </form>
+  <div class="paper" id="paper" hidden>
+    <p class="k">Certificate of completion</p>
+    <h2>Phone repair from zero</h2>
+    <dl>
+      <dt>Holder</dt><dd id="c-who"></dd>
+      <dt>Course</dt><dd>Phone repair from zero</dd>
+      <dt>Issued</dt><dd id="c-date"></dd>
+      <dt>Verification number</dt><dd class="num" id="c-num"></dd>
+    </dl>
+    <p class="honest">This certificate confirms that the holder completed the course and passed the final exam. It does not mean the exam was supervised.</p>
+    <p class="no-print"><button type="button" id="print">Print or save as PDF</button>
+      <a href="../learn/verify.html">Check this number</a></p>
+  </div>
 <script>
 (function () {
   var form = document.querySelector("form.exam");
   if (!form) return;
-  var key = "dfp.exam." + form.dataset.course;
-  var pass = Number(form.dataset.pass || 16);
-  var L = { right: "Correct", wrong: "Not this one",
-            score: "You answered {right} of {total} correctly.", passMsg: "That is a pass. Your certificate is ready.",
-            failMsg: "That is below the pass mark of {pass}. Read the lessons you missed and try again; nothing is lost." };
+  var slug = form.dataset.course;
+  var total = Number(form.dataset.total || 20);
+  var token = "", ready = false;
+  var paper = document.querySelector("#paper");
+  var L = { score: "You answered {right} of {total} correctly.", passMsg: "That is a pass. Your certificate is ready.",
+            failMsg: "That is below the pass mark of {pass}. Read the lessons you missed and try again; nothing is lost.", down: "The exam service could not be reached, so the exam cannot be taken right now. Nothing has been submitted.",
+            incomplete: "Answer all {total} questions before submitting.", sending: "Sending your answers...",
+            scored: "The server scored {right} of {total}." };
+  var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
+  var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
+
+  function startExam() {
+    scoreEl.textContent = "";
+    fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
+                   body: JSON.stringify({ course: slug }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
+        token = res.body.token; ready = true;
+      })
+      .catch(function () { ready = false; verdictEl.textContent = L.down; });
+  }
+  startExam();
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var sets = form.querySelectorAll("fieldset[data-a]");
-    var right = 0, total = sets.length, complete = true;
+    if (!ready) { verdictEl.textContent = L.down; return; }
+    var sets = form.querySelectorAll("fieldset[data-q]");
+    var answers = [], complete = true;
     sets.forEach(function (fs) {
       var chosen = fs.querySelector("input:checked");
-      var mark = fs.querySelector(".mark");
-      fs.classList.remove("ok", "no");
-      if (!chosen) { complete = false; mark.textContent = ""; return; }
-      var ok = chosen.value === fs.dataset.a;
-      if (ok) right++;
-      fs.classList.add(ok ? "ok" : "no");
-      mark.textContent = ok ? L.right : L.wrong;
+      if (!chosen) complete = false;
+      answers.push(chosen ? Number(chosen.value) : -1);
     });
-    if (!complete) { form.querySelector(".score").textContent = ""; return; }
-    var passed = right >= pass;
-    form.querySelector(".score").textContent = L.score.replace("{right}", right).replace("{total}", total);
-    form.querySelector(".verdict").textContent = passed ? L.passMsg : L.failMsg.replace("{pass}", pass);
-    form.querySelector(".cta").hidden = !passed;
-    try {
-      var prev = JSON.parse(localStorage.getItem(key) || "null");
-      var best = prev && prev.best ? Math.max(prev.best, right) : right;
-      localStorage.setItem(key, JSON.stringify({ score: right, total: total, best: best, passed: passed || (prev && prev.passed) || false, at: new Date().toISOString() }));
-    } catch (err) { /* private mode: the result still shows on the page */ }
+    if (!complete) { verdictEl.textContent = L.incomplete.replace("{total}", total); return; }
+    var name = (form.querySelector("#who").value || "").trim();
+    if (!name) { form.querySelector("#who").focus(); return; }
+    verdictEl.textContent = L.sending;
+    fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || typeof res.body.score !== "number") {
+          verdictEl.textContent = L.down;
+          startExam();
+          return;
+        }
+        var b = res.body;
+        scoreEl.textContent = L.scored.replace("{right}", b.score).replace("{total}", b.total || total);
+        if (!b.passed) { verdictEl.textContent = L.failMsg.replace("{pass}", 16); return; }
+        verdictEl.textContent = L.passMsg;
+        document.querySelector("#c-who").textContent = name;
+        document.querySelector("#c-date").textContent = b.issued || new Date().toISOString().slice(0, 10);
+        document.querySelector("#c-num").textContent = b.number || "";
+        paper.hidden = false;
+        try {
+          localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: b.number, name: name, course: slug, issued: b.issued, score: b.score + "/" + (b.total || total) }));
+          localStorage.setItem("dfp.exam." + slug, JSON.stringify({ score: b.score, total: b.total || total, passed: true, at: new Date().toISOString() }));
+        } catch (err) { /* private mode: the certificate still shows on the page */ }
+      })
+      .catch(function () { verdictEl.textContent = L.down; startExam(); });
   });
+  var printBtn = document.querySelector("#print");
+  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 })();
 </script>
 </main>
@@ -427,7 +455,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </div>
   <div class="wrap foot-legal">
     <p><ul class="sections"><li><a href="../flash.html">Flash &amp; ROMs</a></li><li><a href="../roms/index.html">ROM families</a></li><li><a href="../firmware/index.html">Stock firmware</a></li><li><a href="../tools/index.html">Tools</a></li><li><a href="../check/index.html">Update check</a></li><li><a href="../compare.html">Compare</a></li><li><a href="../errors.html">Error codes</a></li><li><a href="../learn/index.html">Learn</a></li></ul></p>
-    <p>Generated 2027-01-01 from the index's own rows. <a href="../index.html">Back to the full index</a>.</p>
+    <p>Generated 2027-01-02 from the index's own rows. <a href="../index.html">Back to the full index</a>.</p>
     <p class="foot-risk">Flashing is at your own risk. Back up your data first.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Broken link? Tell us in the group</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>

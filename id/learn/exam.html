@@ -189,186 +189,214 @@ a.pg:hover{border-color:var(--accent-line)}
 .verify dd{margin:0;font-weight:700}
 @media print{.paper{border:2px solid #2fb6cc}nav,footer,.no-print{display:none!important}}
 </style>
-  <form class="exam" data-course="phone-repair-from-zero" data-pass="16">
-    <fieldset data-a="1">
+  <form class="exam" data-course="phone-repair-from-zero" data-total="20">
+    <div class="field"><label for="who">Namamu, persis seperti yang harus muncul di sertifikat</label>
+      <input id="who" type="text" autocomplete="name" maxlength="60"></div>
+    <fieldset data-q="1">
       <legend>1. Apa yang dilakukan sebelum mengukur apa pun?</legend>
         <label><input type="radio" name="q1" value="0"> Langsung membuka ponsel</label>
         <label><input type="radio" name="q1" value="1"> Pastikan meter berbunyi pada kontinuitas</label>
         <label><input type="radio" name="q1" value="2"> Melepas baterai dan menyolder</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="2">
       <legend>2. Pada mode tegangan DC, probe hitam ke mana?</legend>
         <label><input type="radio" name="q2" value="0"> Di ground board</label>
         <label><input type="radio" name="q2" value="1"> Di komponen mana saja</label>
         <label><input type="radio" name="q2" value="2"> Di charger</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="3">
       <legend>3. Gangguan belum ada solusinya. Cari berdasarkan apa?</legend>
         <label><input type="radio" name="q3" value="0"> Nama komersial ponsel</label>
         <label><input type="radio" name="q3" value="1"> Harga ponsel</label>
         <label><input type="radio" name="q3" value="2"> Nomor board</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="4">
       <legend>4. Apa yang dilakukan sebelum menyolder?</legend>
         <label><input type="radio" name="q4" value="0"> Memanaskan board</label>
         <label><input type="radio" name="q4" value="1"> Membaca jalur dan melihat ke mana titiknya</label>
         <label><input type="radio" name="q4" value="2"> Melepas IC</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="5">
       <legend>5. Dari mana mulai pada gangguan pengisian?</legend>
         <label><input type="radio" name="q5" value="0"> Dari charger dan kabel yang dipercaya</label>
         <label><input type="radio" name="q5" value="1"> Dari IC pengisian</label>
         <label><input type="radio" name="q5" value="2"> Dari baterai</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="6">
       <legend>6. 5 V sampai ke soket dan soket sehat. Gangguannya di mana?</legend>
         <label><input type="radio" name="q6" value="0"> Di charger</label>
         <label><input type="radio" name="q6" value="1"> Di kabel</label>
         <label><input type="radio" name="q6" value="2"> Di board</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="7">
       <legend>7. Apa yang dilepas sebelum flex layar?</legend>
         <label><input type="radio" name="q7" value="0"> Baterai</label>
         <label><input type="radio" name="q7" value="1"> Kamera</label>
         <label><input type="radio" name="q7" value="2"> Speaker</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="8">
       <legend>8. Apa yang tidak boleh dipakai mencongkel kaca?</legend>
         <label><input type="radio" name="q8" value="0"> Kartu plastik</label>
         <label><input type="radio" name="q8" value="1"> Logam</label>
         <label><input type="radio" name="q8" value="2"> Suction cup</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="9">
       <legend>9. Ponsel mati tidak menarik arus. Itu menyingkirkan apa?</legend>
         <label><input type="radio" name="q9" value="0"> Baterai mati</label>
         <label><input type="radio" name="q9" value="1"> Soket rusak</label>
         <label><input type="radio" name="q9" value="2"> Masalah software</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="10">
       <legend>10. Mode download muncul. Artinya apa?</legend>
         <label><input type="radio" name="q10" value="0"> Baterainya mati</label>
         <label><input type="radio" name="q10" value="1"> Ponselnya hidup dan bisa menerima firmware</label>
         <label><input type="radio" name="q10" value="2"> Layarnya pecah</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="11">
       <legend>11. Apa yang diperiksa sebelum membuka ponsel?</legend>
         <label><input type="radio" name="q11" value="0"> Bagian dalam soket dengan lampu</label>
         <label><input type="radio" name="q11" value="1"> Kamera</label>
         <label><input type="radio" name="q11" value="2"> Kesehatan baterai</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="12">
       <legend>12. Setelah menyolder port, apa yang diperiksa sebelum dialiri listrik?</legend>
         <label><input type="radio" name="q12" value="0"> Pelindung layar</label>
         <label><input type="radio" name="q12" value="1"> Baki SIM</label>
         <label><input type="radio" name="q12" value="2"> Setiap pin dari kemungkinan jembatan di bawah mikroskop</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="13">
       <legend>13. Apa yang harus cocok sebelum flash?</legend>
         <label><input type="radio" name="q13" value="0"> Wallpaper</label>
         <label><input type="radio" name="q13" value="1"> Kode model dan wilayah</label>
         <label><input type="radio" name="q13" value="2"> Harga</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="14">
       <legend>14. Flash berhenti di tengah. Apa yang dilakukan dulu?</legend>
         <label><input type="radio" name="q14" value="0"> Mengulang berkas yang sama dengan kabel yang sama</label>
         <label><input type="radio" name="q14" value="1"> Mencoba firmware model lain</label>
         <label><input type="radio" name="q14" value="2"> Mengganti board</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="15">
       <legend>15. Apa yang diminta sebelum kerja FRP?</legend>
         <label><input type="radio" name="q15" value="0"> Harga di muka</label>
         <label><input type="radio" name="q15" value="1"> Tidak ada</label>
         <label><input type="radio" name="q15" value="2"> Bukti ponsel itu milik pelanggan</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="16">
       <legend>16. Apa yang menentukan metode FRP masih jalan?</legend>
         <label><input type="radio" name="q16" value="0"> Charger</label>
         <label><input type="radio" name="q16" value="1"> Versi Android dan tanggal patch keamanan</label>
         <label><input type="radio" name="q16" value="2"> Wallpaper</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="17">
       <legend>17. Bagaimana mengukur board saat mencari korsleting?</legend>
         <label><input type="radio" name="q17" value="0"> Volt dengan ponsel menyala</label>
         <label><input type="radio" name="q17" value="1"> Kontinuitas dengan baterai terpasang</label>
         <label><input type="radio" name="q17" value="2"> Mode dioda, board tanpa daya, probe merah di ground</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="0">
+    <fieldset data-q="18">
       <legend>18. Kapasitor terbaca nol di kedua sisi. Itu apa?</legend>
         <label><input type="radio" name="q18" value="0"> Korsleting</label>
         <label><input type="radio" name="q18" value="1"> Kapasitor bagus</label>
         <label><input type="radio" name="q18" value="2"> Resistor</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="1">
+    <fieldset data-q="19">
       <legend>19. Apa yang diuji pertama?</legend>
         <label><input type="radio" name="q19" value="0"> Board</label>
         <label><input type="radio" name="q19" value="1"> Yang murah: charger, kabel, baterai, soket</label>
         <label><input type="radio" name="q19" value="2"> IC</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
-    <fieldset data-a="2">
+    <fieldset data-q="20">
       <legend>20. Setelah setiap perubahan...</legend>
         <label><input type="radio" name="q20" value="0"> Pindah ke ponsel berikutnya</label>
         <label><input type="radio" name="q20" value="1"> Menagih pelanggan</label>
         <label><input type="radio" name="q20" value="2"> Menguji dengan cara yang sama seperti awal dan mencatat hasilnya</label>
-      <p class="mark" aria-live="polite"></p>
     </fieldset>
     <button type="submit">Periksa jawaban saya</button>
     <p class="score" role="status"></p>
     <p class="verdict"></p>
-    <a class="cta" href="../../learn/certificate.html" hidden>Ambil sertifikat saya &rarr;</a>
   </form>
+  <div class="paper" id="paper" hidden>
+    <p class="k">Sertifikat penyelesaian</p>
+    <h2>Servis ponsel dari nol</h2>
+    <dl>
+      <dt>Pemegang</dt><dd id="c-who"></dd>
+      <dt>Kursus</dt><dd>Servis ponsel dari nol</dd>
+      <dt>Diterbitkan</dt><dd id="c-date"></dd>
+      <dt>Nomor verifikasi</dt><dd class="num" id="c-num"></dd>
+    </dl>
+    <p class="honest">Sertifikat ini menyatakan bahwa pemegangnya menyelesaikan kursus dan lulus ujian akhir. Ini tidak berarti ujiannya diawasi.</p>
+    <p class="no-print"><button type="button" id="print">Cetak atau simpan PDF</button>
+      <a href="../../learn/verify.html">Periksa nomor ini</a></p>
+  </div>
 <script>
 (function () {
   var form = document.querySelector("form.exam");
   if (!form) return;
-  var key = "dfp.exam." + form.dataset.course;
-  var pass = Number(form.dataset.pass || 16);
-  var L = { right: "Benar", wrong: "Bukan ini",
-            score: "Kamu menjawab {right} dari {total} dengan benar.", passMsg: "Lulus. Sertifikatmu siap.",
-            failMsg: "Masih di bawah {pass} yang dibutuhkan. Baca ulang pelajaran yang salah dan coba lagi." };
+  var slug = form.dataset.course;
+  var total = Number(form.dataset.total || 20);
+  var token = "", ready = false;
+  var paper = document.querySelector("#paper");
+  var L = { score: "Kamu menjawab {right} dari {total} dengan benar.", passMsg: "Lulus. Sertifikatmu siap.",
+            failMsg: "Masih di bawah {pass} yang dibutuhkan. Baca ulang pelajaran yang salah dan coba lagi.", down: "Layanan ujian tidak bisa dihubungi, jadi ujiannya belum bisa dikerjakan sekarang. Tidak ada yang terkirim.",
+            incomplete: "Jawab semua {total} pertanyaan sebelum mengirim.", sending: "Mengirim jawabanmu...",
+            scored: "Server menghitung {right} dari {total}." };
+  var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
+  var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
+
+  function startExam() {
+    scoreEl.textContent = "";
+    fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
+                   body: JSON.stringify({ course: slug }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
+        token = res.body.token; ready = true;
+      })
+      .catch(function () { ready = false; verdictEl.textContent = L.down; });
+  }
+  startExam();
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
-    var sets = form.querySelectorAll("fieldset[data-a]");
-    var right = 0, total = sets.length, complete = true;
+    if (!ready) { verdictEl.textContent = L.down; return; }
+    var sets = form.querySelectorAll("fieldset[data-q]");
+    var answers = [], complete = true;
     sets.forEach(function (fs) {
       var chosen = fs.querySelector("input:checked");
-      var mark = fs.querySelector(".mark");
-      fs.classList.remove("ok", "no");
-      if (!chosen) { complete = false; mark.textContent = ""; return; }
-      var ok = chosen.value === fs.dataset.a;
-      if (ok) right++;
-      fs.classList.add(ok ? "ok" : "no");
-      mark.textContent = ok ? L.right : L.wrong;
+      if (!chosen) complete = false;
+      answers.push(chosen ? Number(chosen.value) : -1);
     });
-    if (!complete) { form.querySelector(".score").textContent = ""; return; }
-    var passed = right >= pass;
-    form.querySelector(".score").textContent = L.score.replace("{right}", right).replace("{total}", total);
-    form.querySelector(".verdict").textContent = passed ? L.passMsg : L.failMsg.replace("{pass}", pass);
-    form.querySelector(".cta").hidden = !passed;
-    try {
-      var prev = JSON.parse(localStorage.getItem(key) || "null");
-      var best = prev && prev.best ? Math.max(prev.best, right) : right;
-      localStorage.setItem(key, JSON.stringify({ score: right, total: total, best: best, passed: passed || (prev && prev.passed) || false, at: new Date().toISOString() }));
-    } catch (err) { /* private mode: the result still shows on the page */ }
+    if (!complete) { verdictEl.textContent = L.incomplete.replace("{total}", total); return; }
+    var name = (form.querySelector("#who").value || "").trim();
+    if (!name) { form.querySelector("#who").focus(); return; }
+    verdictEl.textContent = L.sending;
+    fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.body || typeof res.body.score !== "number") {
+          verdictEl.textContent = L.down;
+          startExam();
+          return;
+        }
+        var b = res.body;
+        scoreEl.textContent = L.scored.replace("{right}", b.score).replace("{total}", b.total || total);
+        if (!b.passed) { verdictEl.textContent = L.failMsg.replace("{pass}", 16); return; }
+        verdictEl.textContent = L.passMsg;
+        document.querySelector("#c-who").textContent = name;
+        document.querySelector("#c-date").textContent = b.issued || new Date().toISOString().slice(0, 10);
+        document.querySelector("#c-num").textContent = b.number || "";
+        paper.hidden = false;
+        try {
+          localStorage.setItem("dfp.cert." + slug, JSON.stringify({ number: b.number, name: name, course: slug, issued: b.issued, score: b.score + "/" + (b.total || total) }));
+          localStorage.setItem("dfp.exam." + slug, JSON.stringify({ score: b.score, total: b.total || total, passed: true, at: new Date().toISOString() }));
+        } catch (err) { /* private mode: the certificate still shows on the page */ }
+      })
+      .catch(function () { verdictEl.textContent = L.down; startExam(); });
   });
+  var printBtn = document.querySelector("#print");
+  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
 })();
 </script>
 </main>
@@ -427,7 +455,7 @@ a.pg:hover{border-color:var(--accent-line)}
   </div>
   <div class="wrap foot-legal">
     <p><ul class="sections"><li><a href="../../id/flash.html">Flash &amp; ROM</a></li><li><a href="../../id/roms/index.html">Keluarga ROM</a></li><li><a href="../../id/firmware/index.html">Firmware resmi</a></li><li><a href="../../id/tools/index.html">Alat</a></li><li><a href="../../id/check/index.html">Cek pembaruan</a></li><li><a href="../../id/compare.html">Bandingkan</a></li><li><a href="../../id/errors.html">Kode error</a></li><li><a href="../../id/learn/index.html">Learn</a></li></ul></p>
-    <p>Dibuat 2027-01-01 dari baris indeks itu sendiri. <a href="../../id/index.html">Kembali ke indeks lengkap</a>.</p>
+    <p>Dibuat 2027-01-02 dari baris indeks itu sendiri. <a href="../../id/index.html">Kembali ke indeks lengkap</a>.</p>
     <p class="foot-risk">Flash dengan risiko Anda sendiri. Cadangkan data dulu.</p>
     <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">Tautan rusak? Beri tahu kami di grup</a></p>
     <p class="copy">&copy; 2027 Doctor Fix Pro</p>
