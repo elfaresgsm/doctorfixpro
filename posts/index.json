@@ -1,5 +1,33 @@
 [
   {
+    "slug": "33-android-phones-with-the-most-custom-rom-choice-2027",
+    "title": "The 33 Android phones with the most custom ROM choice right now",
+    "summary": "Counted from the index on 2 January 2027: 33 phones have five or more custom-ROM families with a build today. The full list, what it shows about Pixel, Xiaomi and Samsung, and the column that matters more than the count.",
+    "date": "2027-01-02",
+    "lang": "en",
+    "tags": [
+      "android",
+      "rom",
+      "lineageos",
+      "guide"
+    ],
+    "link": "posts/33-android-phones-with-the-most-custom-rom-choice-2027.html"
+  },
+  {
+    "slug": "33-telefona-s-samym-bolshim-vyborom-kastomnyh-proshivok",
+    "title": "33 телефона с самым большим выбором кастомных прошивок прямо сейчас",
+    "summary": "Подсчёт по индексу на 2 января 2027 года: у 33 аппаратов пять и больше семейств кастомных прошивок со сборкой. Полный список, что он говорит о Pixel, Xiaomi и Samsung, и столбец, который важнее количества.",
+    "date": "2027-01-02",
+    "lang": "ru",
+    "tags": [
+      "android",
+      "прошивка",
+      "lineageos",
+      "гайд"
+    ],
+    "link": "posts/33-telefona-s-samym-bolshim-vyborom-kastomnyh-proshivok.html"
+  },
+  {
     "slug": "lineageos-31-phones-started-weekly-builds-in-december-2026",
     "title": "31 LineageOS phones started building every seven days in December",
     "summary": "Of the 383 devices LineageOS builds for, 31 went from a gap of 14 to 49 days between builds to exactly seven, all between 16 and 23 December. The dates, the devices, and what the change does and does not prove.",
