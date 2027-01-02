@@ -223,23 +223,29 @@ a.pg:hover{border-color:var(--accent-line)}
   var L = { score: "جاوبت {right} من {total} صح.", passMsg: "ده نجاح. شهادتك جاهزة.",
             failMsg: "ده أقل من درجة النجاح {pass}. اقرا الدروس اللي غلطت فيها وجرّب تاني؛ مفيش حاجة ضاعت.", down: "مش قادرين نوصل لخدمة الاختبار، فمش ممكن تقدم الاختبار دلوقتي. مفيش حاجة اتبعتت.",
             incomplete: "جاوب على {total} سؤال كلهم قبل ما تبعت.", sending: "بنسلّم إجاباتك...",
+            busy: "ناس كتير بدأت الاختبار في الساعة الأخيرة. جرّب تاني بعد شوية؛ مفيش حاجة اتبعتت.",
             scored: "السيرفر حسبلك {right} من {total}.", waiting: "لحظة واحدة، بنبدأ الاختبار..." };
   var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
   var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
 
-  var startPromise = null;
+  var startPromise = null, startStatus = 0;
   function startExam() {
     scoreEl.textContent = "";
     startPromise = fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
                    body: JSON.stringify({ course: slug }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
+        startStatus = res.status || 0;
         if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
         token = res.body.token; ready = true;
       })
       .catch(function () { ready = false; });
     return startPromise;
   }
+  // A student who arrives when the hour's starts are used up gets a 429, which
+  // is not an outage: say try again shortly instead of claiming the service is
+  // down. Anything else stays the hard failure.
+  function downMessage(status) { return status === 429 ? L.busy : L.down; }
   startExam();
 
   form.addEventListener("submit", function (e) {
@@ -259,7 +265,7 @@ a.pg:hover{border-color:var(--accent-line)}
       // telling the reader the service is down.
       verdictEl.textContent = L.waiting;
       Promise.resolve(startPromise || startExam()).then(function () {
-        if (!ready) { verdictEl.textContent = L.down; return; }
+        if (!ready) { verdictEl.textContent = downMessage(startStatus); return; }
         submitAnswers(answers, name);
       });
       return;
@@ -270,10 +276,10 @@ a.pg:hover{border-color:var(--accent-line)}
     verdictEl.textContent = L.sending;
     fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
         if (!res.ok || !res.body || typeof res.body.score !== "number") {
-          verdictEl.textContent = L.down;
+          verdictEl.textContent = downMessage(res.status);
           startExam();
           return;
         }

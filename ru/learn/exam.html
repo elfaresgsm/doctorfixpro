@@ -223,23 +223,29 @@ a.pg:hover{border-color:var(--accent-line)}
   var L = { score: "Верных ответов: {right} из {total}.", passMsg: "Экзамен сдан. Сертификат готов.",
             failMsg: "Это ниже проходного балла {pass}. Перечитайте уроки, где ошиблись, и попробуйте снова.", down: "Служба экзамена недоступна, поэтому сейчас экзамен сдать нельзя. Ничего не отправлено.",
             incomplete: "Ответьте на все {total} вопросов перед отправкой.", sending: "Отправляем ваши ответы...",
+            busy: "За последний час экзамен начинали слишком многие. Попробуйте через несколько минут; ничего не отправлено.",
             scored: "Сервер насчитал {right} из {total}.", waiting: "Секунду, начинаем экзамен..." };
   var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
   var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
 
-  var startPromise = null;
+  var startPromise = null, startStatus = 0;
   function startExam() {
     scoreEl.textContent = "";
     startPromise = fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
                    body: JSON.stringify({ course: slug }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
+        startStatus = res.status || 0;
         if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
         token = res.body.token; ready = true;
       })
       .catch(function () { ready = false; });
     return startPromise;
   }
+  // A student who arrives when the hour's starts are used up gets a 429, which
+  // is not an outage: say try again shortly instead of claiming the service is
+  // down. Anything else stays the hard failure.
+  function downMessage(status) { return status === 429 ? L.busy : L.down; }
   startExam();
 
   form.addEventListener("submit", function (e) {
@@ -259,7 +265,7 @@ a.pg:hover{border-color:var(--accent-line)}
       // telling the reader the service is down.
       verdictEl.textContent = L.waiting;
       Promise.resolve(startPromise || startExam()).then(function () {
-        if (!ready) { verdictEl.textContent = L.down; return; }
+        if (!ready) { verdictEl.textContent = downMessage(startStatus); return; }
         submitAnswers(answers, name);
       });
       return;
@@ -270,10 +276,10 @@ a.pg:hover{border-color:var(--accent-line)}
     verdictEl.textContent = L.sending;
     fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
         if (!res.ok || !res.body || typeof res.body.score !== "number") {
-          verdictEl.textContent = L.down;
+          verdictEl.textContent = downMessage(res.status);
           startExam();
           return;
         }

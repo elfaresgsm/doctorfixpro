@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The final exam: phone repair from zero | Doctor Fix Pro</title>
+<title>The final exam: Android software from zero | Doctor Fix Pro</title>
 <meta name="description" content="Twenty questions across the ten lessons of the course. The pass mark is 16 of 20.">
 <link rel="canonical" href="https://doctorfixpro.vercel.app/learn/android/exam.html">
 <link rel="alternate" hreflang="en" href="https://doctorfixpro.vercel.app/learn/android/exam.html">
@@ -15,7 +15,7 @@
 <link rel="alternate" hreflang="x-default" href="https://doctorfixpro.vercel.app/learn/android/exam.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Doctor Fix Pro">
-<meta property="og:title" content="The final exam: phone repair from zero | Doctor Fix Pro">
+<meta property="og:title" content="The final exam: Android software from zero | Doctor Fix Pro">
 <meta property="og:description" content="Twenty questions across the ten lessons of the course. The pass mark is 16 of 20.">
 <meta property="og:url" content="https://doctorfixpro.vercel.app/learn/android/exam.html">
 <meta name="robots" content="index, follow">
@@ -342,23 +342,29 @@ a.pg:hover{border-color:var(--accent-line)}
   var L = { score: "You answered {right} of {total} correctly.", passMsg: "That is a pass. Your certificate is ready.",
             failMsg: "That is below the pass mark of {pass}. Read the lessons you missed and try again; nothing is lost.", down: "The exam service could not be reached, so the exam cannot be taken right now. Nothing has been submitted.",
             incomplete: "Answer all {total} questions before submitting.", sending: "Sending your answers...",
+            busy: "Too many people started the exam in the last hour. Try again in a few minutes; nothing has been submitted.",
             scored: "The server scored {right} of {total}.", waiting: "One moment, starting the exam..." };
   var START = "https://doctorfix-notify.vercel.app/api/exam/start", SUBMIT = "https://doctorfix-notify.vercel.app/api/exam/submit";
   var scoreEl = form.querySelector(".score"), verdictEl = form.querySelector(".verdict");
 
-  var startPromise = null;
+  var startPromise = null, startStatus = 0;
   function startExam() {
     scoreEl.textContent = "";
     startPromise = fetch(START, { method: "POST", headers: { "Content-Type": "application/json" },
                    body: JSON.stringify({ course: slug }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
+        startStatus = res.status || 0;
         if (!res.ok || !res.body || !res.body.token) { throw new Error("no token"); }
         token = res.body.token; ready = true;
       })
       .catch(function () { ready = false; });
     return startPromise;
   }
+  // A student who arrives when the hour's starts are used up gets a 429, which
+  // is not an outage: say try again shortly instead of claiming the service is
+  // down. Anything else stays the hard failure.
+  function downMessage(status) { return status === 429 ? L.busy : L.down; }
   startExam();
 
   form.addEventListener("submit", function (e) {
@@ -378,7 +384,7 @@ a.pg:hover{border-color:var(--accent-line)}
       // telling the reader the service is down.
       verdictEl.textContent = L.waiting;
       Promise.resolve(startPromise || startExam()).then(function () {
-        if (!ready) { verdictEl.textContent = L.down; return; }
+        if (!ready) { verdictEl.textContent = downMessage(startStatus); return; }
         submitAnswers(answers, name);
       });
       return;
@@ -389,10 +395,10 @@ a.pg:hover{border-color:var(--accent-line)}
     verdictEl.textContent = L.sending;
     fetch(SUBMIT, { method: "POST", headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({ token: token, course: slug, name: name, answers: answers }) })
-      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
         if (!res.ok || !res.body || typeof res.body.score !== "number") {
-          verdictEl.textContent = L.down;
+          verdictEl.textContent = downMessage(res.status);
           startExam();
           return;
         }
