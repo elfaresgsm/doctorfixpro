@@ -1,0 +1,1837 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doctor Fix Pro | Прошивки и ROM для Android</title>
+<meta name="description" content="Doctor Fix Pro: аккуратный каталог свежих сборок Android, ROM, recovery OrangeFox, заводских образов Pixel, прошивок Xiaomi и Motorola, по семействам.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Doctor Fix Pro">
+<meta property="og:title" content="Doctor Fix Pro | Прошивки и ROM для Android">
+<meta property="og:description" content="Doctor Fix Pro: аккуратный каталог свежих сборок Android, ROM, recovery OrangeFox, заводских образов Pixel, прошивок Xiaomi и Motorola, по семействам.">
+<link rel="canonical" href="https://doctorfixpro.vercel.app/ru/">
+<link rel="alternate" hreflang="en" href="https://doctorfixpro.vercel.app/ru/">
+<link rel="alternate" hreflang="ar" href="https://doctorfixpro.vercel.app/ar/">
+<link rel="alternate" hreflang="ru" href="https://doctorfixpro.vercel.app/ru/">
+<link rel="alternate" hreflang="es" href="https://doctorfixpro.vercel.app/es/">
+<link rel="alternate" hreflang="pt" href="https://doctorfixpro.vercel.app/pt/">
+<link rel="alternate" hreflang="id" href="https://doctorfixpro.vercel.app/id/">
+<link rel="alternate" hreflang="x-default" href="https://doctorfixpro.vercel.app/ru/">
+<meta property="og:url" content="https://doctorfixpro.vercel.app/ru/">
+<meta property="og:image" content="https://doctorfixpro.vercel.app/doctor-fix-pro-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Doctor Fix Pro, Android flash and ROMs index">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Doctor Fix Pro | Прошивки и ROM для Android">
+<meta name="twitter:description" content="Doctor Fix Pro: аккуратный каталог свежих сборок Android, ROM, recovery OrangeFox, заводских образов Pixel, прошивок Xiaomi и Motorola, по семействам.">
+<meta name="twitter:image" content="https://doctorfixpro.vercel.app/doctor-fix-pro-share.png">
+<meta name="theme-color" content="#0f1317">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f1317'/%3E%3Cpath d='M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z' fill='%232fb6cc'/%3E%3C/svg%3E">
+<style>
+/* ============================================================
+   Doctor Fix Pro - build index
+   Design tokens
+   ============================================================ */
+:root{
+  color-scheme:dark;
+  /* surfaces: page -> card -> raised -> hover, each one a visible step */
+  --silver-0:#1b2128; --silver-1:#161b21; --silver-2:#0f1317; --silver-3:#090c0f;
+  --line:#28313b; --line-2:#39444f; --hair:#1f262e;
+  --card:#151a20;
+  /* ink */
+  --ink:#f2f6fa; --ink-2:#d4dce5; --muted:#aab5c1; --muted-2:#96a2af;
+  /* single accent, tuned to read on dark */
+  --accent:#2fb6cc; --accent-d:#1c93a8; --accent-fg:#6bd6e7;
+  --accent-tint:#12303a; --accent-line:#27596a;
+  /* warning blocks */
+  --warn-bg:#2a2110; --warn-line:#4e3d16; --warn-ink:#f0d9a4;
+  /* subtle white used for inset highlights */
+  --glow:rgba(255,255,255,.055);
+  /* type scale */
+  --t-11:.6875rem; --t-12:.75rem; --t-13:.8125rem; --t-14:.875rem; --t-16:1rem;
+  --t-18:1.125rem; --t-24:1.5rem; --t-hero:clamp(1.55rem,3.4vw,2.15rem);
+  /* spacing scale (4px base) */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px;
+  /* shape + depth */
+  --r-sm:8px; --r:12px; --r-lg:16px;
+  --sh-1:0 1px 2px rgba(0,0,0,.45);
+  --sh-2:0 1px 3px rgba(0,0,0,.5), 0 8px 22px -12px rgba(0,0,0,.85);
+  --sh-3:0 14px 36px -18px rgba(0,0,0,.9);
+  --ring:0 0 0 3px rgba(47,182,204,.32);
+  /* runtime geometry */
+  --h-head:64px; --h-nav:52px; --stick:116px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+body{
+  margin:0; font-family:var(--font); font-size:var(--t-16); line-height:1.55;
+  color:var(--ink); background:var(--silver-2);
+  background-image:radial-gradient(1100px 520px at 50% -220px,#18212a 0%,rgba(24,33,42,0) 72%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:inherit}
+.wrap{width:100%; max-width:1200px; margin:0 auto; padding:0 var(--s5)}
+@media(max-width:600px){ .wrap{padding:0 var(--s4)} }
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:6px}
+.u-sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ============================================================
+   Header
+   ============================================================ */
+.header{
+  position:sticky; top:0; z-index:50;
+  background:var(--silver-1);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 var(--glow) inset;
+}
+/* the header row sizes to its content; --h-head is measured from it (measure()),
+   so it must not be used as this row's height or the header grows on every read */
+.header-in{display:flex; align-items:center; gap:var(--s3); min-height:64px; padding-block:6px}
+.mark{
+  flex:0 0 auto; width:36px; height:36px; border-radius:10px; display:grid; place-items:center;
+  background:linear-gradient(160deg,#242c36,var(--silver-1)); border:1px solid var(--line-2);
+  box-shadow:inset 0 1px 0 var(--glow), var(--sh-1);
+}
+.brand{min-width:0; overflow:hidden}
+.brand h1{
+  margin:0; font-size:var(--t-14); font-weight:750; letter-spacing:.11em; line-height:1.2;
+  color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.brand p{margin:1px 0 0; font-size:var(--t-11); font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--muted-2)}
+.head-meta{margin-left:auto; display:flex; align-items:center; gap:var(--s2)}
+.chip{
+  display:inline-flex; align-items:center; gap:7px; height:30px; padding:0 11px;
+  border:1px solid var(--line); border-radius:999px; background:var(--card);
+  font-size:var(--t-11); font-weight:700; letter-spacing:.07em; text-transform:uppercase;
+  color:var(--ink-2); white-space:nowrap; box-shadow:var(--sh-1);
+}
+.chip .u-lbl{font-weight:700}
+@media(max-width:559px){ .chip .u-lbl{display:none} }
+.chip .dot{width:6px; height:6px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 3px var(--accent-tint)}
+.chip.count{font-variant-numeric:tabular-nums; letter-spacing:.04em}
+@media(max-width:719px){ .chip.count{display:none} }
+/* the daily page: a quiet accent chip in the header, short label on phones */
+a.chip.new{
+  border-color:var(--accent-line); background:var(--accent-tint); color:var(--accent-fg);
+  text-decoration:none; transition:border-color .15s, background .15s, color .15s, box-shadow .15s;
+}
+a.chip.new:hover{border-color:var(--accent); background:var(--card); box-shadow:var(--sh-2); text-decoration:none}
+a.chip.new .dot{background:var(--accent-fg); box-shadow:0 0 0 3px rgba(107,214,231,.18)}
+a.chip.new .lbl-short,a.chip.new .lbl-mini{display:none}
+@media(max-width:719px){ a.chip.new .lbl-long{display:none} a.chip.new .lbl-short{display:inline} }
+@media(max-width:399px){ a.chip.new .lbl-short{display:none} a.chip.new .lbl-mini{display:inline} }
+/* under 360px the header row has no room left; the footer link still leads there */
+@media(max-width:359px){ a.chip.new{display:none} }
+@media(max-width:479px){ .brand p{display:none} .chip{padding:0 9px} }
+
+/* ============================================================
+   Section navigation
+   ============================================================ */
+.nav{
+  position:sticky; top:var(--h-head); z-index:45;
+  background:linear-gradient(180deg,#141a20,#10151a);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{display:flex; align-items:center; gap:var(--s2); height:var(--h-nav); overflow-x:auto; scrollbar-width:none}
+@media (min-width:901px){ .nav-in{flex-wrap:wrap; height:auto; min-height:var(--h-nav); padding-block:var(--s2)} }
+.nav-in::-webkit-scrollbar{display:none}
+.nav-lbl{
+  font-size:var(--t-11); font-weight:700; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--muted-2); margin-right:var(--s1); white-space:nowrap; display:none;
+}
+@media(min-width:820px){ .nav-lbl{display:block} }
+.pill{
+  display:inline-flex; align-items:center; gap:var(--s2); height:32px; padding:0 10px;
+  border:1px solid transparent; border-radius:8px; background:transparent;
+  font-size:var(--t-13); font-weight:650; color:var(--ink-2); text-decoration:none;
+  white-space:nowrap; transition:background .15s, color .15s, border-color .15s, box-shadow .15s;
+}
+.pill .sw{width:6px; height:6px; border-radius:50%; flex:0 0 auto}
+.pill .n{
+  min-width:22px; text-align:center; font-size:var(--t-11); font-weight:700; color:var(--muted);
+  background:var(--silver-2); border:1px solid var(--line); border-radius:6px; padding:0 5px;
+  font-variant-numeric:tabular-nums;
+}
+.pill:hover{background:var(--card); border-color:var(--line); color:var(--ink); box-shadow:var(--sh-1)}
+.pill.active{
+  background:var(--card); border-color:var(--line-2); color:var(--ink);
+  box-shadow:var(--sh-1), inset 0 -2px 0 var(--accent);
+}
+.pill.active .n{background:var(--accent-tint); border-color:var(--accent-line); color:var(--accent-fg)}
+.pill[aria-disabled="true"]{opacity:.35; pointer-events:none}
+
+/* ============================================================
+   Hero + stats
+   ============================================================ */
+.hero{padding:var(--s7) 0 var(--s5)}
+.hero h2{
+  margin:0 0 var(--s3); font-size:var(--t-hero); line-height:1.18; letter-spacing:-.02em;
+  font-weight:780; max-width:24ch; text-wrap:balance;
+}
+.hero p{margin:0; max-width:66ch; font-size:var(--t-14); line-height:1.65; color:var(--muted)}
+@media(max-width:600px){ .hero{padding:var(--s6) 0 var(--s4)} .hero p{font-size:var(--t-13)} }
+.devlinks{margin:0 0 var(--s5)}
+.devlinks-p{margin:0 0 var(--s3); max-width:76ch; font-size:var(--t-14); line-height:1.7; color:var(--muted)}
+.devlinks-p a{color:var(--accent-fg)}
+.devlinks-h{margin:var(--s4) 0 var(--s2); font-size:var(--t-13); letter-spacing:.08em; text-transform:uppercase; color:var(--muted-2)}
+.devlinks-list{display:flex; flex-wrap:wrap; gap:4px 14px; margin:0; padding:0; list-style:none; font-size:var(--t-13)}
+.devlinks-list a{white-space:nowrap}
+
+
+.stats{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin:0 0 var(--s5);
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  box-shadow:var(--sh-2); overflow:hidden;
+}
+@media(min-width:820px){ .stats{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.stat{padding:var(--s4) var(--s5); border-left:1px solid var(--hair); border-top:1px solid var(--hair)}
+.stat:nth-child(odd){border-left:0}
+.stat:nth-child(-n+2){border-top:0}
+@media(min-width:820px){
+  .stat{border-top:0}
+  .stat:nth-child(odd){border-left:1px solid var(--hair)}
+  .stat:first-child{border-left:0}
+}
+.stat .n{
+  font-size:var(--t-24); font-weight:760; letter-spacing:-.02em; line-height:1.15;
+  font-variant-numeric:tabular-nums; color:var(--ink);
+}
+.stat.primary .n{color:var(--accent-fg)}
+.stat .l{margin-top:2px; font-size:var(--t-11); font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted-2)}
+.stat.wide .n{font-size:var(--t-16); letter-spacing:-.01em; padding-top:5px}
+
+/* ============================================================
+   Toolbar
+   ============================================================ */
+.toolbar{
+  display:flex; flex-wrap:wrap; gap:var(--s3); align-items:center;
+  padding:var(--s3); background:var(--card); border:1px solid var(--line);
+  border-radius:var(--r); box-shadow:var(--sh-2);
+}
+.field{position:relative; flex:1 1 280px; min-width:0}
+.field > svg{position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--muted-2); pointer-events:none}
+.field input{
+  width:100%; height:42px; padding:0 40px 0 38px; font-family:inherit; font-size:var(--t-14); color:var(--ink);
+  background:var(--silver-1); border:1px solid var(--line-2); border-radius:var(--r-sm);
+  outline:none; transition:border-color .15s, box-shadow .15s, background .15s;
+}
+.field input::placeholder{color:var(--muted-2)}
+.field input:hover{border-color:var(--muted-2)}
+.field input:focus{background:var(--card); border-color:var(--accent); box-shadow:var(--ring)}
+.field .clear{
+  position:absolute; right:5px; top:50%; transform:translateY(-50%); width:30px; height:30px;
+  display:none; place-items:center; border:0; border-radius:6px; background:transparent;
+  color:var(--muted); cursor:pointer;
+}
+.field .clear:hover{background:var(--silver-2); color:var(--ink)}
+.field.has-value .clear{display:grid}
+.select{position:relative; flex:0 0 auto}
+.select > svg{position:absolute; right:11px; top:50%; transform:translateY(-50%); color:var(--muted-2); pointer-events:none}
+.select select{
+  -webkit-appearance:none; appearance:none; height:42px; padding:0 34px 0 12px; min-width:180px;
+  font-family:inherit; font-size:var(--t-13); font-weight:600; color:var(--ink);
+  background:var(--silver-1); border:1px solid var(--line-2); border-radius:var(--r-sm);
+  cursor:pointer; outline:none; transition:border-color .15s, box-shadow .15s, background .15s;
+}
+.select select:hover{border-color:var(--muted-2)}
+.select select:focus{background:var(--card); border-color:var(--accent); box-shadow:var(--ring)}
+@media(max-width:600px){
+  .field input, .select select{font-size:16px; height:44px}
+  .select, .select select{width:100%}
+}
+
+.result-bar{
+  display:flex; align-items:center; gap:var(--s3); flex-wrap:wrap;
+  padding:var(--s3) var(--s1); font-size:var(--t-13); color:var(--muted);
+}
+.result-bar b{color:var(--ink); font-weight:700; font-variant-numeric:tabular-nums}
+.link-btn{
+  margin-left:auto; border:0; background:none; padding:2px 0; font:inherit; font-size:var(--t-13);
+  font-weight:650; color:var(--accent-fg); cursor:pointer; display:none;
+  text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px;
+}
+.link-btn:hover{color:var(--ink)}
+.link-btn.show{display:inline-block}
+
+/* ============================================================
+   Section cards + data table
+   ============================================================ */
+.sec{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg);
+  box-shadow:var(--sh-2); margin:0 0 var(--s4);
+  scroll-margin-top:calc(var(--stick) + 12px);
+}
+.sec-head{
+  display:flex; align-items:center; gap:var(--s3); padding:var(--s3) var(--s4);
+  background:linear-gradient(180deg,#1a2027,var(--silver-1));
+  border-bottom:1px solid var(--line); border-radius:var(--r-lg) var(--r-lg) 0 0;
+}
+.sec-head .sw{width:9px; height:9px; border-radius:50%; flex:0 0 auto; box-shadow:0 0 0 3px rgba(13,17,22,.04)}
+.sec-head h3{margin:0; font-size:var(--t-16); font-weight:750; letter-spacing:-.01em; color:var(--ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.sec-count{
+  flex:0 0 auto; font-size:var(--t-11); font-weight:700; color:var(--ink-2);
+  background:var(--card); border:1px solid var(--line); border-radius:999px; padding:1px 8px;
+  font-variant-numeric:tabular-nums;
+}
+.sec-rom{
+  flex:0 0 auto; font-size:var(--t-12); font-weight:600; color:var(--muted);
+  padding-left:var(--s3); margin-left:var(--s1); border-left:1px solid var(--line);
+  display:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+@media(min-width:1000px){ .sec-rom{display:block} }
+
+.tbl{width:100%; border-collapse:collapse; table-layout:fixed}
+.c-dev{width:27.5%} .c-code{width:11.5%} .c-rom{width:14.5%} .c-ver{width:15%} .c-date{width:11.5%} .c-act{width:20%}
+.tbl thead th{
+  position:sticky; top:var(--stick); z-index:8;
+  padding:9px 14px 8px; text-align:left;
+  font-size:10.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--muted-2);
+  white-space:nowrap; background:var(--silver-1); border-bottom:1px solid var(--line);
+  box-shadow:inset 0 1px 0 var(--glow);
+}
+.tbl thead th:last-child{text-align:right; padding-right:14px}
+.tbl td{padding:11px 14px; border-top:1px solid var(--hair); vertical-align:middle}
+.tbl tbody tr:first-child td{border-top:0}
+.tbl tbody tr{transition:background .12s, box-shadow .12s}
+.tbl tbody tr:hover td{background:var(--silver-0)}
+.tbl tbody tr:hover td:first-child{box-shadow:inset 3px 0 0 var(--accent)}
+
+.dev-name{
+  display:block; font-size:var(--t-14); font-weight:650; line-height:1.4; color:var(--ink);
+  letter-spacing:-.003em; overflow-wrap:anywhere;
+}
+.chip-mono{
+  display:inline-block; max-width:100%; padding:2px 7px; border-radius:6px;
+  font-family:var(--mono); font-size:var(--t-12); line-height:1.5;
+  color:var(--ink-2); background:var(--silver-1); border:1px solid var(--line);
+  overflow-wrap:anywhere;
+}
+.chip-mono.ver{color:var(--ink-2); background:var(--silver-1); border-color:var(--line-2); font-variant-numeric:tabular-nums;
+  font-size:11.5px; padding:2px 6px; white-space:nowrap; letter-spacing:-.01em;
+  max-width:100%; overflow:hidden; text-overflow:ellipsis; vertical-align:bottom}
+.rom-cell{display:flex; align-items:center; gap:7px; font-size:var(--t-13); font-weight:600; color:var(--ink-2); min-width:0}
+.rom-cell .sw{width:6px; height:6px; border-radius:50%; flex:0 0 auto}
+.rom-cell span{overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.date-cell{font-family:var(--mono); font-size:var(--t-12); color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap}
+.act-cell{text-align:right; white-space:nowrap}
+.act-cell .post{
+  display:inline-flex; align-items:center; gap:4px; margin-left:var(--s3); vertical-align:middle;
+  font-size:var(--t-12); font-weight:600; color:var(--muted); text-decoration:none;
+  border-bottom:1px dotted var(--line-2);
+}
+.act-cell .post:hover{color:var(--accent-fg); border-bottom-color:var(--accent-line)}
+.act-cell .post-lbl{display:none}
+@media(min-width:1200px){ .act-cell .post-lbl{display:inline} }
+@media(min-width:1024px) and (max-width:1199px){
+  .act-cell .post{height:30px; padding:0 6px; border:1px solid var(--line); border-radius:6px;
+    margin-left:var(--s2); background:var(--card); vertical-align:middle}
+  .act-cell .post:hover{border-color:var(--accent-line)}
+}
+
+/* buttons */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  height:32px; padding:0 11px; border-radius:7px; border:1px solid var(--accent-d);
+  background:linear-gradient(180deg,#2aa9bd,var(--accent-d)); color:#f7fdff;
+  font-size:var(--t-12); font-weight:700; letter-spacing:.01em; text-decoration:none;
+  box-shadow:0 1px 2px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.14);
+  transition:filter .15s, box-shadow .15s, transform .06s;
+}
+.btn:hover{filter:brightness(1.08); box-shadow:0 2px 10px -2px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.2)}
+.btn:active{transform:translateY(1px)}
+.btn svg{flex:0 0 auto}
+.btn.ghost{background:var(--card); color:var(--ink-2); border-color:var(--line-2); box-shadow:var(--sh-1)}
+.btn.ghost:hover{border-color:var(--muted-2); color:var(--ink)}
+.btn.off{background:var(--silver-1); color:var(--muted-2); border-color:var(--line); box-shadow:none; cursor:default}
+
+/* ============================================================
+   Skeleton (first paint only)
+   ============================================================ */
+.sk{background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); box-shadow:var(--sh-2); margin-bottom:var(--s4); overflow:hidden}
+.sk-head{height:48px; border-bottom:1px solid var(--line); background:var(--silver-1)}
+.sk-row{display:flex; gap:var(--s4); padding:14px var(--s4); border-top:1px solid var(--hair)}
+.sk-bar{height:10px; border-radius:5px; background:var(--silver-2); position:relative; overflow:hidden}
+.sk-bar::after{
+  content:""; position:absolute; inset:0; transform:translateX(-100%);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.10),transparent);
+  animation:shimmer 1.3s infinite;
+}
+@keyframes shimmer{to{transform:translateX(100%)}}
+
+/* ============================================================
+   Empty state
+   ============================================================ */
+.empty{
+  display:none; text-align:center; padding:var(--s8) var(--s5);
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r-lg); box-shadow:var(--sh-2);
+}
+.empty.show{display:block}
+.empty .ico{
+  width:52px; height:52px; margin:0 auto var(--s4); border-radius:50%;
+  display:grid; place-items:center; background:var(--silver-1); border:1px solid var(--line);
+  color:var(--muted-2);
+}
+.empty h3{margin:0 0 var(--s2); font-size:var(--t-18); font-weight:720; letter-spacing:-.01em; color:var(--ink)}
+.empty p{margin:0 auto var(--s5); max-width:44ch; font-size:var(--t-13); color:var(--muted)}
+.empty .btn{height:38px; padding:0 16px; font-size:var(--t-13)}
+
+/* ============================================================
+   Footer
+   ============================================================ */
+.footer{
+  margin-top:var(--s7); background:linear-gradient(180deg,var(--silver-1),var(--silver-3));
+  border-top:1px solid var(--line-2);
+}
+.foot-top{
+  display:grid; gap:var(--s5); padding-top:var(--s6); padding-bottom:var(--s5);
+}
+@media(min-width:820px){ .foot-top{grid-template-columns:minmax(260px,1fr) minmax(0,auto); align-items:start} }
+.foot-brand{display:flex; align-items:flex-start; gap:var(--s3)}
+.foot-brand .mark{width:32px; height:32px; border-radius:9px}
+.foot-brand strong{display:block; font-size:var(--t-13); font-weight:750; letter-spacing:.1em; color:var(--ink)}
+.foot-brand span{display:block; margin-top:2px; font-size:var(--t-12); color:var(--muted)}
+.foot-links{display:flex; flex-wrap:wrap; gap:var(--s2)}
+.foot-links a{
+  display:inline-flex; align-items:center; gap:7px; height:38px; padding:0 13px;
+  border:1px solid var(--line-2); border-radius:var(--r-sm); background:var(--card);
+  font-size:var(--t-12); font-weight:650; color:var(--ink-2); text-decoration:none;
+  box-shadow:var(--sh-1); transition:border-color .15s, color .15s, box-shadow .15s;
+}
+.foot-links a:hover{border-color:var(--accent-line); color:var(--accent-fg); box-shadow:var(--sh-2)}
+.foot-links a svg{color:var(--accent)}
+.foot-legal{
+  display:flex; flex-wrap:wrap; gap:var(--s2) var(--s5); justify-content:space-between;
+  padding-top:var(--s4); padding-bottom:var(--s5); border-top:1px solid var(--line);
+  font-size:var(--t-12); color:var(--muted);
+}
+.foot-legal p{margin:0; max-width:72ch; line-height:1.6}
+.foot-legal .copy{white-space:nowrap}
+.foot-legal .foot-note{flex-basis:100%; color:var(--ink-2); font-size:var(--t-12); line-height:1.6}
+.foot-legal .foot-risk{flex-basis:100%; color:var(--warn-ink); font-size:var(--t-12); font-weight:600; line-height:1.6}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important; animation:none!important}
+}
+@media print{
+  .header,.nav,.toolbar,.result-bar,.footer{display:none!important}
+  body{background:#fff; color:#0d1116}
+  .sec{box-shadow:none; break-inside:avoid}
+}
+
+/* ============================================================
+   Mobile: table rows become cards (no horizontal scroll)
+   ============================================================ */
+@media(max-width:1023px){
+  .sec-head{padding:var(--s3); gap:var(--s2)}
+  .sec-head h3{font-size:var(--t-14)}
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block; width:auto}
+  .tbl colgroup,.tbl thead{display:none}
+  .tbl tr{padding:var(--s3) var(--s3) var(--s4); border-top:1px solid var(--hair)}
+  .tbl tbody tr:first-child{border-top:0}
+  .tbl tbody tr:hover{background:var(--silver-0); box-shadow:none}
+  .tbl td{padding:0; border:0}
+  .tbl td:not(.dev-cell):not(.act-cell){
+    display:grid; grid-template-columns:84px minmax(0,1fr); gap:var(--s2); align-items:center; padding:3px 0;
+  }
+  .tbl td:not(.dev-cell):not(.act-cell) > *{justify-self:start; max-width:100%}
+  .tbl td:not(.dev-cell):not(.act-cell)::before{
+    content:attr(data-label); font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--muted-2); font-weight:700;
+  }
+  .tbl td.dev-cell{padding:0 0 10px; margin-bottom:8px; border-bottom:1px dashed var(--hair)}
+  .tbl td.dev-cell .dev-name{font-size:var(--t-14); line-height:1.35}
+  .tbl td.act-cell{display:flex; align-items:center; gap:var(--s2); padding-top:12px; text-align:left; white-space:normal}
+  .tbl td.act-cell .btn{flex:1 1 auto; height:44px; font-size:var(--t-13); border-radius:8px}
+  .tbl td.act-cell{justify-content:flex-start}
+  .tbl td.act-cell .post{
+    margin-left:0; height:44px; padding:0 12px; border:1px solid var(--line); border-radius:8px;
+    background:var(--card); font-size:var(--t-12);
+  }
+  .tbl td.act-cell .post-lbl{display:inline}
+  .rom-cell span{white-space:normal; overflow-wrap:anywhere}
+  .stats{margin-bottom:var(--s4)}
+  .stat{padding:var(--s3) var(--s4)}
+  .stat .n{font-size:1.3rem}
+  .stat.wide .n{font-size:var(--t-13)}
+}
+@media(min-width:601px) and (max-width:1023px){
+  .tbl td.act-cell .btn{flex:0 1 320px}
+}
+@media(max-width:600px){
+  .hero h2{max-width:none; font-size:1.5rem}
+  .nav-in{height:auto; min-height:54px; padding:8px 20px 8px 0; gap:6px}
+  .pill{height:38px; padding:0 11px}
+  .toolbar{gap:var(--s2); padding:var(--s2)}
+  .result-bar{padding:var(--s3) 2px}
+  .footer{margin-top:var(--s6)}
+  .foot-top{padding-top:var(--s5); padding-bottom:var(--s4)}
+  .foot-links a{height:44px}
+  .foot-legal{padding-bottom:var(--s5)}
+}
+
+/* ================= language switch ================= */
+.langs{display:flex; align-items:center; gap:2px; padding:2px; background:var(--silver-2); border:1px solid var(--line); border-radius:8px}
+.lang{height:26px; min-width:34px; padding:0 7px; border:0; border-radius:6px; background:transparent; color:var(--muted); font:inherit; font-size:var(--t-11); font-weight:700; letter-spacing:.04em; cursor:pointer}
+.lang:hover{color:var(--ink)}
+.lang[aria-pressed="true"]{background:var(--silver-0); color:var(--accent-fg); box-shadow:var(--sh-1)}
+.header-in{flex-wrap:nowrap}
+@media (max-width:700px){
+  .header-in{flex-wrap:wrap; height:auto; padding-top:9px; padding-bottom:9px; row-gap:8px; align-content:center}
+  .brand{flex:1 1 auto; min-width:0}
+  .brand h1{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+  .head-meta{width:100%; margin-left:0; justify-content:space-between; gap:8px}
+  .langs{order:0; padding:2px}
+}
+
+/* ================= install guide ================= */
+.guide{margin-top:var(--s7); scroll-margin-top:calc(var(--stick) + 12px)}
+.guide-head h2{margin:0 0 var(--s2); font-size:var(--t-24); font-weight:760; letter-spacing:-.015em}
+.guide-head p{margin:0 0 var(--s5); max-width:70ch; color:var(--muted); font-size:var(--t-14); line-height:1.6}
+.guide-grid{display:grid; gap:var(--s4); grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){ .guide-grid{grid-template-columns:minmax(0,1fr)} }
+.g-card{background:var(--card); border:1px solid var(--line); border-radius:var(--r-md); padding:var(--s5); box-shadow:var(--shadow-1); min-width:0}
+.g-head{display:flex; align-items:center; gap:var(--s2); margin-bottom:var(--s3)}
+.g-head h3{margin:0; font-size:var(--t-16); font-weight:720}
+.g-steps{margin:0 0 var(--s3); padding:0; list-style:none; counter-reset:g}
+.g-steps li{counter-increment:g; position:relative; padding-inline-start:30px; margin-bottom:10px; font-size:var(--t-13); line-height:1.6; color:var(--ink-2)}
+.g-steps li::before{content:counter(g); position:absolute; inset-inline-start:0; top:1px; width:20px; height:20px; display:grid; place-items:center; border-radius:50%; background:var(--accent-tint); color:var(--accent-fg); font-size:10px; font-weight:800}
+.g-steps code{font-family:var(--mono); font-size:.92em; background:var(--silver-2); border:1px solid var(--line); border-radius:5px; padding:1px 5px; white-space:normal; overflow-wrap:anywhere}
+.g-warn{margin:0; padding:10px 12px; border-radius:8px; background:var(--warn-bg); border:1px solid var(--warn-line); color:var(--warn-ink); font-size:var(--t-12); line-height:1.6}
+.g-warn b{color:#ffe6b0}
+.g-note{margin:0 0 var(--s3); font-size:var(--t-12); color:var(--muted); line-height:1.55}
+.guide-link{display:inline-flex; align-items:center; gap:6px; margin-top:var(--s4); height:34px; padding:0 12px; border:1px solid var(--line-2); border-radius:8px; background:var(--card); color:var(--accent-fg); font-size:var(--t-13); font-weight:650; text-decoration:none}
+.guide-link:hover{border-color:var(--accent-line)}
+.foot-broken{color:var(--accent-fg); font-weight:650; text-decoration:underline; text-underline-offset:3px}
+
+
+/* ================= cross-platform polish ================= */
+:root{ --sab: env(safe-area-inset-bottom, 0px); --sat: env(safe-area-inset-top, 0px); }
+.header{padding-top:var(--sat)}
+.footer{padding-bottom:calc(var(--sab) + var(--s4))}
+@media (max-width:700px){
+  .lang{position:relative; height:34px; min-width:40px; padding:0 9px; font-size:var(--t-12)}
+  .lang::after{content:""; position:absolute; inset:-5px -3px; border-radius:10px}
+  .pill{height:44px; padding:0 13px}
+  .guide-link{height:40px}
+  .link-btn{min-height:40px; padding:8px 0}
+  .foot-broken{display:inline-flex; align-items:center; min-height:40px; padding:0}
+}
+@media (max-width:380px){
+  #statRange{font-size:1.02rem; letter-spacing:-.01em}
+  #q{font-size:15px}
+  .stat{padding:var(--s3) var(--s4)}
+}
+@media (hover:none){
+  .tbl tbody tr:hover{background:transparent}
+}
+
+/* short viewports (phone in landscape): keep sticky chrome to the nav only */
+@media (max-height:520px){
+  .header{position:static}
+  .nav{top:0}
+  .brand p{display:none}
+  .head-meta{gap:6px}
+}
+
+
+/* tablet / small laptop: rebalance columns so dates and versions never clip */
+@media (min-width:1024px) and (max-width:1199px){
+  .c-dev{width:23%} .c-code{width:12%} .c-rom{width:13%} .c-ver{width:17%} .c-date{width:13%} .c-act{width:22%}
+}
+.foot-broken{display:inline-block; padding:4px 0}
+
+/* ================= device panel + file size / checksum ================= */
+.dev-btn{
+  display:inline; padding:0; margin:0; border:0; background:none; font:inherit;
+  font-size:var(--t-14); font-weight:650; line-height:1.4; letter-spacing:-.003em;
+  color:var(--ink); text-align:start; cursor:pointer; overflow-wrap:anywhere;
+}
+.dev-btn:hover{color:var(--accent-fg); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px}
+.dev-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:4px}
+.dl-meta{display:flex; align-items:center; justify-content:flex-end; gap:6px; margin-top:6px;
+  font-size:var(--t-11); color:var(--muted-2); font-variant-numeric:tabular-nums; white-space:nowrap}
+.dl-meta .dot{opacity:.55}
+.hash{display:inline-flex; align-items:center; gap:3px; height:20px; padding:0 5px;
+  border:1px solid var(--line); border-radius:5px; background:var(--card); color:var(--muted);
+  font:inherit; font-size:10.5px; font-weight:700; letter-spacing:.02em; cursor:pointer; white-space:nowrap}
+.hash:hover{border-color:var(--accent-line); color:var(--accent-fg)}
+.hash.done{background:var(--accent-tint); border-color:var(--accent-line); color:var(--accent-fg)}
+.hash svg{flex:0 0 auto}
+
+.sheet-wrap{position:fixed; inset:0; z-index:120; display:flex; justify-content:flex-end}
+.sheet-wrap[hidden]{display:none}
+.sheet-bg{position:absolute; inset:0; background:rgba(0,0,0,.62); opacity:0; transition:opacity .18s ease}
+.sheet-wrap.in .sheet-bg{opacity:1}
+.sheet{
+  position:relative; width:min(540px,100%); height:100%; display:flex; flex-direction:column;
+  background:var(--card); border-inline-start:1px solid var(--line);
+  box-shadow:-18px 0 44px -26px rgba(0,0,0,.85);
+  transform:translateY(10px); opacity:.65; transition:transform .2s ease, opacity .2s ease;
+}
+.sheet-wrap.in .sheet{transform:none; opacity:1}
+.sheet:focus{outline:none}
+.sheet-top{display:flex; align-items:flex-start; gap:var(--s3); padding:var(--s4) var(--s5);
+  border-bottom:1px solid var(--line); background:linear-gradient(180deg,var(--silver-0),var(--card))}
+.sheet-id{display:flex; gap:10px; align-items:flex-start; min-width:0}
+.sheet-id .sw{width:9px; height:9px; border-radius:50%; margin-top:7px; flex:0 0 auto}
+.sheet-id h2{margin:0; font-size:var(--t-18); font-weight:760; letter-spacing:-.012em; overflow-wrap:anywhere}
+.sheet-sub{display:flex; align-items:center; gap:8px; margin-top:4px; font-size:var(--t-12); color:var(--muted); flex-wrap:wrap}
+.sheet-x{margin-inline-start:auto; flex:0 0 auto; width:36px; height:36px; display:grid; place-items:center;
+  border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--ink-2); cursor:pointer}
+.sheet-x:hover{border-color:var(--line-2); color:var(--ink)}
+.sheet-body{padding:var(--s4) var(--s5) var(--s6); overflow:auto; -webkit-overflow-scrolling:touch}
+.sheet-h{margin:0 0 var(--s3); font-size:11px; font-weight:800; letter-spacing:.08em;
+  text-transform:uppercase; color:var(--muted-2)}
+.sheet-sec{margin-bottom:var(--s5)}
+.b-card{border:1px solid var(--line); border-radius:var(--r); background:var(--silver-0);
+  padding:var(--s3) var(--s4); margin-bottom:var(--s3)}
+.b-card.now{border-color:var(--accent-line); background:var(--accent-tint)}
+.b-top{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.b-date{font-family:var(--mono); font-size:var(--t-12); color:var(--muted); font-variant-numeric:tabular-nums}
+.b-new{margin-inline-start:auto; font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
+  color:var(--accent-fg); background:var(--accent-tint); border:1px solid var(--accent-line); border-radius:999px; padding:1px 7px}
+.b-hash{display:flex; align-items:center; gap:6px; margin-top:9px; flex-wrap:wrap}
+.b-hash code{flex:1 1 150px; min-width:0; font-family:var(--mono); font-size:10.5px; line-height:1.5;
+  color:var(--muted); overflow-wrap:anywhere; word-break:break-all}
+.b-act{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px}
+.b-rec{font-size:var(--t-12); color:var(--muted); text-decoration:none; border-bottom:1px dotted var(--line-2)}
+.b-rec:hover{color:var(--accent-fg); border-bottom-color:var(--accent-line)}
+.sheet-note{margin:0 0 var(--s4); padding:9px 11px; border-radius:8px; background:var(--warn-bg);
+  border:1px solid var(--warn-line); color:var(--warn-ink); font-size:var(--t-12); line-height:1.6}
+.sheet-load{display:flex; flex-direction:column; gap:8px}
+.sheet-load .sk-bar{height:46px; border-radius:10px}
+.sheet-steps{margin:0; padding:0; list-style:none; counter-reset:gs}
+.sheet-steps li{counter-increment:gs; position:relative; padding-inline-start:27px; margin-bottom:9px;
+  font-size:var(--t-13); line-height:1.6; color:var(--ink-2)}
+.sheet-steps li::before{content:counter(gs); position:absolute; inset-inline-start:0; top:1px; width:18px; height:18px;
+  display:grid; place-items:center; border-radius:50%; background:var(--accent-tint); color:var(--accent-fg);
+  font-size:10px; font-weight:800}
+.sheet-steps code{font-family:var(--mono); font-size:.92em; background:var(--silver-2); border:1px solid var(--line);
+  border-radius:5px; padding:1px 5px; white-space:normal; overflow-wrap:anywhere}
+.sheet-foot{display:flex; gap:var(--s3); flex-wrap:wrap; margin-top:var(--s4)}
+html.sheet-on{overflow:hidden}
+@media (max-width:700px){
+  .sheet{width:100%; height:100%; border-inline-start:0}
+  .sheet-top{padding:calc(var(--sat) + 12px) var(--s4) 12px}
+  .sheet-body{padding:var(--s4) var(--s4) calc(var(--sab) + 30px)}
+  .sheet-x{width:40px; height:40px}
+  .b-act .btn{height:40px; padding:0 14px}
+  .hash{height:32px; padding:0 9px; font-size:11px}
+  .tbl td.act-cell{flex-wrap:wrap}
+  .dl-meta{justify-content:flex-start; flex:1 1 100%; min-width:0; margin-top:8px}
+}
+
+/* ================= RTL ================= */
+[dir="rtl"] .head-meta{margin-left:0; margin-right:auto}
+[dir="rtl"] .stat{border-left:0; border-right:1px solid var(--hair)}
+[dir="rtl"] .stat:first-child{border-right:0}
+[dir="rtl"] .field > svg{left:auto; right:12px}
+[dir="rtl"] .field input{padding:0 38px 0 40px}
+[dir="rtl"] .clear{right:auto; left:5px}
+[dir="rtl"] .select > svg{right:auto; left:11px}
+[dir="rtl"] .link-btn{margin-left:0; margin-right:auto}
+[dir="rtl"] .tbl thead th:last-child{text-align:left; padding-right:0; padding-left:14px}
+[dir="rtl"] .act-cell{text-align:left}
+[dir="rtl"] .post, [dir="rtl"] .act-cell .post{margin-left:0; margin-right:var(--s3)}
+[dir="rtl"] .sec-rom{padding-left:0; padding-right:var(--s3); margin-left:0; margin-right:var(--s1); border-left:0; border-right:1px solid var(--line)}
+[dir="rtl"] .tbl th, [dir="rtl"] .tbl td{text-align:right}
+[dir="rtl"] .hero h2, [dir="rtl"] .hero p{text-align:right}
+[dir="rtl"] .g-steps li{padding-inline-start:30px}
+
+.more-row{display:flex; justify-content:center; padding:14px 0 2px}
+.more{appearance:none; border:1px solid var(--line-2); background:var(--silver-1); color:var(--ink-2);
+  font:inherit; font-size:var(--t-13); font-weight:600; padding:9px 16px; border-radius:999px; cursor:pointer}
+.more:hover{border-color:var(--accent-line); color:var(--accent-fg)}
+.more-n{color:var(--muted); font-variant-numeric:tabular-nums}
+</style>
+<style>
+.lang-switch{display:inline-flex;gap:4px;align-items:center;margin-inline-start:8px;font-size:12px}
+.lang-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:0 0 9px}
+.lang-row .lang-switch{margin-inline-start:0}
+/* the section links: the same four targets the generated pages carry in their
+   header, in this page's own chip language */
+.sections{display:flex;align-items:center;gap:6px;margin-inline-start:auto;min-width:0;flex-wrap:wrap;justify-content:flex-end}
+a.chip.sect{text-decoration:none;flex:0 0 auto;height:26px;padding:0 10px;font-size:10px;box-shadow:none}
+a.chip.sect:hover{border-color:var(--accent-line);background:var(--card);color:var(--accent-fg);text-decoration:none}
+/* the sections that do not fit the row, behind one "More" menu: a <details>,
+   so it opens with no script and closes on a second click */
+.sections .more{position:relative;display:inline-flex}
+.sections .more>summary{list-style:none;cursor:pointer}
+.sections .more>summary::-webkit-details-marker{display:none}
+.sections .more>summary::after{content:"";width:0;height:0;margin-inline-start:1px;border-inline:4px solid transparent;border-top:5px solid currentColor}
+.sections .more[open]>summary{border-color:var(--accent-line);color:var(--accent-fg)}
+.sections .more-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;z-index:70;min-width:170px;display:grid;gap:2px;padding:6px;
+  border:1px solid var(--line);border-radius:10px;background:var(--card);box-shadow:var(--sh-2)}
+.sections .more-menu a{display:block;padding:7px 10px;border-radius:6px;color:var(--ink-2);font-size:var(--t-11);font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.sections .more-menu a:hover{background:var(--silver-1);color:var(--accent-fg);text-decoration:none}
+@media (max-width:860px){ .sections{margin-inline-start:0;width:100%;order:3} }
+.lang-switch .lang-link{border:1px solid var(--line,#28313b);border-radius:999px;padding:3px 9px;color:inherit;text-decoration:none;line-height:1.6}
+.lang-switch .lang-link.is-current{background:var(--accent-tint,#12303a);border-color:var(--accent-line,#27596a);font-weight:700}
+[dir="rtl"] table th,[dir="rtl"] table td{text-align:right}
+[dir="rtl"] .foot-links,[dir="rtl"] .brandbar,[dir="rtl"] .jump{direction:rtl}
+</style>
+<script>(function(){try{var t=localStorage.getItem("dfp-theme");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://doctorfixpro.vercel.app/#organization","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","description":"An index of Android custom ROM builds, recoveries and stock firmware files, one page per device, linking to the file its source publishes.","sameAs":["https://t.me/doctorfixpro_group"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://doctorfixpro.vercel.app/#website","name":"Doctor Fix Pro","url":"https://doctorfixpro.vercel.app/","inLanguage":["en","ar","ru"],"publisher":{"@id":"https://doctorfixpro.vercel.app/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://doctorfixpro.vercel.app/lookup/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<style>
+.sec-layer{margin:var(--s5) 0 var(--s4)}
+.sec-h{font-size:var(--t-13); text-transform:uppercase; letter-spacing:.08em; color:var(--muted-2); margin:0 0 var(--s3)}
+.sec-grid{display:grid; gap:var(--s3); grid-template-columns:repeat(auto-fill,minmax(232px,1fr)); list-style:none; margin:0; padding:0}
+.sec-card{margin:0}
+.sec-link{display:flex; flex-direction:column; gap:6px; height:100%; padding:var(--s4); border:1px solid var(--line); border-radius:var(--r); background:var(--card); box-shadow:var(--sh-1); text-decoration:none; color:var(--ink)}
+.sec-link:hover{border-color:var(--accent-line); box-shadow:var(--sh-2); text-decoration:none}
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:var(--s2)}
+.sec-name{font-size:var(--t-14); font-weight:700; color:var(--ink)}
+.sec-n{font-size:var(--t-11); font-variant-numeric:tabular-nums; color:var(--accent-fg); background:var(--accent-tint); border:1px solid var(--accent-line); border-radius:999px; padding:1px 7px}
+.sec-line{font-size:var(--t-13); color:var(--muted); line-height:1.45}
+html{scroll-behavior:smooth}
+.header{position:sticky; top:0; z-index:60; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:saturate(140%) blur(8px)}
+.nav{position:sticky; top:56px; z-index:55; background:color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter:blur(6px)}
+.top-link{position:fixed; inset-block-end:14px; inset-inline-end:14px; z-index:50; display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border:1px solid var(--line-2); border-radius:999px; background:var(--card); color:var(--ink-2); font-size:var(--t-12); font-weight:650; text-decoration:none; box-shadow:var(--sh-2)}
+.top-link:hover{border-color:var(--accent-line); color:var(--accent-fg); text-decoration:none}
+@media(max-width:640px){
+  .header{position:static}
+  .nav{position:sticky; top:0}
+  .top-link{inset-block-end:10px; inset-inline-end:10px; padding:6px 10px}
+  .sec-grid{grid-template-columns:1fr}
+  /* A phone header has to leave the screen to the page: tighter rows, the
+     language switch on one compact line, and the section row scrolls sideways
+     instead of wrapping into four lines. Every section stays on it. */
+  .header-in{padding-block:8px; gap:6px}
+  .brand span{display:none}
+  .header .header-in>a.btn{display:inline-flex; padding:0 8px; font-size:11px}
+  .lang-switch{margin:0; gap:3px; font-size:11px; overflow-x:auto; white-space:nowrap}
+  .lang-switch .lang-link{padding:2px 7px}
+  /* The status row already carries the language switch on a phone, so the
+     full-name language row under it is a duplicate: drop it and give the
+     space to the page. */
+  .header .lang-row .lang-switch{display:none}
+  /* Every section label has to sit fully inside a 320px phone: the row centres
+     its chips and keeps a gutter, and the chips themselves are trimmed. */
+  .header .sections{display:flex; flex-wrap:wrap; justify-content:center; overflow:visible;
+    gap:3px; padding:5px 10px; max-height:none; max-width:100%; box-sizing:border-box}
+  .header .sections .chip{flex:0 0 auto; white-space:nowrap; font-size:9.5px;
+    padding:0 5px; height:22px; line-height:22px; letter-spacing:.02em}
+  /* Narrower than 360px the brand and the status chips no longer share a line
+     without pushing a chip off the edge: give the status row its own line. */
+  .header .header-in{flex-wrap:wrap}
+  .header .head-meta{flex-wrap:wrap; justify-content:flex-start; max-width:100%; gap:4px}
+  .header .head-meta .chip, .header .head-meta .lang{font-size:10px; padding:0 6px}
+  .header .head-meta .langs{gap:2px}
+  .nav-in:empty{display:none}
+  .hero h1{font-size:26px}
+  .hero{padding-block:14px 6px}
+}
+.nav-in:empty{display:none}
+#statRange{unicode-bidi:isolate}
+@media print{ .top-link{display:none} }
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="wrap header-in">
+    <span class="mark" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 32 32" fill="none">
+        <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
+      </svg>
+    </span>
+    <div class="brand">
+      <h1>Doctor Fix Pro</h1>
+      <p>Прошивки и ROM для Android</p>
+    </div>
+    <div class="head-meta">
+      <a class="chip new" href="new.html"><span class="dot" aria-hidden="true"></span><span class="lbl-long" data-i18n="new_today">Что нового сегодня</span><span class="lbl-short" data-i18n="new_short">Новое сегодня</span><span class="lbl-mini" data-i18n="new_mini">New</span></a>
+      <span class="chip count"><span id="headCount">10,345</span> <span data-i18n="builds">сборок</span></span>
+      <span class="chip date"><span class="dot" aria-hidden="true"></span><span id="headDate">Updated</span></span>
+      <div class="langs" role="group" aria-label="Language" data-i18n-aria="lang">
+        <button type="button" class="lang" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang" data-lang="ar" aria-pressed="false">AR</button>
+        <button type="button" class="lang" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between light and dark" aria-pressed="false" title="Light or dark">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="wrap lang-row">
+  <nav class="lang-switch" aria-label="Language"><a class="lang-link" href="https://doctorfixpro.vercel.app/" hreflang="en" lang="en">English</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ar/" hreflang="ar" lang="ar">العربية</a><a class="lang-link is-current" href="https://doctorfixpro.vercel.app/ru/" hreflang="ru" lang="ru" aria-current="true">Русский</a><a class="lang-link" href="https://doctorfixpro.vercel.app/es/" hreflang="es" lang="es">Español</a><a class="lang-link" href="https://doctorfixpro.vercel.app/pt/" hreflang="pt" lang="pt">Português</a><a class="lang-link" href="https://doctorfixpro.vercel.app/id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>
+  <nav class="sections" aria-label="Sections"><a class="chip sect" href="new.html">Новое</a><a class="chip sect" href="flash.html">Прошивки и ROM</a><a class="chip sect" href="roms/index.html">Семейства ROM</a><a class="chip sect" href="firmware/index.html">Стоковые прошивки</a><a class="chip sect" href="devices.html">Все устройства</a><a class="chip sect" href="tools/index.html">Инструменты</a><a class="chip sect" href="guides/index.html">Руководства</a><a class="chip sect" href="learn/index.html">Обучение</a><a class="chip sect" href="lookup/index.html">Определить устройство</a><a class="chip sect" href="compare.html">Сравнение</a><a class="chip sect" href="check/index.html">Проверка обновлений</a><a class="chip sect" href="errors.html">Коды ошибок</a></nav>
+</div>
+</header>
+
+<nav class="nav" aria-label="Jump to a ROM family">
+  <div class="wrap nav-in" id="navIn"></div>
+</nav>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h2 data-i18n="hero_h">Все свежие сборки в одном чистом каталоге.</h2>
+    <p data-i18n="hero_p">Ночные сборки ROM, recovery и стоковые прошивки для Android-устройств, сгруппированные по семействам. Ищите по устройству или кодовому имени, фильтруйте по дате сборки и скачивайте прямо с официального зеркала.</p>
+    <a class="guide-link" href="#guide"><span data-i18n="guide_cta">Как прошить</span>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </a>
+  </section>
+
+  <section class="stats" aria-label="Index summary">
+    <div class="stat primary">
+      <div class="n" id="statItems">10,345</div>
+      <div class="l" data-i18n="stat_items">Записей</div>
+    </div>
+    <div class="stat">
+      <div class="n" id="statFams">15</div>
+      <div class="l" data-i18n="stat_fams">Семейств ROM</div>
+    </div>
+    <div class="stat">
+      <div class="n" id="statDevs">6,634</div>
+      <div class="l" data-i18n="stat_devs">Устройств</div>
+    </div>
+    <div class="stat wide">
+      <div class="n" id="statRange"><bdi>12 мар. 2013 г.</bdi> – <bdi>1 янв. 2027 г.</bdi></div>
+      <div class="l" data-i18n="stat_dates">Даты сборок, все источники</div>
+    </div>
+  </section>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <section class="sec-layer" aria-labelledby="sec-layer-h">
+    <h2 id="sec-layer-h" class="sec-h">Все сборки</h2>
+    <ul class="sec-grid">
+      <li class="sec-card" id="sec-today">
+        <a class="sec-link" href="../new.html">
+          <span class="sec-head"><span class="sec-name">Новое</span><span class="sec-n">44</span></span>
+          <span class="sec-line">Всё, что попало в каталог сегодня, по семействам.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-flash">
+        <a class="sec-link" href="../flash.html">
+          <span class="sec-head"><span class="sec-name">Прошивки и ROM</span><span class="sec-n">4,525</span></span>
+          <span class="sec-line">Кастомные ROM, recovery и прошивки — по строке на файл.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-roms">
+        <a class="sec-link" href="../roms/index.html">
+          <span class="sec-head"><span class="sec-name">Семейства ROM</span><span class="sec-n">18</span></span>
+          <span class="sec-line">Какие устройства поддерживает каждое семейство ROM.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-stock">
+        <a class="sec-link" href="../firmware/index.html">
+          <span class="sec-head"><span class="sec-name">Стоковые прошивки</span><span class="sec-n">5,820</span></span>
+          <span class="sec-line">Официальные прошивки по моделям, со ссылкой на источник.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-devices">
+        <a class="sec-link" href="../devices.html">
+          <span class="sec-head"><span class="sec-name">Все устройства</span><span class="sec-n">6,662</span></span>
+          <span class="sec-line">Все страницы устройств от A до Z, по кодовым именам.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-tools">
+        <a class="sec-link" href="../tools/index.html">
+          <span class="sec-head"><span class="sec-name">Инструменты</span><span class="sec-n">11</span></span>
+          <span class="sec-line">Инструменты прошивки и где производитель их публикует.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-guides">
+        <a class="sec-link" href="../posts.html">
+          <span class="sec-head"><span class="sec-name">Руководства</span><span class="sec-n">3</span></span>
+          <span class="sec-line">Пошаговые руководства по прошивке из документации производителей.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-compare">
+        <a class="sec-link" href="../compare.html">
+          <span class="sec-head"><span class="sec-name">Сравнение</span></span>
+          <span class="sec-line">Два телефона рядом: версии, семейства, прошивки.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-check">
+        <a class="sec-link" href="../check/index.html">
+          <span class="sec-head"><span class="sec-name">Проверка обновлений</span></span>
+          <span class="sec-line">Ваш телефон ещё получает обновления?</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-errors">
+        <a class="sec-link" href="../errors.html">
+          <span class="sec-head"><span class="sec-name">Коды ошибок</span><span class="sec-n">24</span></span>
+          <span class="sec-line">Что означает сообщение Odin, SP Flash Tool или fastboot.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-learn">
+        <a class="sec-link" href="../learn/index.html">
+          <span class="sec-head"><span class="sec-name">Обучение</span><span class="sec-n">10</span></span>
+          <span class="sec-line">Ремонт телефонов: инструменты, платы, неисправности зарядки, экраны.</span>
+        </a>
+      </li>
+      <li class="sec-card" id="sec-lookup">
+        <a class="sec-link" href="../lookup/index.html">
+          <span class="sec-head"><span class="sec-name">Определить устройство</span><span class="sec-n">6,662</span></span>
+          <span class="sec-line">Найдите модель по названию, кодовому имени или коду модели.</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <!--DEVICE-INDEX:START-->
+  <section class="devlinks" aria-label="Device pages">
+    <p class="devlinks-p">В каталоге 10,345 сборок Android для 6,634 устройств и кодовых имён в 15 семействах ROM, а также стоковые прошивки для 48 брендов. У каждого устройства своя страница со сборками, версиями ROM и recovery, датами сборки, размерами файлов и ссылками на скачивание, а полный список от A до Z — на <a href="devices.html">странице всех устройств</a>. Ищете ROM, прошивку или recovery по кодовому имени? Начните оттуда.</p>
+    <h3 class="devlinks-h">50 последних страниц устройств</h3>
+    <ul class="devlinks-list">
+      <li><a href="../device/aston.html">OnePlus 12R</a></li>
+      <li><a href="../device/astonc.html">OnePlus Ace 3</a></li>
+      <li><a href="../device/bangkk.html">Motorola Moto G84</a></li>
+      <li><a href="../device/barbet.html">Pixel 5a</a></li>
+      <li><a href="../device/bathena.html">Motorola Defy 2021</a></li>
+      <li><a href="../device/beyond1lte.html">Samsung Galaxy S10</a></li>
+      <li><a href="../device/cepheus.html">Xiaomi Mi 9</a></li>
+      <li><a href="../device/cmi.html">Mi 10 Pro</a></li>
+      <li><a href="../device/comet.html">Pixel 9 Pro Fold</a></li>
+      <li><a href="../device/coral.html">Pixel 4 XL</a></li>
+      <li><a href="../device/dre.html">OnePlus Nord N200</a></li>
+      <li><a href="../device/dubai.html">Motorola Edge 30</a></li>
+      <li><a href="../device/elish.html">Xiaomi Pad 5 Pro</a></li>
+      <li><a href="../device/f62.html">Samsung Galaxy F62/M62</a></li>
+      <li><a href="../device/hotdog.html">OnePlus 7T Pro</a></li>
+      <li><a href="../device/hotdogb.html">OnePlus 7T</a></li>
+      <li><a href="../device/husky.html">Pixel 8 Pro</a></li>
+      <li><a href="../device/instantnoodlep.html">OnePlus 8 Pro</a></li>
+      <li><a href="../device/iolite.html">Redmi Note 17 Pro 5G</a></li>
+      <li><a href="../device/kebab.html">OnePlus 8T</a></li>
+      <li><a href="../device/kirin.html">Sony Xperia 10</a></li>
+      <li><a href="../device/klee.html">POCOX8Pro</a></li>
+      <li><a href="../device/ktm.html">OnePlus Ace 6</a></li>
+      <li><a href="../device/lemonades.html">OnePlus 9R</a></li>
+      <li><a href="../device/lexus.html">OnePlus Nord 5</a></li>
+      <li><a href="../device/lynx.html">Pixel 7a</a></li>
+      <li><a href="../device/m5_tab.html">Banana Pi M5 (S905X3, eMMC Only) [Tablet]</a></li>
+      <li><a href="../device/mayfly.html">Xiaomi 12S</a></li>
+      <li><a href="../device/nicepool_rtk.html">Freebox Pop / TV (Realtek Wi-Fi/Bluetooth)</a></li>
+      <li><a href="../device/odin3portal.html">AYN Odin3 Portal</a></li>
+      <li><a href="../device/p26.html">Zinwa P26</a></li>
+      <li><a href="../device/panther.html">Pixel 7</a></li>
+      <li><a href="../device/pdx203.html">Sony Xperia 1 II</a></li>
+      <li><a href="../device/pdx235.html">Sony Xperia 10 V</a></li>
+      <li><a href="../device/pista.html">Realme GT7 Pro</a></li>
+      <li><a href="../device/pyrite.html">OSOM OV1</a></li>
+      <li><a href="../device/radxa0.html">Radxa Zero (S905Y2, eMMC Only) [Android TV]</a></li>
+      <li><a href="../device/radxa02_tab.html">Radxa Zero 2 (S905D3, eMMC Only) [Tablet]</a></li>
+      <li><a href="../device/sweet.html">Redmi Note 12 Pro 4G</a></li>
+      <li><a href="../device/taiko.html">Redmi Pad 2</a></li>
+      <li><a href="../device/tp1803.html">Nubia Mini 5G</a></li>
+      <li><a href="../device/tungsten.html">Amazon Fire HD 10 (2023)</a></li>
+      <li><a href="../device/vayu.html">POCO X3 Pro</a></li>
+      <li><a href="../device/yupei.html">Xiaomi Pad 8 / Xiaomi Pad 9</a></li>
+      <li><a href="../device/a73xq.html">Samsung Galaxy A73 5G</a></li>
+      <li><a href="../device/asteroids.html">Phone (3a) &amp;amp; (3a) Pro</a></li>
+      <li><a href="../device/aurora.html">Xiaomi 14 Ultra</a></li>
+      <li><a href="../device/avatrn.html">Motorola edge 2024</a></li>
+      <li><a href="../device/bangkok-uscc.html">bangkok-uscc</a></li>
+      <li><a href="../device/capri.html">Motorola Moto G10 &amp; G10 Power / Lenovo K13 Note</a></li>
+    </ul>
+  </section>
+  <!--DEVICE-INDEX:END-->
+
+  <section class="toolbar" aria-label="Search and filters">
+    <div class="field" id="searchWrap">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+      </svg>
+      <input id="q" type="search" placeholder="Search device or codename" autocomplete="off" spellcheck="false" aria-label="Search by device or codename" data-i18n-ph="search_ph" data-i18n-aria="search_ph">
+      <button class="clear" id="clearQ" type="button" aria-label="Clear search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="select">
+      <select id="dateSel" aria-label="Filter by build date" data-i18n-aria="all_dates">
+        <option value="" data-i18n="all_dates">Все даты сборок</option>
+      </select>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <div class="result-bar">
+    <span><span data-i18n="showing">Показано</span> <b id="shown">0</b> <span data-i18n="of">из</span> <b id="total">0</b> <span data-i18n="builds2">сборок</span></span>
+    <button class="link-btn" id="reset" type="button" data-i18n="reset">Сбросить фильтры</button>
+  </div>
+
+  <div id="sections">
+    <div class="sk" aria-hidden="true">
+      <div class="sk-head"></div>
+      <div class="sk-row"><div class="sk-bar" style="width:38%"></div><div class="sk-bar" style="width:14%"></div><div class="sk-bar" style="width:20%"></div></div>
+      <div class="sk-row"><div class="sk-bar" style="width:30%"></div><div class="sk-bar" style="width:16%"></div><div class="sk-bar" style="width:24%"></div></div>
+      <div class="sk-row"><div class="sk-bar" style="width:44%"></div><div class="sk-bar" style="width:12%"></div><div class="sk-bar" style="width:18%"></div></div>
+    </div>
+  </div>
+
+  <div class="empty" id="empty" role="status">
+    <div class="ico" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8.5 11h5"/>
+      </svg>
+    </div>
+    <h3 data-i18n="empty_h">По этим фильтрам ничего не найдено</h3>
+    <p data-i18n="empty_p">Попробуйте более короткий запрос, проверьте написание кодового имени или выберите другую дату сборки.</p>
+    <button class="btn" id="reset2" type="button" data-i18n="reset">Сбросить фильтры</button>
+  </div>
+
+  <section class="guide" id="guide" aria-labelledby="guide-h">
+    <div class="guide-head">
+      <h2 id="guide-h" data-i18n="guide_title">Как прошить: пошагово</h2>
+      <p data-i18n="guide_sub">Шесть коротких шагов для каждого семейства. Сначала прочитайте предупреждение в конце блока.</p>
+    </div>
+    <div class="guide-grid" id="guideGrid"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 32 32" fill="none">
+          <path d="M13.5 6h5v7.5H26v5h-7.5V26h-5v-7.5H6v-5h7.5z" fill="#2fb6cc"/>
+        </svg>
+      </span>
+      <div>
+        <strong>Doctor Fix Pro</strong>
+        <span data-i18n="foot_sub">Прошивки и ROM для Android &middot; каталог сборок</span>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="https://doctorfixpro.vercel.app/ru/flash.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+        Прошивки и ROM
+      </a>
+      <a href="https://doctorfixpro.vercel.app/posts.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        Руководства
+      </a>
+      <a href="https://doctorfixpro.vercel.app/ru/devices.html">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        Все устройства A-Z
+      </a>
+      <a href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2.9 1.4 5.5 3.7 7.2L5 22l3.9-1.9c1 .3 2 .4 3.1.4 5.5 0 10-4.1 10-9.2S17.5 2 12 2zm-4 10.6a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm4 0a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8zm4 0a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z"/></svg>
+        t.me/doctorfixpro_group
+      </a>
+      <a href="https://www.facebook.com/elfaresgsm" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 8.5V7c0-.7.5-1.2 1.2-1.2h1.4V3.2c-.8-.1-1.6-.2-2.4-.2-2.4 0-4 1.5-4 4.2v1.3H7v2.9h2.7V21h3.2v-9.6h2.7l.4-2.9z"/></svg>
+        Facebook
+      </a>
+      <a href="https://youtube.com/@doctorfixpro" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4L15.8 12z"/></svg>
+        YouTube
+      </a>
+      <a href="https://chat.whatsapp.com/BY2zWrMlq2C9rMYdRX61Zo" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8.9c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.3 0-.5.1-.6l.6-.7c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1 1.9-.7 3 .4 1.4 1.3 2.6 2.3 3.6 1.2 1.2 2.7 2 4.3 2.2.9.1 1.9-.2 2.5-1 .2-.3.3-.6.3-.9 0-.2 0-.3-.1-.4z"/></svg>
+        WhatsApp group
+      </a>
+      <a href="https://x.com/mfarouk2308" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.2l-7 8 7.8 10h-6l-4.7-6.1L5.4 21H2.2l7.4-8.5L2.2 3h6.1l4.3 5.6zm-1.1 16h1.8L7.7 4.8H5.8z"/></svg>
+        X
+      </a>
+      <a href="https://doctorfixprosite.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm3 4v3.2h4.2V7H7zm6.4 0v3.2H20V7h-6.6zM7 12.6v3.4h4.2v-3.4H7zm6.4 0v3.4H20v-3.4h-6.6z"/></svg>
+        Blog
+      </a>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p class="foot-note" data-i18n="foot_note">Ссылки LineageOS ведут на последнюю сборку для каждого устройства; старые сборки зеркало удаляет.</p>
+    <p data-i18n="foot_legal">Все ссылки ведут на исходные посты и открываются в новой вкладке.</p>
+    <p class="foot-risk" data-i18n="foot_risk">Прошивка на ваш риск. Сначала сделайте резервную копию.</p>
+    <p><a class="foot-broken" href="new.html" data-i18n="new_today">Что нового сегодня</a></p>
+    <p><a class="foot-broken" href="https://t.me/doctorfixpro_group" target="_blank" rel="noopener noreferrer" data-i18n="broken">Ссылка не работает? Напишите в группу</a></p>
+    <p class="copy">&copy; <span id="yr">2026</span> Doctor Fix Pro</p>
+  </div>
+</footer>
+
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="sheet-bg" id="sheetBg"></div>
+  <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+    <div class="sheet-top">
+      <div class="sheet-id">
+        <span class="sw" id="sheetDot" aria-hidden="true"></span>
+        <div>
+          <h2 id="sheetTitle"></h2>
+          <div class="sheet-sub"><span class="chip-mono" id="sheetCode"></span><span id="sheetFam"></span></div>
+        </div>
+      </div>
+      <button class="sheet-x" id="sheetX" type="button" data-i18n-aria="sheet_close" aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </aside>
+</div>
+
+<script>
+(function(){
+'use strict';
+/* ==== BUILD DATA START: the rows live in data/build-data.b64 (gzipped JSON in base64), decoded on load - do not edit by hand ==== */
+var DATA = [], HISTORY = {}, SECTIONS = [];
+var DATA_URL = "data/build-data.b64";
+/* ==== BUILD DATA END ==== */
+
+var MONTHS = {"en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "ar": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"], "ru": ["янв.", "февр.", "марта", "апр.", "мая", "июня", "июля", "авг.", "сент.", "окт.", "нояб.", "дек."]};
+var LANG = "ru";
+var STR = {"en": {"tagline": "Android flash &amp; ROMs", "builds": "builds", "builds2": "builds", "families": "Families", "hero_h": "Every fresh build, in one clean index.", "hero_p": "Nightly ROM, recovery and stock firmware builds for Android devices, grouped by family. Search by device or codename, narrow by build date, then download straight from the official mirror.", "stat_items": "Items indexed", "stat_fams": "ROM families", "stat_devs": "Devices", "stat_dates": "Build dates, all sources", "search_ph": "Search device or codename", "all_dates": "All build dates", "showing": "Showing", "of": "of", "reset": "Reset filters", "empty_h": "No builds match those filters", "empty_p": "Try a shorter search, check the codename spelling, or pick a different build date.", "updated": "Updated", "th_device": "Device", "th_code": "Codename", "th_rom": "ROM", "th_ver": "Version", "th_date": "Build date", "th_dl": "Download", "download": "Download", "source_post": "Source post", "no_link": "No link", "group": "Group", "group_title": "Join the Doctor Fix Pro group on Telegram", "foot_sub": "Android flash &amp; ROMs &middot; build index", "foot_note": "LineageOS links follow the latest build for each device; older builds are pruned by the mirror.", "foot_legal": "All download links point to the original source posts and open in a new tab.", "broken": "Broken link? Tell us in the group", "guide_cta": "How to flash", "guide_title": "How to flash", "guide_sub": "Six short steps per family. Read the warning at the bottom of each block before you start.", "step": "Step", "warn": "Before you start", "lang": "Language", "fam_xiaomi": "Xiaomi firmware", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashing is at your own risk. Back up your data first.", "details": "Builds and install steps", "sheet_builds": "Available builds", "sheet_flash": "How to flash this device", "sheet_loading": "Loading builds", "sheet_offline": "Could not reach the mirror just now, so this is the latest build saved in the page.", "sheet_nometa": "This source publishes no file size or checksum, so none is shown.", "sheet_latest": "Latest", "sheet_recovery": "Recovery image", "sheet_copy": "Copy SHA-256", "sheet_copied": "Copied", "sheet_close": "Close", "sheet_size": "Size", "sheet_open": "Open builds and install steps"}, "ar": {"tagline": "فلاشات ورومات أندرويد", "builds": "إصدار", "builds2": "إصدار", "families": "العائلات", "hero_h": "كل إصدار جديد، في مكان واحد مرتب.", "hero_p": "رومات نايتلي وريكفري وفيرموير رسمي لأجهزة أندرويد، مرتبة حسب العائلة. ابحث باسم الجهاز أو الكودنايم، حدّد تاريخ البناء، ونزّل مباشرة من المصدر الرسمي.", "stat_items": "عنصر مفهرس", "stat_fams": "عائلات الرومات", "stat_devs": "جهاز", "stat_dates": "تواريخ البناء، كل المصادر", "search_ph": "ابحث باسم الجهاز أو الكودنايم", "all_dates": "كل تواريخ البناء", "showing": "عرض", "of": "من", "reset": "إلغاء الفلاتر", "empty_h": "مفيش إصدارات مطابقة للفلاتر دي", "empty_p": "جرّب كلمة أقصر، أو راجع كتابة الكودنايم، أو اختار تاريخ بناء تاني.", "updated": "آخر تحديث", "th_device": "الجهاز", "th_code": "الكودنايم", "th_rom": "الروم", "th_ver": "الإصدار", "th_date": "تاريخ البناء", "th_dl": "التحميل", "download": "تحميل", "source_post": "البوست الأصلي", "no_link": "بدون لينك", "group": "الجروب", "group_title": "انضم لجروب Doctor Fix Pro على تليجرام", "foot_sub": "فلاشات ورومات أندرويد &middot; فهرس الإصدارات", "foot_note": "لينكات LineageOS بتتابع آخر إصدار لكل جهاز، والإصدارات الأقدم بيتشالها الميرور.", "foot_legal": "كل لينكات التحميل بتوصل للبوستات الأصلية وبتفتح في تاب جديد.", "broken": "الرابط مش شغال؟ قولنا في الجروب", "guide_cta": "طريقة التركيب", "guide_title": "طريقة التركيب خطوة بخطوة", "guide_sub": "ست خطوات قصيرة لكل عائلة. اقرأ التحذير اللي في آخر كل بلوك قبل ما تبدأ.", "step": "خطوة", "warn": "قبل ما تبدأ", "lang": "اللغة", "fam_xiaomi": "فيرموير شاومي", "fam_gapps": "تطبيقات جوجل", "fam_magisk": "ماجيسك", "foot_risk": "الفلاش على مسؤوليتك. اعمل باكب لبياناتك الأول.", "details": "الإصدارات وخطوات التركيب", "sheet_builds": "الإصدارات المتاحة", "sheet_flash": "طريقة تركيب الجهاز ده", "sheet_loading": "بنجيب الإصدارات", "sheet_offline": "مش قادرين نوصل للميرور دلوقتي، فده آخر إصدار محفوظ في الصفحة.", "sheet_nometa": "المصدر ده مابينشرش حجم الملف ولا checksum، فمفيش حاجة معروضة.", "sheet_latest": "الأحدث", "sheet_recovery": "ملف الريكفري", "sheet_copy": "انسخ SHA-256", "sheet_copied": "اتنسخ", "sheet_close": "إغلاق", "sheet_size": "الحجم", "sheet_open": "افتح الإصدارات وخطوات التركيب"}, "ru": {"tagline": "Прошивки и ROM для Android", "builds": "сборок", "builds2": "сборок", "families": "Семейства", "hero_h": "Все свежие сборки в одном чистом каталоге.", "hero_p": "Ночные сборки ROM, recovery и стоковые прошивки для Android-устройств, сгруппированные по семействам. Ищите по устройству или кодовому имени, фильтруйте по дате сборки и скачивайте прямо с официального зеркала.", "stat_items": "Записей", "stat_fams": "Семейств ROM", "stat_devs": "Устройств", "stat_dates": "Даты сборок, все источники", "search_ph": "Устройство или кодовое имя", "all_dates": "Все даты сборок", "showing": "Показано", "of": "из", "reset": "Сбросить фильтры", "empty_h": "По этим фильтрам ничего не найдено", "empty_p": "Попробуйте более короткий запрос, проверьте написание кодового имени или выберите другую дату сборки.", "updated": "Обновлено", "th_device": "Устройство", "th_code": "Кодовое имя", "th_rom": "ROM", "th_ver": "Версия", "th_date": "Дата сборки", "th_dl": "Скачать", "download": "Скачать", "source_post": "Исходный пост", "no_link": "Нет ссылки", "group": "Группа", "group_title": "Присоединиться к группе Doctor Fix Pro в Telegram", "foot_sub": "Прошивки и ROM для Android &middot; каталог сборок", "foot_note": "Ссылки LineageOS ведут на последнюю сборку для каждого устройства; старые сборки зеркало удаляет.", "foot_legal": "Все ссылки ведут на исходные посты и открываются в новой вкладке.", "broken": "Ссылка не работает? Напишите в группу", "guide_cta": "Как прошить", "guide_title": "Как прошить: пошагово", "guide_sub": "Шесть коротких шагов для каждого семейства. Сначала прочитайте предупреждение в конце блока.", "step": "Шаг", "warn": "Перед началом", "lang": "Язык", "fam_xiaomi": "Прошивки Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Прошивка на ваш риск. Сначала сделайте резервную копию.", "details": "Сборки и установка", "sheet_builds": "Доступные сборки", "sheet_flash": "Как прошить это устройство", "sheet_loading": "Загружаем сборки", "sheet_offline": "Не удалось связаться с зеркалом, поэтому показана последняя сборка, сохранённая в странице.", "sheet_nometa": "Этот источник не публикует размер файла и контрольную сумму, поэтому они не показаны.", "sheet_latest": "Последняя", "sheet_recovery": "Образ recovery", "sheet_copy": "Скопировать SHA-256", "sheet_copied": "Скопировано", "sheet_close": "Закрыть", "sheet_size": "Размер", "sheet_open": "Открыть сборки и шаги установки"}, "es": {"tagline": "Flasheo y ROMs para Android", "builds": "compilaciones", "builds2": "compilaciones", "families": "Familias", "hero_h": "Cada compilación nueva, en un solo índice ordenado.", "hero_p": "Compilaciones nocturnas de ROM, recovery y firmware oficial para dispositivos Android, agrupadas por familia. Busca por dispositivo o nombre en clave, filtra por fecha de compilación y descarga directamente desde el espejo oficial.", "stat_items": "Elementos indexados", "stat_fams": "Familias de ROM", "stat_devs": "Dispositivos", "stat_dates": "Fechas de compilación, todas las fuentes", "search_ph": "Buscar dispositivo o nombre en clave", "all_dates": "Todas las fechas de compilación", "showing": "Mostrando", "of": "de", "reset": "Borrar filtros", "empty_h": "Ninguna compilación coincide con esos filtros", "empty_p": "Prueba una búsqueda más corta, revisa el nombre en clave o elige otra fecha de compilación.", "updated": "Actualizado", "th_device": "Dispositivo", "th_code": "Nombre en clave", "th_rom": "ROM", "th_ver": "Versión", "th_date": "Fecha de compilación", "th_dl": "Descargar", "download": "Descargar", "source_post": "Publicación de origen", "no_link": "Sin enlace", "group": "Grupo", "group_title": "Únete al grupo de Doctor Fix Pro en Telegram", "foot_sub": "Flasheo y ROMs para Android &middot; índice de compilaciones", "foot_note": "Los enlaces de LineageOS siguen la última compilación de cada dispositivo; las anteriores las elimina el espejo.", "foot_legal": "Todos los enlaces de descarga apuntan a las publicaciones originales y se abren en una pestaña nueva.", "broken": "¿Enlace roto? Dínoslo en el grupo", "guide_cta": "Cómo flashear", "guide_title": "Cómo flashear", "guide_sub": "Seis pasos cortos por familia. Lee el aviso al final de cada bloque antes de empezar.", "step": "Paso", "warn": "Antes de empezar", "lang": "Idioma", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashear es bajo tu responsabilidad. Haz una copia de seguridad primero.", "details": "Compilaciones y pasos de instalación", "sheet_builds": "Compilaciones disponibles", "sheet_flash": "Cómo flashear este dispositivo", "sheet_loading": "Cargando compilaciones", "sheet_offline": "No se pudo contactar con el espejo ahora mismo, así que esta es la última compilación guardada en la página.", "sheet_nometa": "Esta fuente no publica tamaño ni suma de comprobación, así que no se muestran.", "sheet_latest": "Última", "sheet_recovery": "Imagen de recovery", "sheet_copy": "Copiar SHA-256", "sheet_copied": "Copiado", "sheet_close": "Cerrar", "sheet_size": "Tamaño", "sheet_open": "Ver compilaciones y pasos de instalación"}, "pt": {"tagline": "Flash e ROMs para Android", "builds": "compilações", "builds2": "compilações", "families": "Famílias", "hero_h": "Cada compilação nova, em um só índice organizado.", "hero_p": "Compilações noturnas de ROM, recovery e firmware oficial para aparelhos Android, agrupadas por família. Pesquise por aparelho ou nome em código, filtre por data da compilação e baixe direto do espelho oficial.", "stat_items": "Itens indexados", "stat_fams": "Famílias de ROM", "stat_devs": "Aparelhos", "stat_dates": "Datas de compilação, todas as fontes", "search_ph": "Pesquisar aparelho ou nome em código", "all_dates": "Todas as datas de compilação", "showing": "Mostrando", "of": "de", "reset": "Limpar filtros", "empty_h": "Nenhuma compilação corresponde a esses filtros", "empty_p": "Tente uma busca mais curta, confira o nome em código ou escolha outra data de compilação.", "updated": "Atualizado", "th_device": "Aparelho", "th_code": "Nome em código", "th_rom": "ROM", "th_ver": "Versão", "th_date": "Data da compilação", "th_dl": "Baixar", "download": "Baixar", "source_post": "Publicação de origem", "no_link": "Sem link", "group": "Grupo", "group_title": "Entre no grupo do Doctor Fix Pro no Telegram", "foot_sub": "Flash e ROMs para Android &middot; índice de compilações", "foot_note": "Os links do LineageOS seguem a compilação mais recente de cada aparelho; as anteriores são removidas pelo espelho.", "foot_legal": "Todos os links de download apontam para as publicações originais e abrem em uma nova aba.", "broken": "Link quebrado? Avise no grupo", "guide_cta": "Como flashear", "guide_title": "Como flashear", "guide_sub": "Seis passos curtos por família. Leia o aviso no fim de cada bloco antes de começar.", "step": "Passo", "warn": "Antes de começar", "lang": "Idioma", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashear é por sua conta e risco. Faça backup dos seus dados primeiro.", "details": "Compilações e passos de instalação", "sheet_builds": "Compilações disponíveis", "sheet_flash": "Como flashear este aparelho", "sheet_loading": "Carregando compilações", "sheet_offline": "Não foi possível acessar o espelho agora, então esta é a última compilação salva na página.", "sheet_nometa": "Esta fonte não publica tamanho nem checksum, então nenhum é mostrado.", "sheet_latest": "Mais recente", "sheet_recovery": "Imagem de recovery", "sheet_copy": "Copiar SHA-256", "sheet_copied": "Copiado", "sheet_close": "Fechar", "sheet_size": "Tamanho", "sheet_open": "Ver compilações e passos de instalação"}, "id": {"tagline": "Flash &amp; ROM Android", "builds": "build", "builds2": "build", "families": "Keluarga", "hero_h": "Setiap build baru, dalam satu indeks yang rapi.", "hero_p": "Build ROM, recovery, dan firmware resmi tiap malam untuk perangkat Android, dikelompokkan per keluarga. Cari berdasarkan perangkat atau nama kode, saring menurut tanggal build, lalu unduh langsung dari mirror resmi.", "stat_items": "Item terindeks", "stat_fams": "Keluarga ROM", "stat_devs": "Perangkat", "stat_dates": "Tanggal build, semua sumber", "search_ph": "Cari perangkat atau nama kode", "all_dates": "Semua tanggal build", "showing": "Menampilkan", "of": "dari", "reset": "Hapus filter", "empty_h": "Tidak ada build yang cocok dengan filter itu", "empty_p": "Coba pencarian yang lebih pendek, periksa ejaan nama kode, atau pilih tanggal build lain.", "updated": "Diperbarui", "th_device": "Perangkat", "th_code": "Nama kode", "th_rom": "ROM", "th_ver": "Versi", "th_date": "Tanggal build", "th_dl": "Unduh", "download": "Unduh", "source_post": "Postingan sumber", "no_link": "Tanpa tautan", "group": "Grup", "group_title": "Gabung grup Doctor Fix Pro di Telegram", "foot_sub": "Flash &amp; ROM Android &middot; indeks build", "foot_note": "Tautan LineageOS mengikuti build terbaru tiap perangkat; build lama dihapus oleh mirror.", "foot_legal": "Semua tautan unduhan mengarah ke postingan sumber asli dan terbuka di tab baru.", "broken": "Tautan rusak? Beri tahu kami di grup", "guide_cta": "Cara flash", "guide_title": "Cara flash", "guide_sub": "Enam langkah singkat per keluarga. Baca peringatan di akhir setiap blok sebelum mulai.", "step": "Langkah", "warn": "Sebelum mulai", "lang": "Bahasa", "fam_xiaomi": "Firmware Xiaomi", "fam_gapps": "GApps", "fam_magisk": "Magisk", "foot_risk": "Flashing adalah risiko Anda sendiri. Cadangkan data dulu.", "details": "Build dan langkah pemasangan", "sheet_builds": "Build yang tersedia", "sheet_flash": "Cara flash perangkat ini", "sheet_loading": "Memuat build", "sheet_offline": "Mirror tidak bisa dihubungi sekarang, jadi ini build terakhir yang tersimpan di halaman.", "sheet_nometa": "Sumber ini tidak menerbitkan ukuran atau checksum, jadi tidak ditampilkan.", "sheet_latest": "Terbaru", "sheet_recovery": "Image recovery", "sheet_copy": "Salin SHA-256", "sheet_copied": "Tersalin", "sheet_close": "Tutup", "sheet_size": "Ukuran", "sheet_open": "Lihat build dan langkah pemasangan"}};
+STR.en.more = "Show more"; STR.ar.more = "اعرض المزيد"; STR.ru.more = "Показать ещё";
+STR.en.new_today = "What's new today"; STR.ar.new_today = "الجديد النهاردة"; STR.ru.new_today = "Что нового сегодня";
+STR.en.new_short = "New today"; STR.ar.new_short = "جديد النهاردة"; STR.ru.new_short = "Новое сегодня";
+STR.en.new_mini = "New"; STR.ar.new_mini = "جديد"; STR.ru.new_mini = "Новое";
+STR.en.load_err_h = "Could not load the build list";
+STR.ar.load_err_h = "مش قادرين نحمّل قائمة الإصدارات";
+STR.ru.load_err_h = "Не удалось загрузить список сборок";
+STR.en.load_err_p = "The build list could not be loaded. Check the connection and reload the page.";
+STR.ar.load_err_p = "مش قادرين نحمّل قائمة الإصدارات. راجع الاتصال واعمل تحديث للصفحة.";
+STR.ru.load_err_p = "Не удалось загрузить список сборок. Проверьте соединение и обновите страницу.";
+STR.en.old_h = "This browser is too old for the page";
+STR.ar.old_h = "المتصفح ده قديم على الصفحة";
+STR.ru.old_h = "Этот браузер слишком старый для страницы";
+STR.en.old_p = "The build list is compressed, and this browser cannot open it. Open the site in a current Chrome, Safari, Firefox or Edge.";
+STR.ar.old_p = "قائمة الإصدارات مضغوطة، والمتصفح ده مش قادر يفتحها. افتح الموقع بكروم أو سفاري أو فايرفوكس أو إيدج حديث.";
+STR.ru.old_p = "Список сборок сжат, и этот браузер не может его открыть. Откройте сайт в актуальном Chrome, Safari, Firefox или Edge.";
+function T(k){ return (STR[LANG] && STR[LANG][k]) || STR.en[k] || k; }
+function famName(sc){ return (sc.i18n && STR[LANG] && STR[LANG][sc.i18n]) ? T(sc.i18n) : sc.name; }
+
+var $ = function(id){ return document.getElementById(id); };
+var esc = function(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
+function fmtDate(iso){
+  var p = String(iso).split("-");
+  if(p.length !== 3) return iso;
+  var M = MONTHS[LANG] || MONTHS.en;
+  return Number(p[2]) + " " + (M[Number(p[1])-1] || p[1]) + " " + p[0];
+}
+
+var ICON = {
+  dl: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></svg>',
+  ext: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>'
+};
+var ICON_COPY = '<svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>';
+
+var state = { q: "", date: "", shown: {} };
+var PAGE = 80;      /* rows rendered per family before the "show more" button */
+var lastSig = null;
+var qEl = $("q"), dateEl = $("dateSel"), sectionsEl = $("sections"),
+    navIn = $("navIn"), shownEl = $("shown"), emptyEl = $("empty");
+
+/* ---------- summary ---------- */
+function boot(){
+var devices = new Set(DATA.map(function(x){ return x.d.toLowerCase(); }));
+var dates = Array.from(new Set(DATA.map(function(x){ return x.b; }))).sort().reverse();
+function rangeLabel(){
+  if(!dates.length) return "\u2014";
+  var lo = dates[dates.length-1], hi = dates[0];
+  if(lo === hi) return fmtDate(hi);
+  var a = lo.split("-"), b = hi.split("-");
+  if(a[0] === b[0] && a[1] === b[1]){
+    var M = (MONTHS[LANG] || MONTHS.en)[Number(b[1]) - 1] || b[1];
+    return '<span dir="ltr">' + Number(a[2]) + "\u2013" + Number(b[2]) + '</span> ' + M + ' ' + b[0];
+  }
+  return fmtDate(lo) + " \u2013 " + fmtDate(hi);
+}
+$("statItems").textContent = (STATS ? STATS.builds : DATA.length).toLocaleString("en-US");
+$("statFams").textContent = STATS ? STATS.families : SECTIONS.length;
+$("statDevs").textContent = (STATS ? STATS.devices : devices.size).toLocaleString("en-US");
+$("statRange").innerHTML = rangeLabel();
+$("total").textContent = DATA.length;
+$("headCount").textContent = (STATS ? STATS.builds : DATA.length).toLocaleString("en-US");
+var TODAY = (function(){ var d = new Date(); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); })();
+function headDate(){ $("headDate").innerHTML = '<span class="u-lbl">' + esc(T("updated")) + ' </span>' + esc(fmtDate(TODAY)); }
+headDate();
+$("yr").textContent = new Date().getFullYear();
+dates.forEach(function(d){
+  var o = document.createElement("option");
+  o.value = d; o.textContent = fmtDate(d);
+  dateEl.appendChild(o);
+});
+
+/* ---------- jump nav ---------- */
+function buildNav(){
+  navIn.innerHTML = SECTIONS.length ? '<span class="nav-lbl">' + esc(T("families")) + '</span>' : '';
+  SECTIONS.forEach(function(sc){
+    var a = document.createElement("a");
+    a.className = "pill";
+    a.href = "#sec-" + sc.id;
+    a.dataset.fam = sc.id;
+    a.innerHTML = '<span class="sw" style="background:' + sc.color + '"></span>' +
+                  '<span class="pill-lbl">' + esc(famName(sc)) + '</span>' +
+                  '<span class="n">0</span>';
+    navIn.appendChild(a);
+  });
+}
+
+/* ---------- rendering ---------- */
+function matches(x){
+  if(state.date && x.b !== state.date) return false;
+  var q = state.q.trim().toLowerCase();
+  if(!q) return true;
+  var hay = (x.d + " " + x.c + " " + x.r + " " + x.v + " " + x.f).toLowerCase();
+  return q.split(/\s+/).every(function(t){ return hay.indexOf(t) !== -1; });
+}
+
+var GROUP_URL = 'https://t.me/doctorfixpro_group';
+
+function rowHTML(x, color){
+  var dl = x.u
+    ? '<a class="btn" href="' + esc(x.u) + '" target="_blank" rel="noopener noreferrer">' + esc(T("download")) + ICON.dl + '</a>'
+    : (x.s
+      ? '<a class="btn ghost" href="' + esc(x.s) + '" target="_blank" rel="noopener noreferrer">' + esc(T("source_post")) + ICON.ext + '</a>'
+      : '<span class="btn off">' + esc(T("no_link")) + '</span>');
+  var src = x.u
+    ? '<a class="post" href="' + GROUP_URL + '" target="_blank" rel="noopener noreferrer" title="' + esc(T("group_title")) + '" aria-label="' + esc(T("group_title")) + '"><span class="post-lbl">' + esc(T("group")) + '</span>' + ICON.ext + '</a>'
+    : "";
+  var meta = "";
+  if(x.z) meta += '<span class="sz" dir="ltr">' + fmtBytes(x.z) + '</span>';
+  if(x.h) meta += (meta ? '<span class="dot" aria-hidden="true">&middot;</span>' : '') +
+    '<button type="button" class="hash" data-hash="' + esc(x.h) + '" aria-label="' + esc(T("sheet_copy")) + '" title="' + esc(T("sheet_copy")) + '"><span class="cp-lbl">SHA-256</span>' + ICON_COPY + '</button>';
+  var metaHTML = meta ? '<div class="dl-meta">' + meta + '</div>' : '';
+  return '<tr>' +
+    '<td class="dev-cell"><button type="button" class="dev-btn" data-c="' + esc(x.c) + '" data-f="' + esc(x.f) + '" title="' + esc(T("details")) + '" aria-label="' + esc(x.d) + ' - ' + esc(T("sheet_open")) + '">' + esc(x.d) + '</button></td>' +
+    '<td data-label="' + esc(T("th_code")) + '"><span class="chip-mono">' + esc(x.c) + '</span></td>' +
+    '<td data-label="' + esc(T("th_rom")) + '"><span class="rom-cell"><span class="sw" style="background:' + color + '"></span><span>' + esc(x.r) + '</span></span></td>' +
+    '<td data-label="' + esc(T("th_ver")) + '"><span class="chip-mono ver">' + esc(x.v) + '</span></td>' +
+    '<td class="date-cell" data-label="' + esc(T("th_date")) + '">' + fmtDate(x.b) + '</td>' +
+    '<td class="act-cell" data-label="' + esc(T("th_dl")) + '">' + dl + src + metaHTML + '</td>' +
+  '</tr>';
+}
+
+function sectionHTML(sc, items, total){
+  var rows = "";
+  for(var i = 0; i < items.length; i++) rows += rowHTML(items[i], sc.color);
+  return '<section class="sec" id="sec-' + sc.id + '" aria-labelledby="h-' + sc.id + '">' +
+    '<div class="sec-head">' +
+      '<span class="sw" style="background:' + sc.color + '"></span>' +
+      '<h3 id="h-' + sc.id + '">' + esc(famName(sc)) + '</h3>' +
+      '<span class="sec-count">' + total + '</span>' +
+      (sc.rom === sc.name ? '' : '<span class="sec-rom">' + esc(sc.rom) + '</span>') +
+    '</div>' +
+    '<table class="tbl">' +
+      '<colgroup><col class="c-dev"><col class="c-code"><col class="c-rom"><col class="c-ver"><col class="c-date"><col class="c-act"></colgroup>' +
+      '<thead><tr><th scope="col">' + esc(T("th_device")) + '</th><th scope="col">' + esc(T("th_code")) + '</th><th scope="col">' + esc(T("th_rom")) + '</th>' +
+      '<th scope="col">' + esc(T("th_ver")) + '</th><th scope="col">' + esc(T("th_date")) + '</th><th scope="col">' + esc(T("th_dl")) + '</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody>' +
+    '</table>' +
+    (total > items.length
+      ? '<div class="more-row"><button type="button" class="more" data-fam="' + sc.id + '">' + esc(T("more")) +
+        ' <span class="more-n">' + (total - items.length) + '</span></button></div>'
+      : '') +
+  '</section>';
+}
+
+function render(){
+  var sig = state.q + "|" + state.date + "|" + LANG;
+  if(sig !== lastSig){ state.shown = {}; lastSig = sig; }
+  var list = DATA.filter(matches);
+  var html = "";
+  SECTIONS.forEach(function(s){
+    var items = list.filter(function(x){ return x.f === s.name; });
+    var pill = navIn.querySelector('.pill[data-fam="' + s.id + '"]');
+    if(pill){
+      pill.querySelector(".n").textContent = items.length;
+      pill.setAttribute("aria-disabled", items.length ? "false" : "true");
+    }
+    if(items.length) html += sectionHTML(s, items.slice(0, state.shown[s.id] || PAGE), items.length);
+  });
+  sectionsEl.innerHTML = html;
+  shownEl.textContent = list.length;
+  emptyEl.classList.toggle("show", list.length === 0);
+  var dirty = !!(state.q || state.date);
+  $("reset").classList.toggle("show", dirty);
+  $("searchWrap").classList.toggle("has-value", !!state.q);
+  measure();
+  spy();
+}
+
+/* ---------- sticky geometry + scroll spy ---------- */
+function stickPx(){
+  var headEl = document.querySelector(".header");
+  var h = (getComputedStyle(headEl).position === "sticky") ? headEl.offsetHeight : 0;
+  var n = document.querySelector(".nav").offsetHeight;
+  return { h: h, n: n, total: h + n };
+}
+function measure(){
+  var g = stickPx();
+  var root = document.documentElement.style;
+  root.setProperty("--h-head", document.querySelector(".header").offsetHeight + "px");
+  root.setProperty("--h-nav", g.n + "px");
+  root.setProperty("--stick", g.total + "px");
+}
+var raf = null;
+function spy(){
+  var off = stickPx().total + 8;
+  var cur = null;
+  var secs = sectionsEl.querySelectorAll(".sec");
+  for(var i = 0; i < secs.length; i++){
+    if(secs[i].getBoundingClientRect().top - off <= 4) cur = secs[i].id;
+  }
+  var pills = navIn.querySelectorAll(".pill");
+  for(var j = 0; j < pills.length; j++){
+    var on = !!cur && pills[j].getAttribute("href") === "#" + cur;
+    pills[j].classList.toggle("active", on);
+    if(on) pills[j].setAttribute("aria-current", "true");
+    else pills[j].removeAttribute("aria-current");
+  }
+}
+window.addEventListener("scroll", function(){
+  if(!raf) raf = requestAnimationFrame(function(){ raf = null; spy(); });
+}, { passive: true });
+window.addEventListener("resize", function(){ measure(); spy(); });
+
+/* ---------- controls ---------- */
+var t = null;
+qEl.addEventListener("input", function(){
+  clearTimeout(t);
+  t = setTimeout(function(){ state.q = qEl.value; render(); }, 90);
+});
+$("clearQ").addEventListener("click", function(){ qEl.value = ""; state.q = ""; render(); qEl.focus(); });
+dateEl.addEventListener("change", function(){ state.date = dateEl.value; render(); });
+function resetAll(){
+  state.q = ""; state.date = "";
+  qEl.value = ""; dateEl.value = "";
+  render();
+}
+$("reset").addEventListener("click", resetAll);
+$("reset2").addEventListener("click", resetAll);
+sectionsEl.addEventListener("click", function(e){
+  var b = e.target && e.target.closest ? e.target.closest("button.more") : null;
+  if(!b) return;
+  var id = b.getAttribute("data-fam");
+  state.shown[id] = (state.shown[id] || PAGE) + PAGE;
+  render();
+});
+
+
+/* ---------- install guide ---------- */
+var D_ROM = {"en": ["Back up everything first, then turn on <b>OEM unlocking</b> and <b>USB debugging</b> in Developer options.", "Unlock the bootloader with <code>fastboot flashing unlock</code>. This wipes the phone completely.", "Download the zip for your <b>exact codename</b> and copy it to the phone storage.", "Flash the {rec} recovery image with <code>fastboot flash recovery</code>, then boot straight into recovery.", "In recovery: <b>Factory reset / Format data</b>, then <b>Apply update &rarr; ADB sideload</b> and sideload the zip.", "Reboot and wait 5 to 10 minutes for the first boot. Do not pull the battery or unplug while it boots."], "ar": ["اعمل باكب لكل حاجة الأول، وبعدين شغّل <b>OEM unlocking</b> و<b>USB debugging</b> من Developer options.", "افتح البوت لودر بـ<code>fastboot flashing unlock</code>. الخطوة دي بتمسح الجهاز بالكامل.", "نزّل الـzip بتاع <b>الكودنايم بتاعك بالظبط</b> وانقله لذاكرة الموبايل.", "فلّش ريكفري {rec} بـ<code>fastboot flash recovery</code>، وبعدين ادخل الريكفري على طول.", "جوه الريكفري: <b>Format data</b>، وبعدها <b>Apply update &rarr; ADB sideload</b> واعمل سايدلود للـzip.", "اعمل ريبوت واستنى من ٥ لـ١٠ دقايق لأول إقلاع. متشيلش البطارية ومتفصلش الكابل وانت بتقلع."], "ru": ["Сначала сделайте резервную копию, затем включите <b>OEM unlocking</b> и <b>USB debugging</b> в меню для разработчиков.", "Разблокируйте загрузчик командой <code>fastboot flashing unlock</code>. Это полностью сотрёт данные телефона.", "Скачайте zip для <b>своего кодового имени</b> и скопируйте его в память телефона.", "Прошейте recovery {rec} командой <code>fastboot flash recovery</code> и сразу загрузитесь в recovery.", "В recovery: <b>Format data</b>, затем <b>Apply update &rarr; ADB sideload</b> и отправьте zip по ADB.", "Перезагрузите и подождите 5-10 минут до первой загрузки. Не отключайте кабель и не вынимайте батарею."]};
+var W_ROM = {"en": "Never relock the bootloader while a custom ROM is installed, and never flash a zip built for another codename. Formatting data erases photos and files, so keep the battery above 50% and the cable connected.", "ar": "متعملش relock للبوت لودر وانت على روم مخصص، ومتفلّش zip معمول لكودنايم تاني. الفورمات بيمسح الصور والملفات، فخلي البطارية فوق ٥٠٪ والكابل موصول.", "ru": "Никогда не блокируйте загрузчик заново с установленным кастомным ROM и не прошивайте zip от другого кодового имени. Format data стирает фото и файлы, поэтому держите заряд выше 50% и не отключайте кабель."};
+var D_XIAOMI = {"en": ["Back up everything and note the <b>exact codename and region</b> of the phone (for example <code>fuxi</code>, China or Global).", "Unlock the bootloader with Mi Unlock. The waiting period (usually 7 days) has to pass first.", "Download the <b>fastboot .tgz</b> for that device and region. The recovery zip is a different file and will not work here.", "Install MiFlash on Windows, or unpack the tgz and use <code>fastboot</code> on Linux or macOS.", "Boot the phone into fastboot (Volume Down + Power), connect USB, then run <code>flash_all</code> (MiFlash) or <code>flash_all.sh</code>.", "Do not unplug until it finishes. The first boot can take 10 minutes or more."], "ar": ["اعمل باكب واكتب <b>الكودنايم والمنطقة</b> بالظبط (مثلاً <code>fuxi</code>، الصين أو Global).", "افتح البوت لودر بـMi Unlock. لازم تعدّي فترة الانتظار (عادة ٧ أيام).", "نزّل ملف <b>fastboot بصيغة tgz</b> بتاع الجهاز والمنطقة دول. الـzip بتاع الريكفري ملف تاني ومش هينفع هنا.", "نصّب MiFlash على ويندوز، أو فك الـtgz واستخدم <code>fastboot</code> على لينكس أو ماك.", "دخّل الموبايل fastboot (زر الصوت تحت + الباور)، وصّل USB، وبعدين شغّل <code>flash_all</code> أو <code>flash_all.sh</code>.", "متفصلش الكابل لحد ما يخلص. أول إقلاع ممكن ياخد ١٠ دقايق أو أكتر."], "ru": ["Сделайте резервную копию и запишите <b>точное кодовое имя и регион</b> телефона (например <code>fuxi</code>, China или Global).", "Разблокируйте загрузчик через Mi Unlock. Сначала нужно выждать период ожидания (обычно 7 дней).", "Скачайте <b>fastboot-архив .tgz</b> именно для этого устройства и региона. Recovery-zip — другой файл, здесь он не подойдёт.", "Установите MiFlash на Windows либо распакуйте tgz и используйте <code>fastboot</code> в Linux или macOS.", "Загрузите телефон в fastboot (Громкость вниз + Питание), подключите USB и запустите <code>flash_all</code> (MiFlash) или <code>flash_all.sh</code>.", "Не отключайте кабель до завершения. Первая загрузка может занять 10 минут и больше."]};
+var W_XIAOMI = {"en": "Anti-rollback protection can hard-brick the phone if you flash older firmware, and another device's firmware will not boot. Relock the bootloader only on full stock firmware.", "ar": "حماية anti-rollback ممكن تحرق الجهاز لو نزّلت فيرموير أقدم، وفيرموير جهاز تاني مش هيقلع أصلاً. متعملش relock غير وانت على فيرموير ستوك بالكامل.", "ru": "Защита anti-rollback может превратить телефон в кирпич при прошивке более старой версии, а прошивка от другого устройства просто не загрузится. Блокируйте загрузчик только на полностью стоковой прошивке."};
+var D_GAPPS = {"en": ["Flash the ROM zip first and let it boot once, so the system is set up before Google apps are added.", "Download the MindTheGapps zip that matches the <b>Android version</b> of the ROM and the architecture of the phone (arm64 on most devices).", "Boot into recovery and open <b>Apply update &rarr; ADB sideload</b>.", "Sideload the GApps zip with <code>adb sideload</code> right after the ROM, without wiping or rebooting in between.", "Reboot and give it 5 to 10 minutes: the first start with Google services is slower.", "Open the Play Store and sign in. If it keeps closing, format data and flash the ROM and GApps again in one pass."], "ar": ["فلّش الـROM الأول وسيبه يقلع مرة، عشان النظام يظبط قبل ما تضيف تطبيقات جوجل.", "نزّل MindTheGapps اللي بيطابق <b>إصدار أندرويد</b> بتاع الروم ومعمارية الجهاز (arm64 في أغلب الأجهزة).", "ادخل الريكفري وافتح <b>Apply update &rarr; ADB sideload</b>.", "اعمل سايدلود للـGApps بـ<code>adb sideload</code> بعد الروم على طول، من غير فورمات ولا ريبوت في النص.", "اعمل ريبوت واستنى من ٥ لـ١٠ دقايق: أول إقلاع مع خدمات جوجل بياخد وقت أطول.", "افتح Play Store واعمل تسجيل دخول. لو بيفضل يقفل، اعمل Format data وفلّش الروم والـGApps تاني مرة واحدة."], "ru": ["Сначала прошейте zip с ROM и дайте системе один раз загрузиться, прежде чем добавлять сервисы Google.", "Скачайте MindTheGapps для <b>версии Android</b> этого ROM и архитектуры телефона (arm64 у большинства устройств).", "Загрузитесь в recovery и откройте <b>Apply update &rarr; ADB sideload</b>.", "Отправьте zip с GApps через <code>adb sideload</code> сразу после ROM, без форматирования и перезагрузки между ними.", "Перезагрузите и подождите 5-10 минут: первая загрузка с сервисами Google идёт дольше.", "Откройте Play Store и войдите в аккаунт. Если он закрывается, сделайте Format data и прошейте ROM и GApps заново за один проход."]};
+var W_GAPPS = {"en": "The package has to match the ROM's Android version. A zip for another version, or sideloading after the system is already set up, can leave the phone stuck on the boot animation.", "ar": "الباكدج لازم يطابق إصدار أندرويد بتاع الروم. ملف لإصدار تاني، أو سايدلود بعد ما النظام ظبط، ممكن يخلّي الموبايل واقف على أنيميشن الإقلاع.", "ru": "Пакет должен совпадать с версией Android в ROM. Архив для другой версии или sideload после того, как система уже настроена, могут оставить телефон на заставке загрузки."};
+var D_MAGISK = {"en": ["Download the Magisk APK from the official release page and install it on the phone.", "Copy the ROM's <code>boot.img</code> (or <code>init_boot.img</code>, if that is what the build ships) to the phone storage.", "In Magisk tap <b>Install &rarr; Select and patch a file</b> and choose that image.", "Copy the patched <code>magisk_patched-*.img</code> back to the computer.", "Flash it with <code>fastboot flash boot magisk_patched.img</code> and reboot.", "Open Magisk and let it finish the setup. Patch again after every ROM update, because a new boot image drops root."], "ar": ["نزّل APK بتاع Magisk من صفحة الإصدارات الرسمية ونصّبه على الموبايل.", "انقل <code>boot.img</code> بتاع الروم (أو <code>init_boot.img</code> لو ده اللي في البيلد) لذاكرة الموبايل.", "جوه Magisk اضغط <b>Install &rarr; Select and patch a file</b> واختار الصورة دي.", "انقل <code>magisk_patched-*.img</code> اللي اتعدّل تاني للكمبيوتر.", "فلّشه بـ<code>fastboot flash boot magisk_patched.img</code> واعمل ريبوت.", "افتح Magisk وسيبه يخلّص الإعداد. اعمل باتش تاني بعد كل تحديث روم، لأن صورة البوت الجديدة بتشيل الروت."], "ru": ["Скачайте APK Magisk со страницы официальных релизов и установите его на телефон.", "Скопируйте <code>boot.img</code> из ROM (или <code>init_boot.img</code>, если в сборке есть он) в память телефона.", "В Magisk нажмите <b>Install &rarr; Select and patch a file</b> и выберите этот образ.", "Скопируйте пропатченный <code>magisk_patched-*.img</code> обратно на компьютер.", "Прошейте его командой <code>fastboot flash boot magisk_patched.img</code> и перезагрузитесь.", "Откройте Magisk и дайте ему завершить настройку. После каждого обновления ROM патчите заново: новый boot-образ снимает root."]};
+var W_MAGISK = {"en": "Root breaks banking apps, some games and OTA updates, and it voids the warranty. Never patch an image from another device or another build, and keep the original boot image so you can restore it.", "ar": "الروت بيكسر تطبيقات البنوك وبعض الألعاب وتحديثات OTA، وبيلغي الضمان. متعملش باتش لصورة من جهاز تاني أو بيلد تاني، واحتفظ بصورة البوت الأصلية عشان ترجعها.", "ru": "Root ломает банковские приложения, часть игр и OTA-обновления, а также снимает гарантию. Никогда не патчите образ от другого устройства или другой сборки и сохраняйте исходный boot-образ, чтобы вернуть всё назад."};
+var STEPS = {"rom": D_ROM, "xiaomi": D_XIAOMI, "gapps": D_GAPPS, "magisk": D_MAGISK};
+var WARNS = {"rom": W_ROM, "xiaomi": W_XIAOMI, "gapps": W_GAPPS, "magisk": W_MAGISK};
+var GUIDE_FAM = {"lineageos": {"rec": "LineageOS", "note": {}}, "crdroid": {"rec": "crDroid", "note": {}}, "pixelos": {"rec": "PixelOS", "note": {}}, "evolution": {"rec": "Evolution X", "note": {}}, "infinity": {"rec": "Project Infinity X", "note": {"en": "GAPPS and VANILLA builds are separate files: pick the one you want before sideloading.", "ar": "نسخ GAPPS وVANILLA ملفات مختلفة: اختار اللي انت عايزه قبل السايدلود.", "ru": "Сборки GAPPS и VANILLA — разные файлы: выберите нужную до sideload."}}, "xiaomi": {"rec": "Xiaomi firmware", "kind": "xiaomi", "note": {}}, "gapps": {"rec": "MindTheGapps", "kind": "gapps", "note": {"en": "Pick the package for the Android version of your ROM; arm64 covers most phones.", "ar": "اختار الباكدج اللي يطابق إصدار أندرويد بتاع الروم؛ نسخة arm64 بتغطي أغلب الموبايلات.", "ru": "Выберите пакет под версию Android вашего ROM; arm64 подходит большинству телефонов."}}, "magisk": {"rec": "Magisk", "kind": "magisk", "note": {"en": "Root is optional. Skip this family if you do not need it.", "ar": "الروت اختياري. متعملهوش لو مش محتاجه.", "ru": "Root не обязателен. Пропустите это семейство, если он не нужен."}}};
+
+function renderGuide(){
+  var g = $("guideGrid");
+  if(!g) return;
+  var html = "";
+  SECTIONS.forEach(function(sc){
+    var fam = GUIDE_FAM[sc.id] || {};
+    var kind = fam.kind || "rom";
+    var steps = (STEPS[kind] || STEPS.rom)[LANG];
+    var warn  = (WARNS[kind] || WARNS.rom)[LANG];
+    var rec   = fam.rec || sc.name;
+    var note  = (fam.note && fam.note[LANG]) || "";
+    var lis = "";
+    for(var i = 0; i < steps.length; i++){
+      lis += "<li>" + steps[i].replace(/\{rec\}/g, esc(rec)) + "</li>";
+    }
+    html += '<article class="g-card">' +
+      '<div class="g-head"><span class="sw" style="background:' + sc.color + '"></span><h3>' + esc(famName(sc)) + '</h3></div>' +
+      (note ? '<p class="g-note">' + note + '</p>' : '') +
+      '<ol class="g-steps">' + lis + '</ol>' +
+      '<p class="g-warn"><b>' + esc(T("warn")) + ':</b> ' + warn + '</p>' +
+    '</article>';
+  });
+  g.innerHTML = html;
+}
+
+/* ---------- language ---------- */
+function initialLang(){
+  /* the twin keeps its own language; the switch links to the other one */
+  return "en";
+}
+function setLang(l, quiet){
+  if(!STR[l]) l = "en";
+  LANG = l;
+  var rtl = (l === "ar");
+  document.documentElement.lang = l;
+  document.documentElement.dir = rtl ? "rtl" : "ltr";
+  var n1 = document.querySelectorAll("[data-i18n]");
+  for(var i = 0; i < n1.length; i++){
+    var k1 = n1[i].getAttribute("data-i18n");
+    if(STR[l][k1]) n1[i].innerHTML = STR[l][k1];
+  }
+  var n2 = document.querySelectorAll("[data-i18n-ph]");
+  for(var j = 0; j < n2.length; j++){
+    var k2 = n2[j].getAttribute("data-i18n-ph");
+    if(STR[l][k2]) n2[j].setAttribute("placeholder", STR[l][k2]);
+  }
+  var n3 = document.querySelectorAll("[data-i18n-aria]");
+  for(var m = 0; m < n3.length; m++){
+    var k3 = n3[m].getAttribute("data-i18n-aria");
+    if(STR[l][k3]) n3[m].setAttribute("aria-label", STR[l][k3]);
+  }
+  var lb = document.querySelectorAll(".lang");
+  for(var b = 0; b < lb.length; b++) lb[b].setAttribute("aria-pressed", lb[b].dataset.lang === l ? "true" : "false");
+  var keep = dateEl.value;
+  while(dateEl.options.length > 1) dateEl.remove(1);
+  dates.forEach(function(d){ var o = document.createElement("option"); o.value = d; o.textContent = fmtDate(d); dateEl.appendChild(o); });
+  dateEl.value = (keep && dates.indexOf(keep) >= 0) ? keep : "";
+  state.date = dateEl.value;
+  buildNav();
+  $("statRange").innerHTML = rangeLabel();
+  $("statItems").textContent = (STATS ? STATS.builds : DATA.length).toLocaleString("en-US");
+  $("statFams").textContent = STATS ? STATS.families : SECTIONS.length;
+  $("statDevs").textContent = (STATS ? STATS.devices : devices.size).toLocaleString("en-US");
+  headDate();
+  renderGuide();
+  render();
+  measure(); spy();
+  if(window.__sheetRefresh) window.__sheetRefresh();
+  if(!quiet){ /* no persistence on the language twins */ }
+}
+var langBtns = document.querySelectorAll(".lang");
+for(var q = 0; q < langBtns.length; q++){
+  langBtns[q].addEventListener("click", function(){ setLang(this.getAttribute("data-lang")); });
+}
+
+setLang(initialLang(), true);
+
+measure();
+spy();
+
+/* ---------- keep the LineageOS links on each device's latest build ---------- */
+(function liveLineage(){
+  var rows = DATA.filter(function(x){ return x.f === "LineageOS" && x.c; });
+  if(!rows.length || typeof fetch !== "function") return;
+  if(navigator.onLine === false) return;
+  /* The page is rebuilt every day, so only the few rows that are still old need
+     a live check. Refreshing all of them here would fire hundreds of API calls
+     per visitor. */
+  var cutoff = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+  rows = rows.filter(function(x){ return String(x.b) < cutoff; })
+             .sort(function(a, b){ return String(a.b).localeCompare(String(b.b)); })
+             .slice(0, 12);
+  if(!rows.length) return;
+  var MAX = 5, queue = rows.slice(), running = 0, settled = 0, changed = 0;
+
+  function api(code, upper){
+    var ctl = (typeof AbortController === "function") ? new AbortController() : null;
+    var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 5000) : null;
+    var url = "https://download.lineageos.org/api/v2/devices/" +
+      encodeURIComponent(upper ? code.toUpperCase() : code) + "/builds";
+    var opts = { cache: "no-store", mode: "cors" };
+    if(ctl) opts.signal = ctl.signal;
+    return fetch(url, opts).then(function(r){
+      if(timer) clearTimeout(timer);
+      if(!r.ok) throw new Error("http");
+      return r.json();
+    }).catch(function(e){ if(timer) clearTimeout(timer); throw e; });
+  }
+
+  function one(x){
+    return api(x.c, false).then(function(list){
+      if(!list || !list.length) return api(x.c, true);
+      return list;
+    }).then(function(list){
+      if(!list || !list.length) return;
+      var b = list[0] || {}, fs = b.files || [], zf = null, rf = null;
+      for(var i = 0; i < fs.length; i++){
+        var nm = fs[i].filename || "";
+        if(!zf && /\.zip$/.test(nm)) zf = fs[i];
+        if(!rf && nm === "recovery.img") rf = fs[i];
+      }
+      zf = zf || fs[0] || {};
+      var f = zf;
+      var url = f.url, fn = f.filename || "", date = b.date || "";
+      if(!url || !date || !x.b) return;
+      if(date <= x.b) return;
+      var m = /^lineage-([0-9.]+)-/.exec(fn);
+      x.u = url;
+      if(f.size) x.z = f.size;
+      if(f.sha256) x.h = f.sha256;
+      x.ri = rf ? rf.url : "";
+      x.rz = (rf && rf.size) ? rf.size : 0;
+      if(m && m[1]) x.v = m[1];
+      x.b = date;
+      changed++;
+    }).catch(function(){});
+  }
+
+  function finish(){
+    if(settled < rows.length) return pump();
+    if(!changed) return;
+    devices = new Set(DATA.map(function(x){ return x.d.toLowerCase(); }));
+    dates = Array.from(new Set(DATA.map(function(x){ return x.b; }))).sort().reverse();
+    $("statDevs").textContent = (STATS ? STATS.devices : devices.size).toLocaleString("en-US");
+    $("statRange").innerHTML = rangeLabel();
+    var keep = dateEl.value;
+    while(dateEl.options.length > 1) dateEl.remove(1);
+    dates.forEach(function(d){
+      var o = document.createElement("option");
+      o.value = d; o.textContent = fmtDate(d);
+      dateEl.appendChild(o);
+    });
+    dateEl.value = (keep && dates.indexOf(keep) >= 0) ? keep : "";
+    state.date = dateEl.value;
+    headDate();
+    render(); measure(); spy();
+  }
+
+  function pump(){
+    while(running < MAX && queue.length){
+      running++;
+      one(queue.shift()).then(function(){ running--; settled++; finish(); });
+    }
+  }
+  pump();
+})();
+
+/* ---------- device panel ---------- */
+var sheetWrap = $("sheetWrap"), sheetEl = $("sheet"), sheetBody = $("sheetBody"),
+    sheetTitle = $("sheetTitle"), sheetCode = $("sheetCode"), sheetFam = $("sheetFam"),
+    sheetDot = $("sheetDot"), sheetX = $("sheetX");
+var BUILD_CACHE = {}, sheetOpen = false, sheetRow = null, lastFocus = null;
+/* The panel reads the build history that build/build.mjs writes into the page,
+   so it opens instantly and still works when the mirror is unreachable. */
+function histToBuild(e){
+  var files = [];
+  if(e.u) files.push({ size: e.z, sha256: e.h, url: e.u });
+  if(e.u && e.ri) files.push({ filename: "recovery.img", size: e.rz, url: e.ri });
+  return { date: e.b, version: e.v, files: files };
+}
+if(typeof HISTORY === "object" && HISTORY){
+  Object.keys(HISTORY).forEach(function(k){
+    var list = HISTORY[k];
+    if(list && list.length) BUILD_CACHE[k] = list.map(histToBuild);
+  });
+}
+
+function fmtBytes(n){
+  if(!n || n <= 0) return "";
+  var gb = n / 1073741824;
+  if(n >= 1e9) return gb.toFixed(2).replace(/0+$/, "").replace(/\.$/, "") + " GB";
+  var mb = n / 1048576;
+  if(mb >= 1) return mb.toFixed(mb >= 100 ? 0 : 1).replace(/\.0$/, "") + " MB";
+  return Math.round(n / 1024) + " KB";
+}
+function famOf(x){
+  for(var i = 0; i < SECTIONS.length; i++){ if(SECTIONS[i].name === x.f) return SECTIONS[i]; }
+  return {};
+}
+function hashBtn(h){
+  return '<button type="button" class="hash" data-hash="' + esc(h) + '" aria-label="' + esc(T("sheet_copy")) + '" title="' + esc(T("sheet_copy")) + '"><span class="cp-lbl">SHA-256</span>' + ICON_COPY + '</button>';
+}
+function legacyCopy(txt){
+  var ta = document.createElement("textarea");
+  ta.value = txt; ta.setAttribute("readonly", "");
+  ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  document.body.removeChild(ta);
+}
+function copyHash(btn){
+  var txt = btn.getAttribute("data-hash") || "";
+  var lbl = btn.querySelector(".cp-lbl");
+  var old = lbl ? lbl.textContent : "";
+  function done(){
+    btn.classList.add("done");
+    if(lbl) lbl.textContent = T("sheet_copied");
+    clearTimeout(btn._t);
+    btn._t = setTimeout(function(){
+      btn.classList.remove("done");
+      if(lbl) lbl.textContent = old || "SHA-256";
+    }, 1700);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done, function(){ legacyCopy(txt); done(); });
+  } else { legacyCopy(txt); done(); }
+}
+document.addEventListener("click", function(e){
+  var b = e.target.closest ? e.target.closest(".hash") : null;
+  if(b){ e.preventDefault(); copyHash(b); }
+});
+
+/* builds list from the LineageOS API, cached per codename */
+function apiBuilds(code, upper){
+  var ctl = (typeof AbortController === "function") ? new AbortController() : null;
+  var timer = ctl ? setTimeout(function(){ ctl.abort(); }, 6000) : null;
+  var url = "https://download.lineageos.org/api/v2/devices/" +
+    encodeURIComponent(upper ? code.toUpperCase() : code) + "/builds";
+  var opts = { cache: "no-store", mode: "cors" };
+  if(ctl) opts.signal = ctl.signal;
+  return fetch(url, opts).then(function(r){
+    if(timer) clearTimeout(timer);
+    if(!r.ok) throw new Error("http");
+    return r.json();
+  }).catch(function(e){ if(timer) clearTimeout(timer); throw e; });
+}
+function getBuilds(code){
+  if(BUILD_CACHE[code]) return Promise.resolve(BUILD_CACHE[code]);
+  if(typeof fetch !== "function" || typeof Promise !== "function") return Promise.reject(new Error("nofetch"));
+  return apiBuilds(code, false).then(function(list){
+    if(list && list.length) return list;
+    return apiBuilds(code, true);
+  }).then(function(list){
+    list = (list || []).slice().sort(function(a, b){
+      return (b.date || "").localeCompare(a.date || "");
+    });
+    BUILD_CACHE[code] = list;
+    return list;
+  });
+}
+
+function cardHTML(x, b, isLatest){
+  var files = b.files || [], zf = null, rf = null, bf = null;
+  for(var i = 0; i < files.length; i++){
+    var nm = files[i].filename || "";
+    if(!zf && /\.zip$/.test(nm)) zf = files[i];
+    if(!rf && nm === "recovery.img") rf = files[i];
+    if(!bf && nm === "boot.img") bf = files[i];
+  }
+  zf = zf || files[0] || {};
+  var ver = b.version || x.v, date = b.date || x.b;
+  var img = rf || bf;
+  var sizeTxt = zf.size ? '<span class="sz" dir="ltr">' + fmtBytes(zf.size) + '</span>' : "";
+  var h = zf.sha256 || "";
+  var hashRow = h
+    ? '<div class="b-hash"><code dir="ltr">' + esc(h) + '</code>' + hashBtn(h) + '</div>'
+    : '<div class="b-hash"><span class="sz" style="color:var(--muted)">' + esc(T("sheet_nometa")) + '</span></div>';
+  var recLink = img
+    ? '<a class="b-rec" href="' + esc(img.url) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span dir="ltr">' + esc(img.filename || "recovery.img") + (img.size ? ' &middot; ' + fmtBytes(img.size) : "") + '</span></a>'
+    : "";
+  return '<article class="b-card">' +
+    '<div class="b-top"><span class="chip-mono ver">' + esc(ver) + '</span>' +
+      '<span class="b-date">' + fmtDate(date) + '</span>' +
+      (isLatest ? '<span class="b-new">' + esc(T("sheet_latest")) + '</span>' : '') + '</div>' +
+    hashRow +
+    '<div class="b-act">' +
+      '<a class="btn" href="' + esc(zf.url || x.u) + '" target="_blank" rel="noopener noreferrer">' + esc(T("download")) + ICON.dl + '</a>' +
+      (sizeTxt ? '<span style="font-size:var(--t-12);color:var(--muted)">' + sizeTxt + '</span>' : '') +
+      recLink +
+    '</div>' +
+  '</article>';
+}
+function rowCardHTML(x, offline){
+  var meta = "";
+  if(x.z) meta += '<span class="sz" dir="ltr">' + fmtBytes(x.z) + '</span>';
+  var hashRow = x.h
+    ? '<div class="b-hash"><code dir="ltr">' + esc(x.h) + '</code>' + hashBtn(x.h) + '</div>'
+    : '<div class="b-hash"><span style="font-size:var(--t-12);color:var(--muted)">' + esc(T("sheet_nometa")) + '</span></div>';
+  var act = x.u
+    ? '<a class="btn" href="' + esc(x.u) + '" target="_blank" rel="noopener noreferrer">' + esc(T("download")) + ICON.dl + '</a>'
+    : (x.s ? '<a class="btn ghost" href="' + esc(x.s) + '" target="_blank" rel="noopener noreferrer">' + esc(T("source_post")) + ICON.ext + '</a>' : '');
+  var rec = x.ri
+    ? '<a class="b-rec" href="' + esc(x.ri) + '" target="_blank" rel="noopener noreferrer"><span dir="ltr">recovery.img' + (x.rz ? ' &middot; ' + fmtBytes(x.rz) : "") + '</span></a>'
+    : "";
+  return (offline ? '<p class="sheet-note">' + esc(T("sheet_offline")) + '</p>' : '') +
+    '<article class="b-card now"><div class="b-top"><span class="chip-mono ver">' + esc(x.v) + '</span>' +
+      '<span class="b-date">' + fmtDate(x.b) + '</span></div>' +
+      hashRow +
+      '<div class="b-act">' + act + (meta ? '<span style="font-size:var(--t-12);color:var(--muted)">' + meta + '</span>' : '') + rec + '</div>' +
+    '</article>';
+}
+function stepsHTML(x){
+  var sc = famOf(x), fam = GUIDE_FAM[sc.id] || {};
+  var kind = fam.kind || "rom";
+  var steps = (STEPS[kind] || STEPS.rom)[LANG];
+  var warn = (WARNS[kind] || WARNS.rom)[LANG];
+  var rec = fam.rec || sc.name || "";
+  var lis = "";
+  for(var i = 0; i < steps.length; i++) lis += "<li>" + steps[i].replace(/\{rec\}/g, esc(rec)) + "</li>";
+  var note = (fam.note && fam.note[LANG]) ? '<p class="g-note">' + fam.note[LANG] + '</p>' : "";
+  return '<div class="sheet-sec"><h3 class="sheet-h">' + esc(T("sheet_flash")) + '</h3>' + note +
+    '<ol class="sheet-steps">' + lis + '</ol>' +
+    '<p class="g-warn"><b>' + esc(T("warn")) + ':</b> ' + warn + '</p></div>' +
+    '<div class="sheet-foot"><a class="btn ghost" href="' + GROUP_URL + '" target="_blank" rel="noopener noreferrer">' + esc(T("group")) + ICON.ext + '</a>' +
+    (x.s ? '<a class="btn ghost" href="' + esc(x.s) + '" target="_blank" rel="noopener noreferrer">' + esc(T("source_post")) + ICON.ext + '</a>' : '') + '</div>';
+}
+function loadingHTML(){
+  return '<div class="sheet-sec"><h3 class="sheet-h">' + esc(T("sheet_builds")) + '</h3>' +
+    '<div class="sheet-load" aria-hidden="true"><div class="sk-bar"></div><div class="sk-bar"></div><div class="sk-bar"></div></div>' +
+    '<p class="u-sr" role="status">' + esc(T("sheet_loading")) + '</p></div>';
+}
+function listHTML(x, list){
+  var html = '<div class="sheet-sec"><h3 class="sheet-h">' + esc(T("sheet_builds")) + ' (' + list.length + ')</h3>';
+  for(var i = 0; i < list.length; i++) html += cardHTML(x, list[i], i === 0);
+  return html + '</div>';
+}
+function paintSheet(){
+  var x = sheetRow;
+  if(!x) return;
+  if(x.f !== "LineageOS" || !x.c){
+    sheetBody.innerHTML = rowCardHTML(x, false) + stepsHTML(x);
+    return;
+  }
+  if(BUILD_CACHE[x.c]){ sheetBody.innerHTML = listHTML(x, BUILD_CACHE[x.c]) + stepsHTML(x); return; }
+  sheetBody.innerHTML = loadingHTML() + stepsHTML(x);
+  getBuilds(x.c).then(function(list){
+    if(!sheetOpen || sheetRow !== x) return;
+    if(list && list.length) sheetBody.innerHTML = listHTML(x, list) + stepsHTML(x);
+    else sheetBody.innerHTML = rowCardHTML(x, true) + stepsHTML(x);
+  }).catch(function(){
+    if(!sheetOpen || sheetRow !== x) return;
+    sheetBody.innerHTML = rowCardHTML(x, true) + stepsHTML(x);
+  });
+}
+function openSheet(x, trigger){
+  lastFocus = trigger || document.activeElement;
+  sheetRow = x; sheetOpen = true;
+  var sc = famOf(x);
+  sheetTitle.textContent = x.d;
+  sheetCode.textContent = x.c;
+  sheetFam.textContent = famName(sc);
+  sheetDot.style.background = sc.color || "var(--accent)";
+  sheetWrap.hidden = false;
+  document.documentElement.classList.add("sheet-on");
+  paintSheet();
+  requestAnimationFrame(function(){ sheetWrap.classList.add("in"); });
+  sheetX.focus();
+  document.addEventListener("keydown", onSheetKey);
+}
+function closeSheet(){
+  if(!sheetOpen) return;
+  sheetOpen = false;
+  sheetWrap.classList.remove("in");
+  document.documentElement.classList.remove("sheet-on");
+  document.removeEventListener("keydown", onSheetKey);
+  var el = sheetWrap;
+  setTimeout(function(){ if(!sheetOpen) el.hidden = true; }, 190);
+  if(lastFocus && lastFocus.focus) lastFocus.focus();
+}
+function onSheetKey(e){
+  if(e.key === "Escape"){ e.preventDefault(); closeSheet(); return; }
+  if(e.key !== "Tab") return;
+  var f = sheetEl.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])');
+  if(!f.length) return;
+  var first = f[0], last = f[f.length - 1];
+  if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+  else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+}
+sheetX.addEventListener("click", closeSheet);
+$("sheetBg").addEventListener("click", closeSheet);
+sectionsEl.addEventListener("click", function(e){
+  var b = e.target.closest ? e.target.closest(".dev-btn") : null;
+  if(!b) return;
+  var c = b.getAttribute("data-c"), f = b.getAttribute("data-f");
+  for(var i = 0; i < DATA.length; i++){
+    if(DATA[i].c === c && DATA[i].f === f){ openSheet(DATA[i], b); return; }
+  }
+});
+window.__sheetRefresh = function(){
+  if(!sheetOpen || !sheetRow) return;
+  var sc = famOf(sheetRow);
+  sheetFam.textContent = famName(sc);
+  paintSheet();
+};
+} /* end boot() */
+
+
+/* ---------- load the rows, then start ---------- */
+function showDataError(err){
+  if(window.console) console.warn("data load failed", err);
+  var box = $("sections");
+  if(box) box.innerHTML = '<div class="empty show" role="alert"><h3>' + esc(T("load_err_h")) + '</h3><p>' + esc(T("load_err_p")) + '</p></div>';
+}
+function showTooOld(){
+  var box = $("sections");
+  if(box) box.innerHTML = '<div class="empty show" role="alert"><h3>' + esc(T("old_h")) + '</h3><p>' + esc(T("old_p")) + '</p></div>';
+}
+/* The rows ship as one payload: JSON, gzipped, then base64, so the file is not
+   readable or copyable as plain data. DecompressionStream is all the page needs
+   to open it (Chrome 80+, Safari 16.4+, Firefox 113+). */
+function b64Bytes(text){
+  var bin = atob(text.replace(/\s+/g, ""));
+  var out = new Uint8Array(bin.length);
+  for(var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+function loadData(){
+  return fetch(DATA_URL, { cache: "no-cache", credentials: "same-origin" })
+    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.text(); })
+    .then(function(text){
+      var stream = new Blob([b64Bytes(text)]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Response(stream).text();
+    })
+    .then(function(d){
+      d = JSON.parse(d);
+      DATA = (d && d.rows) || [];
+      HISTORY = (d && d.history) || {};
+      SECTIONS = (d && d.sections) || [];
+      if(!DATA.length || !SECTIONS.length) throw new Error("empty data file");
+    });
+}
+if(typeof DecompressionStream !== "function" || typeof Blob === "undefined" || !Blob.prototype.stream){
+  showTooOld();
+} else {
+  loadData().then(boot).catch(showDataError);
+}
+
+/* ---------- light deterrent: no right-click menu ----------
+   Only the context menu is switched off, and only on this page. Keyboard
+   shortcuts, devtools and text selection stay as they are: they stop nobody
+   and only get in a real reader's way. */
+document.addEventListener("contextmenu", function(e){ e.preventDefault(); }, false);
+
+})();
+</script>
+<!-- GoatCounter: cookie-free page views, no consent banner needed.
+     Account: https://doctorfixpro.goatcounter.com (site code "doctorfixpro"). -->
+<script data-goatcounter="https://doctorfixpro.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+<style>/* light theme: the same token names, re-pointed. Dark stays the default. */
+html[data-theme="light"]{
+  color-scheme:light;
+  --silver-0:#e9eef3; --silver-1:#f3f6f9; --silver-2:#ffffff; --silver-3:#e4eaf0;
+  --line:#d3dbe3; --line-2:#b7c2cd; --hair:#e6ecf1; --card:#f7f9fb;
+  --ink:#0e1419; --ink-2:#243039; --muted:#55616e; --muted-2:#68746f;
+  --accent:#0d8ea3; --accent-d:#0a7183; --accent-fg:#0b7d90;
+  --accent-tint:#e2f4f8; --accent-line:#9fd3de;
+  --warn-bg:#fff5d6; --warn-line:#e8cf92; --warn-ink:#5a4609;
+  --glow:rgba(0,0,0,.04);
+  --sh-1:0 1px 2px rgba(16,24,32,.08);
+  --sh-2:0 1px 3px rgba(16,24,32,.10), 0 8px 22px -12px rgba(16,24,32,.22);
+  --sh-3:0 14px 36px -18px rgba(16,24,32,.24);
+}
+html[data-theme="light"]{--bg:#ffffff; --bg2:#f3f6f9; --fg:#0e1419; --dim:#55616e; --line:#d3dbe3; --acc:#0b7d90}
+/* two strips carry their own dark gradient instead of a token; re-point them or
+   the light page gets a black band across the top and a black section header */
+html[data-theme="light"] .nav{background:linear-gradient(180deg,#eef3f7,#e5edf4)}
+html[data-theme="light"] .sec-head{background:linear-gradient(180deg,#eef3f7,var(--silver-1))}
+html[data-theme="light"] .nav-lbl{color:var(--dim)}
+.theme-toggle{border:1px solid var(--line); background:var(--card); color:var(--muted); border-radius:var(--r-sm); padding:6px; display:inline-flex; align-items:center; justify-content:center; cursor:pointer}
+.theme-toggle:hover{color:var(--accent-fg); border-color:var(--accent-line)}
+.brand{text-decoration:none}
+a.brand:hover strong{color:var(--accent-fg)}
+.crumbs{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:var(--t-13); color:var(--muted); margin:16px 0 0}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--accent-fg)}
+.pager{display:flex; gap:var(--s3); justify-content:space-between; margin:var(--s6) 0 0}
+.pg{flex:1 1 0; display:flex; flex-direction:column; gap:2px; padding:var(--s3) var(--s4); border:1px solid var(--line); border-radius:var(--r); background:var(--card); min-width:0}
+.pg span{font-size:var(--t-11); text-transform:uppercase; letter-spacing:.06em; color:var(--muted-2)}
+.pg strong{font-size:var(--t-14); color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.pg.next{text-align:end; align-items:flex-end}
+.pg.empty{border-style:dashed; background:transparent}
+a.pg:hover{border-color:var(--accent-line)}
+</style>
+<script>(function(){document.addEventListener("click",function(e){var b=e.target.closest("[data-theme-toggle]");if(!b)return;var root=document.documentElement;var next=root.getAttribute("data-theme")==="light"?"dark":"light";root.setAttribute("data-theme",next);try{localStorage.setItem("dfp-theme",next);}catch(err){}b.setAttribute("aria-pressed",next==="light"?"true":"false");});})();</script>
+  <a class="top-link" href="#top">&#8593; Top</a>
+</body>
+</html>
