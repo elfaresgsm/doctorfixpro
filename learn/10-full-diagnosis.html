@@ -250,7 +250,7 @@ a.pg:hover{border-color:var(--accent-line)}
 (function () {
   var form = document.querySelector("form.quiz");
   if (!form) return;
-  var labels = { correct: "Correct", wrong: "Not this one", score: "You answered {right} of {total} correctly.", saved: "Your result is saved in this browser. The certificate comes later." };
+  var labels = { correct: "Correct", wrong: "Not this one", score: "You answered {right} of {total} correctly.", saved: "Your result is saved in this browser. When you are ready, take the final exam and your certificate is issued." };
   var key = "dfp.quiz." + form.dataset.lesson;
   form.addEventListener("submit", function (e) {
     e.preventDefault();
