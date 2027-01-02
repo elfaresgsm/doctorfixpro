@@ -148,8 +148,8 @@ a.pg:hover{border-color:var(--accent-line)}
 <div class="wrap lang-row"><nav class="lang-switch" aria-label="Language"><a class="lang-link" href="https://doctorfixpro.vercel.app/learn/verify.html" hreflang="en" lang="en">English</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ar/learn/verify.html" hreflang="ar" lang="ar">العربية</a><a class="lang-link" href="https://doctorfixpro.vercel.app/ru/learn/verify.html" hreflang="ru" lang="ru">Русский</a><a class="lang-link is-current" href="https://doctorfixpro.vercel.app/es/learn/verify.html" hreflang="es" lang="es" aria-current="true">Español</a><a class="lang-link" href="https://doctorfixpro.vercel.app/pt/learn/verify.html" hreflang="pt" lang="pt">Português</a><a class="lang-link" href="https://doctorfixpro.vercel.app/id/learn/verify.html" hreflang="id" lang="id">Bahasa Indonesia</a></nav></div>
 
 <main class="wrap">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../es/index.html">Índice</a><span>/</span><a href="../../es/learn/index.html">Reparación de móviles desde cero</a><span>/</span>Comprobar un certificado</nav>
-  <a class="back" href="../../es/learn/index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Volver</a>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../es/index.html">Índice</a><span>/</span>Comprobar un certificado</nav>
+  <a class="back" href="../../es/index.html" data-back onclick="try{if(document.referrer&&document.referrer.indexOf(location.origin)===0&&history.length>1){history.back();return false}}catch(e){}">&#8592; Volver</a>
   <div class="hero">
     <h1>Comprobar un certificado</h1>
   </div>
@@ -215,7 +215,7 @@ a.pg:hover{border-color:var(--accent-line)}
   var honest = document.querySelector("#v-honest");
   var MSG = { found: "Este número es auténtico.", notfound: "Este número no está en el registro.",
               unavailable: "No se pudo contactar con el servicio de verificación, así que ahora mismo no se puede confirmar nada. Inténtalo en un momento.",
-              courses: {"phone-repair-from-zero":"Reparación de móviles desde cero"} };
+              courses: {"phone-repair-from-zero":"Reparación de móviles desde cero","android-software-from-zero":"Software de Android desde cero"} };
   function run() {
     var want = (input.value || "").trim().toUpperCase();
     out.hidden = true;

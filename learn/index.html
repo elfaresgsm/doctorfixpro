@@ -188,6 +188,12 @@ a.pg:hover{border-color:var(--accent-line)}
 .quiz .score{margin:12px 0 0;font-weight:700}
 .quiz .saved{margin:6px 0 0;color:var(--muted);font-size:var(--t-13)}
 .pager2{display:flex;justify-content:space-between;gap:12px;margin:var(--s6) 0 0;font-size:var(--t-14)}
+.courses{list-style:none;margin:0 0 var(--s5);padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.courses a{display:block;height:100%;border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;text-decoration:none}
+.courses a:hover{border-color:var(--accent-line)}
+.courses b{display:block;font-size:var(--t-16);margin:0 0 6px}
+.courses span{display:block;color:var(--muted);font-size:var(--t-13);margin:0 0 8px}
+.courses em{display:block;font-style:normal;font-size:var(--t-12);color:var(--accent-fg)}
 </style>
   <p class="meta">Work on a phone only if you accept the risk: a wrong move can destroy the device. Back up the data before you open anything.</p>
   <h2>The ten lessons</h2>
@@ -273,6 +279,11 @@ a.pg:hover{border-color:var(--accent-line)}
     <span class="st">Open lesson</span>
   </li>
   </ol>
+  <h2>The courses</h2>
+  <ul class="courses">
+    <li><a href="../learn/index.html"><b>Phone repair from zero</b><span>Ten lessons, each one built on a repair video from Mohamed Farouk&#39;s own channel: the video first, then the written steps, then five questions.</span><em>10 of 10 lessons ready</em></a></li>
+    <li><a href="../learn/android/index.html"><b>Android software from zero</b><span>Ten lessons on the software side: firmware, flashing, bootloader, recovery, ROMs, the failures you meet every day, and how to find the right file on his index.</span><em>10 of 10 lessons ready</em></a></li>
+  </ul>
   <p class="meta"><a href="../learn/exam.html"><b>The final exam</b></a> &middot; <a href="../learn/verify.html">Check a certificate</a></p>
   <p class="meta">All ten lessons are ready.</p>
 </main>
