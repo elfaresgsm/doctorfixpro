@@ -188,6 +188,15 @@ a.pg:hover{border-color:var(--accent-line)}
 .quiz .score{margin:12px 0 0;font-weight:700}
 .quiz .saved{margin:6px 0 0;color:var(--muted);font-size:var(--t-13)}
 .pager2{display:flex;justify-content:space-between;gap:12px;margin:var(--s6) 0 0;font-size:var(--t-14)}
+.prog{border:1px solid var(--line-2);border-radius:14px;padding:12px 14px;margin:0 0 var(--s5);background:var(--card)}
+.prog p{margin:0 0 8px}
+.prog p:last-child{margin:0}
+.prog .p-n{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em;font-weight:700}
+.prog button{font:inherit;padding:6px 12px;border-radius:9px;border:1px solid var(--accent-line);background:var(--accent-tint);color:var(--accent-fg);font-weight:700;cursor:pointer;margin-inline-start:8px}
+.prog input{font:inherit;width:11ch;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase}
+.lessons li.done .n{background:#2f7d54;color:#fff}
+.lessons li.done h3:after{content:" ✓";color:#2f7d54}
+
 .courses{list-style:none;margin:0 0 var(--s5);padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .courses a{display:block;height:100%;border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;text-decoration:none}
 .courses a:hover{border-color:var(--accent-line)}
@@ -197,6 +206,13 @@ a.pg:hover{border-color:var(--accent-line)}
 </style>
   <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/GR7v5lArnUw" title="شرح انواع المعالجات مع الادوات و البوكسات المستخدمه" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
   <p class="meta"><span class="vlang">Видео на языке: арабский</span> &middot; Видео: <a href="https://www.youtube.com/watch?v=GR7v5lArnUw" target="_blank" rel="noopener noreferrer">شرح انواع المعالجات مع الادوات و البوكسات المستخدمه</a> &middot; 2 мин</p>
+  <div class="prog" data-course-index="1" data-count="10"
+       data-lesson="6" data-template="Пройдено {done} из {total} уроков."
+       data-label-mark="Отметить урок пройденным" data-label-undo="Отменить">
+    <p class="p-line"></p>
+    <p><button type="button" class="p-mark">Отметить урок пройденным</button>
+      <span class="p-n" style="margin-inline-start:12px"></span></p>
+  </div>
   <h2>Шаги</h2>
   <ol class="steps">
     <li><span class="k">1</span><span>Recovery — небольшая система, которая умеет стирать, обновлять из файла и подключать хранилище. Заводская recovery делает только то, что разрешил производитель; кастомная добавляет консоль, резервные копии и установку пакетов.</span></li>
@@ -279,6 +295,87 @@ a.pg:hover{border-color:var(--accent-line)}
       localStorage.setItem(key, JSON.stringify({ score: right, total: total, at: new Date().toISOString() }));
     } catch (err) { /* private mode: the score still shows on the page */ }
   });
+})();
+</script>
+
+<script>
+/* Progress without an account.
+   The tick list lives in this browser, and the same list is carried by a short
+   code the student can type on another phone: four base32 characters hold one
+   bit per lesson in the section (ten per course), and a fifth checks it. No
+   email, no password, nothing on a server to keep or lose. */
+(function () {
+  var B32 = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  var KEY = "dfp.progress";
+  function crc32(str) {
+    var c, crc = 0xFFFFFFFF;
+    for (var i = 0; i < str.length; i++) {
+      c = (crc ^ str.charCodeAt(i)) & 0xFF;
+      for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1;
+      crc = (crc >>> 8) ^ c;
+    }
+    return (crc ^ 0xFFFFFFFF) >>> 0;
+  }
+  function encode(mask) {
+    var body = "";
+    for (var i = 0; i < 4; i++) body += B32[(mask >>> (5 * i)) & 31];
+    return "DFP-" + body + B32[crc32(body) % 32];
+  }
+  function decode(code) {
+    var m = /^DFP-([A-Z2-9]{4})([A-Z2-9])$/.exec(String(code || "").toUpperCase().replace(/\s+/g, ""));
+    if (!m) return null;
+    if (B32[crc32(m[1]) % 32] !== m[2]) return null;
+    var mask = 0;
+    for (var i = 0; i < 4; i++) mask |= B32.indexOf(m[1][i]) << (5 * i);
+    return mask >>> 0;
+  }
+  function load() { try { return parseInt(localStorage.getItem(KEY) || "0", 10) || 0; } catch (e) { return 0; } }
+  function save(mask) { try { localStorage.setItem(KEY, String(mask)); } catch (e) {} }
+  function bit(courseIndex, n) { return (courseIndex || 0) * 10 + (n - 1); }
+
+  var boxes = [].slice.call(document.querySelectorAll(".prog"));
+  if (!boxes.length) return;
+
+  function paint() {
+    var mask = load();
+    boxes.forEach(function (box) {
+      var ci = Number(box.dataset.courseIndex || 0);
+      var total = Number(box.dataset.count || 10);
+      var done = 0;
+      for (var n = 1; n <= total; n++) if (mask & (1 << bit(ci, n))) done++;
+      var line = box.querySelector(".p-line");
+      if (line) line.textContent = box.dataset.template.replace("{done}", done).replace("{total}", total);
+      var num = box.querySelector(".p-n");
+      if (num) num.textContent = encode(mask);
+      var btn = box.querySelector(".p-mark");
+      if (btn) {
+        var mine = !!(mask & (1 << bit(ci, Number(box.dataset.lesson))));
+        btn.textContent = mine ? box.dataset.labelUndo : box.dataset.labelMark;
+        btn.dataset.on = mine ? "1" : "";
+      }
+    });
+    document.querySelectorAll("ol.lessons li[data-n]").forEach(function (li) {
+      var ci = Number(li.dataset.courseIndex || 0);
+      li.classList.toggle("done", !!(mask & (1 << bit(ci, Number(li.dataset.n)))));
+    });
+  }
+
+  boxes.forEach(function (box) {
+    var btn = box.querySelector(".p-mark");
+    if (btn) btn.addEventListener("click", function () {
+      var mask = load(), b = 1 << bit(Number(box.dataset.courseIndex || 0), Number(box.dataset.lesson));
+      save(btn.dataset.on ? (mask & ~b) : (mask | b));
+      paint();
+    });
+    var use = box.querySelector(".p-use");
+    if (use) use.addEventListener("click", function () {
+      var input = box.querySelector(".p-in");
+      var mask = decode(input.value);
+      if (mask === null) { box.querySelector(".p-err").textContent = box.dataset.labelBad; return; }
+      save(mask); box.querySelector(".p-err").textContent = ""; paint();
+    });
+  });
+  paint();
 })();
 </script>
 </main>
